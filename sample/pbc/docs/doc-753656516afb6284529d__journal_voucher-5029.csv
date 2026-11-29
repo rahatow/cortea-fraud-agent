@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000429
+Posting date,2025-02-20
+Journal entry,GJ-2025-0005029
+Journal type,reclass
+Purpose,Reclass professional fees per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,1536.75,
+FREIGHT 001 Freight and logistics,,1536.75
+Total,1536.75,1536.75

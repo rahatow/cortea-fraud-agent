@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0022928
+Records,"GJ-2025-0022928, p-00271"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-03 09:03,Maria S. Thornman (p-00318),p-00271,people,leave_date,-,2025-07-06
+2025-07-13 14:14,Taylor N. Cromley (p-00203),p-00271,people,payroll_bank_ref,ACCT-406377861668,ACCT-845812918859
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-07-06,0.00,Maria S. Thornman (p-00318),HR-32871

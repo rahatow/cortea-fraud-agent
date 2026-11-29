@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00042
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00042,Lummark Thermal Materials Ltd,ACCT-801111982283,goods,REG-67813273,5914 Juniper Lane; Port Sorrel,4893 Weaver Street; Brightwater,2025-08-12,30,CPT buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00036
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00036,Estiton Consulting Inc,ACCT-648476074480,services,REG-33483877,7885 Weaver Lane; Eastmere,-,2020-01-23,30,-

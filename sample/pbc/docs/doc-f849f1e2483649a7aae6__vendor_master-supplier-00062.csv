@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00062
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00062,Ravley Automation LLC,ACCT-201322217471,equipment,REG-79503632,5192 Foundry Avenue; Dunmore,-,2022-11-10,30,DDP buyer site

@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0029898
+Records,"GJ-2025-0029898, p-00291"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-09-05 08:14,Maria S. Thornman (p-00318),p-00291,people,leave_date,-,2025-09-08
+2025-09-12 13:23,Riley A. Whitton (p-00302),p-00291,people,payroll_bank_ref,ACCT-781573760029,ACCT-882736953617
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-09-08,0.00,Maria S. Thornman (p-00318),HR-84161

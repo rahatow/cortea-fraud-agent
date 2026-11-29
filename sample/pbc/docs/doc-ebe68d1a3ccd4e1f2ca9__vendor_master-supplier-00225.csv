@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00225
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00225,Kilham Radiation Electronics Ltd,ACCT-848997059743,goods,REG-80131457,1761 Harbor Lane; Dunmore,4004 Cedar Road; Brightwater,2025-09-27,30,CPT buyer site

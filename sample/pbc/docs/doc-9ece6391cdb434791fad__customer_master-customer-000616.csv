@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000616
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000616,Dellland Minerals Co,ACCT-296746723297,15,REG-13469651,297 Quarry Street; Marlow Heights,-,DAP buyer site,Anton L. Thornwick (p-00243)

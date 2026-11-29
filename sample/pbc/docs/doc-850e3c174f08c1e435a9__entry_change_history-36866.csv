@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0036866
+Records,"GJ-2025-0036866, GJ-2025-0032943, supplier-00157"
+Further changes,no
+Supplier onboarded on,2025-10-06
+Supplier onboarded by,Vera D. Cromton (p-00277)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-10-06 17:25,Morgan T. Fairbrook (p-00156),supplier-00157,vendors,record,-,created at request of p-00277

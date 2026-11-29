@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00075
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00075,Grenport Seals LLC,ACCT-605471944145,goods,REG-11536872,4777 Larch Road; Tolland,3617 Cedar Avenue; Port Sorrel,2020-01-27,15,CPT buyer site

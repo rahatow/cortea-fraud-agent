@@ -1,0 +1,12 @@
+Record,Account statement extract
+Source,Dunmore Credit Bank
+Period,2025-01-01..2026-01-31
+Account,ACCT-112669537902
+Period from,2025-01-01
+Period to,2026-01-31
+Filter,entry=44332
+Items shown,all 1
+Opening balance,-
+
+Date,Journal entry,Description,Paid out,Paid in,Balance,Counterparty,Account
+2026-01-26,GJ-2026-0044332,Payroll 2026-01,112753.50,-,-,Diego C. Blackley (p-00179),ACCT-186745005589

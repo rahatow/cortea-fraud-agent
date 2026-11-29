@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00232
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00232,Braxgate Energy Corp,ACCT-341802710908,services,REG-23117336,7215 Cooper Lane; Kettering Falls,-,2024-04-04,30,-

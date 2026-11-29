@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001583
+Posting date,2025-07-03
+Journal entry,GJ-2025-0020596
+Journal type,payment
+Purpose,Wire payment - Havford Surveyors per agreement
+Reason,per agreement - Havford Surveyors
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+INSURANCE 001 Insurance,4261.76,
+CASH 001 Cash,,4261.76
+Total,4261.76,4261.76

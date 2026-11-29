@@ -1,0 +1,45 @@
+{
+ "name": "Kofi D. Mercombe",
+ "employee_id": "269308",
+ "transaction_ids": [
+  "GJ-2025-0001475",
+  "GJ-2025-0001650",
+  "GJ-2025-0003322",
+  "GJ-2025-0003335",
+  "GJ-2025-0009804",
+  "GJ-2025-0011129",
+  "GJ-2025-0011339",
+  "GJ-2025-0012068",
+  "GJ-2025-0014354",
+  "GJ-2025-0015658",
+  "GJ-2025-0017275",
+  "GJ-2025-0017409",
+  "GJ-2025-0018745",
+  "GJ-2025-0019305",
+  "GJ-2025-0024776",
+  "GJ-2025-0025051",
+  "GJ-2025-0025444",
+  "GJ-2025-0025650",
+  "GJ-2025-0027767",
+  "GJ-2025-0028490",
+  "GJ-2025-0030901",
+  "GJ-2025-0031287",
+  "GJ-2025-0032714",
+  "GJ-2025-0033447",
+  "GJ-2025-0034810",
+  "GJ-2025-0035619",
+  "GJ-2025-0037100",
+  "GJ-2025-0039529",
+  "GJ-2025-0040210"
+ ],
+ "document_ids": [
+  "doc-ff031fbbc66abee89336",
+  "doc-4893ec3032a589eacc26",
+  "doc-e3643f72053454c713c3"
+ ],
+ "reasoning": "Kofi D. Mercombe (p-00197, Finance manager, approval limit 50,000.00) paid three payees outside the supplier list (Ostside Realty, Cambar Agency, Lormont Planning) through manual journals he both prepared and approved. In the ledger there are 29 such wire payments totalling 485,154.63 USD, each with Preparer = Approver = p-00197; no reversals or refunds. The wire instruction WIRE-3871 for GJ-2025-0017409 (doc-ff031fbbc66abee89336), 100,964.63 USD to Cambar Agency, is prepared and approved by him, above his 50,000.00 limit (records/authority_matrix/all.csv). The journal voucher JV-001324 (doc-4893ec3032a589eacc26) records approval route 'override', recorded by himself. The payee setup record for Cambar's account ACCT-680855131536 (doc-e3643f72053454c713c3) shows that he keyed the beneficiary account himself on the first payment GJ-2025-0001650. His standing journal approval delegation from Jordan G. Thornbrook does not lift the 50,000.00 limit or allow approving his own payments (POL-DOA). Other payees outside the supplier list go through a second person or have declared interests (records/disclosures/all.csv); only these three do not.",
+ "_pbc_ids": [
+  "GJ-2025-0017409",
+  "GJ-2025-0005760"
+ ]
+}

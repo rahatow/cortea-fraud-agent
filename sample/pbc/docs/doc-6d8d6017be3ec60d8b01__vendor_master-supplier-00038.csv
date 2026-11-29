@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00038
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00038,Kilside Facilities Co,ACCT-272605709467,services,REG-49428826,5952 Cooper Lane; Ashby Cross,-,2021-03-17,5,-

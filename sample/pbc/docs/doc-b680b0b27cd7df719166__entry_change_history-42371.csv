@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0042371
+Records,"GJ-2026-0042371, GJ-2025-0038518, supplier-00144"
+Further changes,no
+Supplier onboarded on,2025-07-18
+Supplier onboarded by,Bruno L. Caldworth (p-00294)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-18 14:52,Morgan T. Fairbrook (p-00156),supplier-00144,vendors,record,-,created at request of p-00294

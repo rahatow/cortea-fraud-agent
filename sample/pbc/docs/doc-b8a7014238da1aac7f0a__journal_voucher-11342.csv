@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000880
+Posting date,2025-04-17
+Journal entry,GJ-2025-0011342
+Journal type,reclass
+Purpose,Reclass office and supplies per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+OFFICE 001 Office and supplies,1229.28,
+UTILITIES 001 Utilities,,1229.28
+Total,1229.28,1229.28

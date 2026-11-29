@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00248
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00248,Kilway Bearings Inc,ACCT-181921908813,goods,REG-40117742,7154 Quarry Road; Kettering Falls,-,2021-10-30,30,DDP buyer site

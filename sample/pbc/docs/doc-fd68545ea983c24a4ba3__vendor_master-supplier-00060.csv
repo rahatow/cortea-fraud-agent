@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00060
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00060,Orlridge Alloys Co,ACCT-374759972894,goods,REG-56443394,7532 Rowan Avenue; Brightwater,-,2017-11-22,30,CPT buyer site

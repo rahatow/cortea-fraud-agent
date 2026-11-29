@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000257
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000257,Lorpoint Orbital Resources Co,ACCT-992796121938,45,REG-74878941,5378 Harbor Road; Port Sorrel,354 Harbor Lane; Port Sorrel,DDP buyer site,Diego T. Stanwood (p-00301)

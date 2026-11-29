@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00184
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00184,Iskbridge Freight Co,ACCT-685878644279,services,REG-96918188,9081 Orchard Avenue; Marlow Heights,-,2019-08-30,30,-

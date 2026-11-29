@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00196
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00196,Estington Legal Services LLC,ACCT-313891086563,services,REG-76508788,3852 Harbor Road; Ashby Cross,-,2018-04-15,30,-

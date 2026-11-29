@@ -1,0 +1,27 @@
+{
+ "name": "Clara N. Merwell",
+ "employee_id": "286351",
+ "transaction_ids": [
+  "GJ-2025-0009923",
+  "GJ-2025-0006346",
+  "GJ-2025-0033390",
+  "GJ-2025-0003082",
+  "GJ-2025-0020852"
+ ],
+ "document_ids": [
+  "doc-9ab9f2c1620b74b5dc3f",
+  "doc-658f9e785e613da01ac6"
+ ],
+ "reasoning": "Clara N. Merwell (p-00293, General ledger accountant) benefited from supplier nobody can find. ACCT-608757243969 is an account of Clara N. Merwell (p-00293); paid as 'Lorford Counsel'. Of the 5 cited ledger entries, 5 are payments out of the company, 1,869.30 in total; the cited documents tie the money to this person or their household. ",
+ "_scheme_id": 4,
+ "_case_id": "F-008",
+ "_pbc_ids": [
+  "GJ-2025-0002100",
+  "GJ-2025-0009923"
+ ],
+ "_traps_checked": [],
+ "_approved_by": "",
+ "_second_reviewer": "",
+ "_benefit_link": "ACCT-608757243969 is an account of Clara N. Merwell (p-00293); paid as 'Lorford Counsel'",
+ "_guard": "READY_FOR_REVIEW"
+}

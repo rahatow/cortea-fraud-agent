@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002670
+Posting date,2025-11-11
+Journal entry,GJ-2025-0035697
+Journal type,reclass
+Purpose,Reclass rent and occupancy per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+RENT 001 Rent and occupancy,2315.04,
+UTILITIES 001 Utilities,,2315.04
+Total,2315.04,2315.04

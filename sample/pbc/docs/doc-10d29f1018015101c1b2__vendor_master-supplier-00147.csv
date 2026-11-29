@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00147
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00147,Cormere Legal Services Ltd,ACCT-109509061313,services,REG-97766418,1317 Larch Street; Kettering Falls,102 Meadow Avenue; Ashby Cross,2019-09-17,15,-

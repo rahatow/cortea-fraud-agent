@@ -1,0 +1,12 @@
+Record,Expense claims by employee
+Source,"Anron Manufacturing, Inc."
+Employee number,209740
+Name,Robert E. Langman
+Person ID,p-00066
+Page,1
+Further pages,no
+
+Claim,Submitted on,Amount,Approved by,Reimbursed on,Journal entry
+EC-5975,2025-06-06,150.06,Mateo Y. Thornley (p-00262),2025-06-12,GJ-2025-0017931
+EC-6447,2025-08-25,906.42,Robert E. Langman (p-00066),2025-08-29,GJ-2025-0027034
+EC-6547,2025-09-12,257.39,Mateo Y. Thornley (p-00262),2025-09-16,GJ-2025-0028615

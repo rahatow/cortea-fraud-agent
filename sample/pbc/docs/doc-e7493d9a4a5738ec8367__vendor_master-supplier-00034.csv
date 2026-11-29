@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00034
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00034,Lumhaven Thermal Materials LLC,ACCT-140684175608,goods,REG-53776156,860 Cooper Road; Kettering Falls,-,2017-12-22,15,DAP buyer site

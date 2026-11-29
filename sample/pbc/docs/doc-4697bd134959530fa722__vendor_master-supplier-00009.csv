@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00009
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00009,Norcrest Cleaning Co,ACCT-950356235376,services,REG-35745637,6873 Bridge Avenue; Marlow Heights,-,2019-06-27,30,-

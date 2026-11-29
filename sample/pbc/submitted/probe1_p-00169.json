@@ -1,0 +1,23 @@
+{
+ "name": "Mei P. Hartson",
+ "employee_id": "612422",
+ "transaction_ids": [
+  "GJ-2025-0020823",
+  "GJ-2025-0024512",
+  "GJ-2025-0004828",
+  "GJ-2025-0010442",
+  "GJ-2025-0006997",
+  "GJ-2025-0010654",
+  "GJ-2025-0009490",
+  "GJ-2025-0013193",
+  "GJ-2025-0015029",
+  "GJ-2025-0020697"
+ ],
+ "document_ids": [
+  "doc-66bf9ae347890c42daa9",
+  "doc-aab71ea0e601790a4f5b",
+  "doc-8756d1a65e13c628d337"
+ ],
+ "reasoning": "Mei P. Hartson (p-00169, accounts payable specialist) entered duplicate supplier invoices with an 'R' suffix and the same amount as an invoice already paid. On GJ-2025-0020823 (Holwood Fasteners Inc, IN612394R, 17,001.47) the duplicate check was flagged and she changed it to overridden on 2025-07-07 09:25 (entry_change_history-24512.csv). The duplicate was then paid on GJ-2025-0024512 (payment_instruction-24512.html). The same pattern, prepared by the same person, repeats for IN915557R, IN639811R (Holwood) and A620365R, A143838R (Iskvard Actuators Co). No void or refund is recorded for these pairs.",
+ "_pbc_ids": []
+}

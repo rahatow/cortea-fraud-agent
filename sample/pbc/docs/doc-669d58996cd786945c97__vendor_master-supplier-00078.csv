@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00078
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00078,Havwood Launch Brokers LLC,ACCT-132163542698,services,REG-87936243,5585 Foundry Avenue; Wexcombe,-,2021-09-28,15,-

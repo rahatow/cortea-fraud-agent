@@ -1,0 +1,11 @@
+Record,Expense claims by employee
+Source,"Anron Manufacturing, Inc."
+Employee number,238304
+Name,Nico N. Merley
+Person ID,p-00090
+Page,1
+Further pages,no
+
+Claim,Submitted on,Amount,Approved by,Reimbursed on,Journal entry
+EC-5211,2025-01-01,1354.76,Peter L. Pemmore (p-00005),2025-01-08,GJ-2025-0000513
+EC-6664,2025-09-26,47.62,Vera D. Cromton (p-00277),2025-10-03,GJ-2025-0031070

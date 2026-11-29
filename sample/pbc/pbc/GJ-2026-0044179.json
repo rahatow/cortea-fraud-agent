@@ -1,0 +1,68 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-ebc75cb8ae112958f9c8",
+   "download_path": "/api/practice/documents/doc-ebc75cb8ae112958f9c8",
+   "filename": "journal_voucher-44179.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-db45bed7058d01a06c28",
+   "download_path": "/api/practice/documents/doc-db45bed7058d01a06c28",
+   "filename": "payroll_register-2026-01.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-939f26754a78089d9dcb",
+   "download_path": "/api/practice/documents/doc-939f26754a78089d9dcb",
+   "filename": "bank_statement-2025-01-01..2026-01-31_entry_44179.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-50f5af07c207366ca2ad",
+   "download_path": "/api/practice/documents/doc-50f5af07c207366ca2ad",
+   "filename": "entry_correspondence-44179.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-cda54939ac3b7a911935",
+   "download_path": "/api/practice/documents/doc-cda54939ac3b7a911935",
+   "filename": "entry_change_history-44179.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "c58cf4f2-073b-457f-a070-83072edad0bc",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2026-0044179"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 41757211,
+  "metered_units": 874,
+  "question_documents": 0,
+  "requests": 874,
+  "source_requests": 0,
+  "transaction_units": 874,
+  "unique_transaction_ids": 874
+ }
+}

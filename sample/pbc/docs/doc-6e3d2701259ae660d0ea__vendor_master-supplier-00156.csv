@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00156
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00156,Havvard Composites Inc,ACCT-241244801962,goods,REG-54279382,3613 Quarry Road; Brightwater,-,2018-10-09,30,CPT buyer site

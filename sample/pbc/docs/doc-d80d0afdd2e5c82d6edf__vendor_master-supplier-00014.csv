@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00014
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00014,Fenshire Seals Ltd,ACCT-680483206432,goods,REG-52642590,2854 Birch Lane; Port Sorrel,-,2025-05-25,15,DDP buyer site

@@ -1,0 +1,8 @@
+Record,Warehouse dispatch log extract
+Source,"Anron Manufacturing, Inc."
+Sales order,SO-636767
+Customer invoice,INV-40849
+Order type,goods
+
+Delivery note,Shipped on,Carrier,Site,Journal entry
+None recorded,-,-,-,-

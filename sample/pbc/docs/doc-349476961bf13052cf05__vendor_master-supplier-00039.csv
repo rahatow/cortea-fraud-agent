@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00039
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00039,Terniton Alloys Ltd,ACCT-330105946501,goods,REG-71174346,4420 Cedar Lane; Ashby Cross,1456 Bridge Street; Dunmore,2018-01-22,5,CPT buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00044
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00044,Grencliff Thermal Materials LLC,ACCT-173291785554,goods,REG-42426665,7546 Quarry Lane; Ashby Cross,-,2025-09-03,30,DDP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00238
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00238,Nevshire Seals Corp,ACCT-995711314530,goods,REG-72850852,8139 Cedar Street; Tolland,-,2018-10-27,15,DAP buyer site

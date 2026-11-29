@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00226
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00226,Juncrest Facilities Co,ACCT-844245658317,services,REG-34920206,3651 Canal Road; Brightwater,7755 Orchard Street; Marlow Heights,2019-05-22,30,-

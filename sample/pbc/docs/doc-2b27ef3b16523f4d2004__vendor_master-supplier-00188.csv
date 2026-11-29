@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00188
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00188,Yarwick Test Rigs Co,ACCT-391989059057,equipment,REG-16757927,3649 Birch Road; Dunmore,-,2022-08-30,30,DDP buyer site

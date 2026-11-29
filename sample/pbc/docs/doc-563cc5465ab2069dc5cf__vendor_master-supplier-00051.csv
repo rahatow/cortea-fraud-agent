@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00051
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00051,Monstone Software LLC,ACCT-184202354602,services,REG-30236545,3090 Juniper Street; Brightwater,-,2024-01-22,45,-

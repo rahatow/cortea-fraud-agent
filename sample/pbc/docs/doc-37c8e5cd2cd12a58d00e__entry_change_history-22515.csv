@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0022515
+Records,"GJ-2025-0022515, GJ-2025-0026484, supplier-00037"
+Further changes,no
+Supplier onboarded on,2025-07-13
+Supplier onboarded by,Aisha A. Langwell (p-00117)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-13 15:47,Morgan T. Fairbrook (p-00156),supplier-00037,vendors,record,-,created at request of p-00117

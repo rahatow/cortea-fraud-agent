@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00129
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00129,Monwick Actuators LLC,ACCT-291051054013,goods,REG-91351934,5712 Chapel Avenue; Marlow Heights,-,2024-06-23,30,CPT buyer site

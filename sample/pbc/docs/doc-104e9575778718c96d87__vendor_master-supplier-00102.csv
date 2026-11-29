@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00102
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00102,Havford Security Inc,ACCT-707238105919,services,REG-19334443,4169 Station Street; Dunmore,-,2021-04-22,30,-

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00203
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00203,Iskmill Castings Corp,ACCT-362983100688,goods,REG-28306797,2325 Birch Avenue; Tolland,567 Tannery Lane; Harlow Bay,2023-12-08,45,DDP buyer site

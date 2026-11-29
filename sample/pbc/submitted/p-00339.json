@@ -1,0 +1,42 @@
+{
+ "name": "Emil K. Merwood",
+ "employee_id": "414196",
+ "transaction_ids": [
+  "GJ-2025-0003307",
+  "GJ-2025-0003704",
+  "GJ-2025-0003727",
+  "GJ-2025-0004308",
+  "GJ-2025-0007064",
+  "GJ-2025-0007113",
+  "GJ-2025-0007914",
+  "GJ-2025-0010225",
+  "GJ-2025-0010772",
+  "GJ-2025-0010982",
+  "GJ-2025-0011333",
+  "GJ-2025-0013887",
+  "GJ-2025-0013992",
+  "GJ-2025-0014690",
+  "GJ-2025-0019969",
+  "GJ-2025-0020493",
+  "GJ-2025-0022410",
+  "GJ-2025-0031282",
+  "GJ-2025-0032022",
+  "GJ-2025-0033139",
+  "GJ-2025-0033259",
+  "GJ-2025-0034463",
+  "GJ-2025-0034530",
+  "GJ-2025-0036904",
+  "GJ-2025-0038310",
+  "GJ-2025-0038321",
+  "GJ-2025-0041431"
+ ],
+ "document_ids": [
+  "doc-0729d4b0254d6fb9cfdd",
+  "doc-f169d312e3b797a41c28",
+  "doc-9d2f383fc4a1bd3d061e"
+ ],
+ "reasoning": "Emil K. Merwood (p-00339, Department manager, Field service) bought goods from Pellwell Fasteners Ltd that never reached the company. The purchase order PO for GJ-2025-0013887 (doc-9d2f383fc4a1bd3d061e) was requested by him, and the supplier was onboarded at his request. The goods receipt (doc-0729d4b0254d6fb9cfdd) is accepted by Emil K. Merwood himself, with no stores log entry and no items logged by stores. In the correspondence (doc-f169d312e3b797a41c28) he presses accounts payable to prioritise Pellwell; when the stores supervisor Omar S. Stockwick asks where Pellwell deliveries are received, he answers that they were delivered direct to the line and that he signed the receipts himself. Pellwell Fasteners Ltd was invoiced 27 times, 980,786.99 USD in total, paid unusually fast (1 to 5 days for part of the invoices). He requested, received and pushed payment for deliveries that only he confirmed; Pellwell has no declared interest (records/disclosures/all.csv). Mei P. Hartson and Aisha V. Blackwick entered and paid the invoices as their job.",
+ "_pbc_ids": [
+  "GJ-2025-0013887"
+ ]
+}

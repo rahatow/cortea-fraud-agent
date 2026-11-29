@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00145
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00145,Belfield Optics Inc,ACCT-933686579443,goods,REG-61922589,4170 Weaver Lane; Kettering Falls,-,2018-04-17,30,DAP buyer site

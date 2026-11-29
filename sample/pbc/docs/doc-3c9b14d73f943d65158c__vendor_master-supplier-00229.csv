@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00229
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00229,Wexbrook Seals LLC,ACCT-939278294887,goods,REG-59781941,4807 Cooper Avenue; Wexcombe,-,2025-07-10,45,DAP buyer site

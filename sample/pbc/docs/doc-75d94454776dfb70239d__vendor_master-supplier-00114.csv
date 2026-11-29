@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00114
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00114,Grenside Legal Services Corp,ACCT-818334216054,services,REG-24510985,5260 Harbor Street; Dunmore,-,2023-03-02,15,-

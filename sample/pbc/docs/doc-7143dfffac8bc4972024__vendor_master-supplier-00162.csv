@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00162
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00162,Lumway Power Systems Corp,ACCT-905942597651,goods,REG-71639650,7434 Foundry Lane; Tolland,-,2018-02-05,30,CPT buyer site

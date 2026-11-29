@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00219
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00219,Dellhaven Actuators LLC,ACCT-560717651128,goods,REG-80867861,8614 Weaver Lane; Marlow Heights,-,2019-01-30,45,CPT buyer site

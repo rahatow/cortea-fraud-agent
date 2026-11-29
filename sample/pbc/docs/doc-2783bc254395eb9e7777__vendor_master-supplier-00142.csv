@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00142
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00142,Havham Seals Inc,ACCT-625738009185,goods,REG-92173758,5914 Juniper Lane; Port Sorrel,2163 Mill Avenue; Tolland,2020-08-08,45,DAP buyer site

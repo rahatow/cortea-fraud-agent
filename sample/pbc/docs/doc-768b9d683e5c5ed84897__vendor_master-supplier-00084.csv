@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00084
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00084,Kilbridge Freight Corp,ACCT-595158175578,services,REG-17930260,2350 Canal Road; Harlow Bay,-,2020-11-23,30,-

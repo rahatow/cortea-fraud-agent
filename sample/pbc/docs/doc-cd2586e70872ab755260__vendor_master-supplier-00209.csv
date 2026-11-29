@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00209
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00209,Iskfield Staffing Inc,ACCT-214700669658,services,REG-17172534,474 Mill Road; Tolland,4413 Chapel Avenue; Port Sorrel,2023-03-21,15,-

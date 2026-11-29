@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00202
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00202,Estview Alloys Co,ACCT-342006412044,goods,REG-88610848,6523 Tannery Road; Port Sorrel,-,2022-01-06,30,DAP buyer site

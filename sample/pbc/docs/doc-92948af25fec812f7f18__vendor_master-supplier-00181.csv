@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00181
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00181,Dormill Vacuum Chambers Ltd,ACCT-739291431711,equipment,REG-18606453,7754 Harbor Street; Wexcombe,-,2019-01-17,15,DAP buyer site

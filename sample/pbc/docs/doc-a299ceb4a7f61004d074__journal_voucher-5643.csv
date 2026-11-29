@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000448
+Posting date,2025-02-25
+Journal entry,GJ-2025-0005643
+Journal type,payment
+Purpose,Wire payment - Pellhaven Surveyors per agreement
+Reason,per agreement - Pellhaven Surveyors
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,7025.90,
+CASH 001 Cash,,7025.90
+Total,7025.90,7025.90

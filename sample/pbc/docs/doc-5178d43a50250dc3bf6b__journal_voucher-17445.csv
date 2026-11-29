@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001332
+Posting date,2025-06-06
+Journal entry,GJ-2025-0017445
+Journal type,payment
+Purpose,Wire payment - Orlmere Realty per agreement
+Reason,per agreement - Orlmere Realty
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+UTILITIES 001 Utilities,9193.90,
+CASH 001 Cash,,9193.90
+Total,9193.90,9193.90

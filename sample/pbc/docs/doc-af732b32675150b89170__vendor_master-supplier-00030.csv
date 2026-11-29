@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00030
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00030,Belmont Cleaning Ltd,ACCT-646208491915,services,REG-37086000,6785 Granary Street; Ashby Cross,-,2024-08-07,30,-

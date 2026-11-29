@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0025429
+Records,"GJ-2025-0025429, GJ-2025-0028977, supplier-00042"
+Further changes,no
+Supplier onboarded on,2025-08-12
+Supplier onboarded by,Nico D. Garfield (p-00202)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-08-12 12:39,Morgan T. Fairbrook (p-00156),supplier-00042,vendors,record,-,created at request of p-00202

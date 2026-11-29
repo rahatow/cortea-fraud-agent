@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00210
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00210,Quormere Optics Inc,ACCT-381117986357,goods,REG-70035133,7412 Station Lane; Dunmore,-,2024-01-05,30,CPT buyer site

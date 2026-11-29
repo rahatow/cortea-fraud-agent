@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0040550
+Records,"GJ-2025-0040550, p-00245"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-02-18 13:59,Taylor N. Cromley (p-00203),p-00245,people,payroll_bank_ref,ACCT-876038116896,ACCT-889585921015
+2025-03-17 17:08,Nora L. Oakford (p-00245),p-00245,people,expense_bank_ref,-,ACCT-876038116896
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+None recorded,-,-,-,-

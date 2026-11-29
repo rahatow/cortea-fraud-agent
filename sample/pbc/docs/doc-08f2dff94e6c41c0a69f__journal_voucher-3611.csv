@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000342
+Posting date,2025-02-06
+Journal entry,GJ-2025-0003611
+Journal type,payment
+Purpose,Wire payment - Ravgate Legal Services Ltd settlement of account
+Reason,settlement of account - Ravgate Legal Services Ltd
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,17431.27,
+CASH 001 Cash,,17431.27
+Total,17431.27,17431.27

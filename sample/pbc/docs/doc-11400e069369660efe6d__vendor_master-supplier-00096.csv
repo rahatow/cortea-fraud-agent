@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00096
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00096,Jorport Propellant Systems LLC,ACCT-938411860130,goods,REG-85678479,2724 Orchard Road; Marlow Heights,-,2023-04-21,30,CPT buyer site

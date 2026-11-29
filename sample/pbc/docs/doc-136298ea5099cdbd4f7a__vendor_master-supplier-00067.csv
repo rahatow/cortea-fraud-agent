@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00067
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00067,Northbrook Seals Ltd,ACCT-248694264976,goods,REG-66974826,949 Chapel Avenue; Wexcombe,-,2023-09-23,30,DAP buyer site

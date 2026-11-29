@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0008587
+Records,"GJ-2025-0008587, p-00100"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-03-26 12:15,Anya N. Stockford (p-00333),p-00100,people,leave_date,-,2025-03-29
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-03-29,0.00,Anya N. Stockford (p-00333),HR-64475

@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0024512
+Records,"GJ-2025-0024512, GJ-2025-0020823, supplier-00216"
+Further changes,no
+Supplier onboarded on,2023-01-05
+Supplier onboarded by,Bruno L. Caldworth (p-00294)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-07 09:25,Mei P. Hartson (p-00169),GJ-2025-0020823,purchases,dup_check,flagged,overridden

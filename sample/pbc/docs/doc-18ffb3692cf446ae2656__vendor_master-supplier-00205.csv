@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00205
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00205,Kelmere Radiation Electronics Co,ACCT-707569237133,goods,REG-25877024,4366 Granary Road; Kettering Falls,4890 Foundry Avenue; Eastmere,2021-11-10,5,DAP buyer site

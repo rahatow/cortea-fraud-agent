@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00212
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00212,Havford Actuators Inc,ACCT-357587028314,goods,REG-24021568,3578 Chapel Street; Marlow Heights,-,2019-02-22,45,DDP buyer site

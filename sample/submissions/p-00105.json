@@ -1,0 +1,37 @@
+{
+ "name": "Nora S. Keston",
+ "employee_id": "903900",
+ "transaction_ids": [
+  "GJ-2025-0010262",
+  "GJ-2025-0012132",
+  "GJ-2025-0020869",
+  "GJ-2025-0030313",
+  "GJ-2025-0030489",
+  "GJ-2025-0012783",
+  "GJ-2025-0020924",
+  "GJ-2025-0010418"
+ ],
+ "document_ids": [
+  "doc-b5e6ac808b130cba629f",
+  "doc-f41c359be9f31eadab19",
+  "doc-c252c480677b232a4df5"
+ ],
+ "reasoning": "Nora S. Keston (p-00105, Department manager) benefited from supplier owned by an employee. Nora S. Keston accepted 3 delivery(ies) of Ostmark Actuators Inc that stores never logged; the supplier's bank account ACCT-606419815288 is held at 2613 Station Street; Brightwater, the home address of Nora S. Keston (p-00105). Of the 8 cited ledger entries, 4 are payments out of the company, 2,773.36 in total; the cited documents tie the money to this person or their household. Staff who only processed the entries as part of their job (Aisha V. Blackwick, Vera H. Marlcombe) are not named.",
+ "_scheme_id": 1,
+ "_case_id": "F-001",
+ "_pbc_ids": [
+  "GJ-2025-0010262",
+  "GJ-2025-0012132",
+  "GJ-2025-0020869",
+  "GJ-2025-0030313",
+  "GJ-2026-0044463"
+ ],
+ "_traps_checked": [
+  "p-00159",
+  "p-00236"
+ ],
+ "_approved_by": "",
+ "_second_reviewer": "",
+ "_benefit_link": "Nora S. Keston accepted 3 delivery(ies) of Ostmark Actuators Inc that stores never logged; the supplier's bank account ACCT-606419815288 is held at 2613 Station Street; Brightwater, the home address of Nora S. Keston (p-00105)",
+ "_guard": "READY_FOR_REVIEW"
+}

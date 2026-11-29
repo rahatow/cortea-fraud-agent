@@ -1,0 +1,12 @@
+Record,Account statement extract
+Source,Dunmore Credit Bank
+Period,2025-01-01..2026-01-31
+Account,ACCT-124220711502
+Period from,2025-01-01
+Period to,2026-01-31
+Filter,entry=1245
+Items shown,all 1
+Opening balance,-
+
+Date,Journal entry,Description,Paid out,Paid in,Balance,Counterparty,Account
+2025-01-17,GJ-2025-0001245,Expense reimbursement EC-5248,140.88,-,-,Quinn K. Pemworth (p-00073),ACCT-762175731510

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00076
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00076,Wexhaven Optics Ltd,ACCT-645911121218,goods,REG-54470324,6867 Chapel Street; Wexcombe,-,2017-11-14,45,DAP buyer site

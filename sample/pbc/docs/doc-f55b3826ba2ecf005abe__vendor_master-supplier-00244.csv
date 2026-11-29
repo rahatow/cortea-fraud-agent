@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00244
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00244,Lumhaven Cleaning Co,ACCT-498414987872,services,REG-27578455,194 Harbor Street; Wexcombe,-,2024-06-24,45,-

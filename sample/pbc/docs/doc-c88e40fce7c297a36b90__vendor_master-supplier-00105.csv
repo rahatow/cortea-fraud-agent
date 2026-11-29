@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00105
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00105,Ixbridge Optics LLC,ACCT-647183219846,goods,REG-21629282,7645 Canal Lane; Wexcombe,-,2019-09-21,15,CPT buyer site

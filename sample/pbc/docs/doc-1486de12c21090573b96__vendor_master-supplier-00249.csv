@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00249
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00249,Havmark Test Labs Ltd,ACCT-963704432805,services,REG-17471750,188 Bridge Avenue; Eastmere,6044 Quarry Lane; Wexcombe,2024-11-02,45,-

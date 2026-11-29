@@ -1,0 +1,52 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-0092148080cf7ea3db5f",
+   "download_path": "/api/practice/documents/doc-0092148080cf7ea3db5f",
+   "filename": "journal_voucher-1.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-c1126c5d0a2eb8b047e4",
+   "download_path": "/api/practice/documents/doc-c1126c5d0a2eb8b047e4",
+   "filename": "entry_correspondence-1.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-4fcce33f0245c7849ff2",
+   "download_path": "/api/practice/documents/doc-4fcce33f0245c7849ff2",
+   "filename": "entry_change_history-1.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "06825dfa-427d-419e-84ad-39644ffb94f5",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0000001"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 39842691,
+  "metered_units": 825,
+  "question_documents": 0,
+  "requests": 825,
+  "source_requests": 0,
+  "transaction_units": 825,
+  "unique_transaction_ids": 825
+ }
+}

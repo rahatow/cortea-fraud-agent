@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00059
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00059,Esthaven Propellant Systems Co,ACCT-257476688259,goods,REG-70260623,5531 Canal Street; Port Sorrel,-,2025-04-15,30,DDP buyer site

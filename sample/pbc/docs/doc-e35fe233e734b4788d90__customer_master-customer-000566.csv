@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000566
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000566,Orlcliff Prospecting Corp,ACCT-838696292680,30,REG-56243103,2366 Cedar Lane; Port Sorrel,-,DDP buyer site,Anton L. Thornwick (p-00243)

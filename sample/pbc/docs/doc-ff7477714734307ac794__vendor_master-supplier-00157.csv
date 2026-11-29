@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00157
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00157,Dorham Staffing LLC,ACCT-382809025171,services,REG-47698524,7141 Granary Avenue; Harlow Bay,-,2025-10-06,30,-

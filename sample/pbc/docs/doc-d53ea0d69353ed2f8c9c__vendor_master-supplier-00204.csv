@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00204
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00204,Ravford Power Systems Co,ACCT-252196750663,goods,REG-70746285,1360 Larch Lane; Ashby Cross,-,2018-11-19,15,CPT buyer site

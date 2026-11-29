@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00101
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00101,Dellway Legal Services Ltd,ACCT-843605752679,services,REG-87803776,9189 Canal Lane; Marlow Heights,7359 Mill Street; Harlow Bay,2019-06-04,30,-

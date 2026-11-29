@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000617
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000617,Torland Ore Processing Inc,ACCT-803469818370,60,REG-27302253,5961 Larch Road; Eastmere,6648 Rowan Lane; Kettering Falls,DDP buyer site,Leslie K. Dunman (p-00115)

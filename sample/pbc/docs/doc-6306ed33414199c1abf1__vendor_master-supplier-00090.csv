@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00090
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00090,Camgate Seals Inc,ACCT-933384985260,goods,REG-19710723,3666 Orchard Street; Marlow Heights,-,2016-11-16,45,CPT buyer site

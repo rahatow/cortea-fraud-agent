@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00100
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00100,Kilside Power Systems LLC,ACCT-566162000773,goods,REG-46438855,4136 Linden Road; Eastmere,-,2018-07-18,30,DAP buyer site

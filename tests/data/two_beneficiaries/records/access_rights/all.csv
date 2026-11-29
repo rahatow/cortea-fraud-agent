@@ -1,0 +1,14 @@
+Record,System access rights listing
+Source,"Scenario C Fixture Manufacturing, Inc."
+Number,Access rights
+Filter,all
+
+Role,Title,Right
+ap,Accounts payable specialist,enter supplier invoices
+ap,Accounts payable specialist,edit payment bank details
+ap,Accounts payable specialist,override duplicate check
+ap,Accounts payable specialist,release payment runs
+ap_sup,Accounts payable supervisor,enter supplier invoices
+ap_sup,Accounts payable supervisor,file supplier bank notice
+buyer,Buyer,accept goods and services
+buyer,Buyer,request supplier onboarding

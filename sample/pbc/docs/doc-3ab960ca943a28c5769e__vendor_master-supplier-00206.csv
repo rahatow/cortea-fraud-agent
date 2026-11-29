@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00206
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00206,Jormill Automation Inc,ACCT-217295944259,equipment,REG-42734421,7908 Cooper Road; Marlow Heights,3485 Birch Street; Port Sorrel,2018-12-31,15,DDP buyer site

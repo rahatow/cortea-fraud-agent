@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000662
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000662,Pellway Mining Consortium Corp,ACCT-859838538619,15,REG-11219627,9326 Juniper Avenue; Port Sorrel,-,DDP buyer site,Grace M. Drayford (p-00161)

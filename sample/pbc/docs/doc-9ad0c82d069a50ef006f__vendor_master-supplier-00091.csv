@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00091
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00091,Falbrook Test Labs Inc,ACCT-833683643505,services,REG-19655962,5004 Cooper Street; Wexcombe,5688 Weaver Lane; Wexcombe,2023-09-06,30,-

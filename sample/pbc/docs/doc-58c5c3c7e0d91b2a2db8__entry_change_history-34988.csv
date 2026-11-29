@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0034988
+Records,"GJ-2025-0034988, GJ-2025-0029086, supplier-00229"
+Further changes,no
+Supplier onboarded on,2025-07-10
+Supplier onboarded by,Omar S. Stockwick (p-00012)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-10 15:53,Morgan T. Fairbrook (p-00156),supplier-00229,vendors,record,-,created at request of p-00012

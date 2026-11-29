@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0002545
+Records,"GJ-2025-0002545, p-00152"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-01-02 10:46,Kenji D. Oakley (p-00152),p-00152,people,expense_bank_ref,-,ACCT-920433406372
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+None recorded,-,-,-,-

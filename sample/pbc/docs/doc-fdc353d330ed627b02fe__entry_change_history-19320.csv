@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0019320
+Records,"GJ-2025-0019320, p-00094"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-06-25 13:32,Lucas F. Marlworth (p-00081),p-00094,people,leave_date,-,2025-06-28
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-06-28,0.00,Lucas F. Marlworth (p-00081),HR-17988

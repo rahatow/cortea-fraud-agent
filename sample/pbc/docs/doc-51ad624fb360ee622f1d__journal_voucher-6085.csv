@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000471
+Posting date,2025-02-28
+Journal entry,GJ-2025-0006085
+Journal type,interest_accrual
+Purpose,Interest accrual TL-01 2025-02
+Reason,Monthly interest accrued on the facility balance
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+INTEREST EXPENSE 001 Interest expense,18000.00,
+ACCRUED INTEREST 001 Accrued interest payable,,18000.00
+Total,18000.00,18000.00

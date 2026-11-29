@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00221
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00221,Dorfield Freight LLC,ACCT-121786132509,services,REG-11510095,9654 Granary Street; Marlow Heights,-,2018-10-31,30,-

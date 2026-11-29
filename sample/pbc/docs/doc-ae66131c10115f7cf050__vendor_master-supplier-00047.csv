@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00047
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00047,Galdale Machine Tools LLC,ACCT-395122039864,equipment,REG-69440223,4627 Meadow Street; Brightwater,-,2021-12-16,30,DDP buyer site

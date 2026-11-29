@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00185
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00185,Arbhaven Radiation Electronics LLC,ACCT-842466620919,goods,REG-77218660,140 Orchard Avenue; Marlow Heights,7231 Cedar Road; Kettering Falls,2019-02-08,45,DDP buyer site

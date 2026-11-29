@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000487
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000487,Havstone Extraction Inc,ACCT-203092364212,30,REG-66293181,1735 Juniper Lane; Port Sorrel,270 Foundry Lane; Brightwater,DAP buyer site,Omar F. Carrman (p-00053)

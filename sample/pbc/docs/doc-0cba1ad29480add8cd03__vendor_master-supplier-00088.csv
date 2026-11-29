@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00088
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00088,Zimport Fasteners LLC,ACCT-205627019869,goods,REG-94050304,6842 Granary Road; Wexcombe,-,2022-10-02,30,DAP buyer site

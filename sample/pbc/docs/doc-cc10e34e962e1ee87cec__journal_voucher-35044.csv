@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002613
+Posting date,2025-11-04
+Journal entry,GJ-2025-0035044
+Journal type,payment
+Purpose,Wire payment - Torham Capital membership dues
+Reason,membership dues - Torham Capital
+Prepared by,Kofi D. Mercombe (p-00197)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,11732.11,
+CASH 001 Cash,,11732.11
+Total,11732.11,11732.11

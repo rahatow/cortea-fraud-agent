@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00192
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00192,Braxford Propellant Systems Corp,ACCT-550078218498,goods,REG-93521450,8164 Cedar Road; Kettering Falls,-,2017-07-05,30,CPT buyer site

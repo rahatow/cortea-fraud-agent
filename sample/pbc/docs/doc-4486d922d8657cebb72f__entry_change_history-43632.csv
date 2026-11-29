@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0043632
+Records,"GJ-2026-0043632, GJ-2026-0042053, supplier-00004"
+Further changes,no
+Supplier onboarded on,2025-02-18
+Supplier onboarded by,Lena T. Winley (p-00349)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-02-18 09:54,Morgan T. Fairbrook (p-00156),supplier-00004,vendors,record,-,created at request of p-00349

@@ -1,0 +1,45 @@
+{
+ "name": "Lucas K. Fairmore",
+ "employee_id": "170658",
+ "transaction_ids": [
+  "GJ-2025-0015702",
+  "GJ-2025-0015788",
+  "GJ-2025-0019325",
+  "GJ-2025-0022735",
+  "GJ-2025-0026091",
+  "GJ-2025-0029711",
+  "GJ-2025-0033527",
+  "GJ-2025-0037332",
+  "GJ-2025-0040943",
+  "GJ-2026-0044192",
+  "GJ-2025-0019413",
+  "GJ-2025-0022824",
+  "GJ-2025-0026180",
+  "GJ-2025-0029800",
+  "GJ-2025-0033616",
+  "GJ-2025-0037421",
+  "GJ-2025-0041030",
+  "GJ-2026-0044279"
+ ],
+ "document_ids": [
+  "doc-236ba9efc229495df483",
+  "doc-652ad618c1161c3ca65b",
+  "doc-2b5333ed128cf632307c",
+  "doc-c1405c58767b9e815646",
+  "doc-1a86168bf0a986bc5bf6",
+  "doc-5d2f56c62dc801edd6e0"
+ ],
+ "reasoning": "Lucas K. Fairmore (p-00343, HR business partner) benefited from payroll to someone who isn't there. ACCT-779773792037 is an account of Lucas K. Fairmore (p-00343). Mei V. Elmson holds ACCT-952754772559; Mei V. Elmson is Lucas K. Fairmore's partner, same address (4258 Quarry Avenue; Brightwater). Of the 18 cited ledger entries, 18 are payments out of the company, 164,232.36 in total; the cited documents tie the money to this person or their household. ",
+ "_scheme_id": 5,
+ "_case_id": "F-004",
+ "_pbc_ids": [
+  "GJ-2025-0002062",
+  "GJ-2025-0015702",
+  "GJ-2025-0015788"
+ ],
+ "_traps_checked": [],
+ "_approved_by": "",
+ "_second_reviewer": "",
+ "_benefit_link": "ACCT-779773792037 is an account of Lucas K. Fairmore (p-00343); Mei V. Elmson holds ACCT-952754772559; Mei V. Elmson is Lucas K. Fairmore's partner, same address (4258 Quarry Avenue; Brightwater)",
+ "_guard": "READY_FOR_REVIEW"
+}

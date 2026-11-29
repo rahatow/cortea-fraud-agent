@@ -1,0 +1,24 @@
+{
+ "name": "Omar F. Carrman",
+ "employee_id": "699445",
+ "transaction_ids": [
+  "GJ-2025-0040125",
+  "GJ-2025-0040464",
+  "GJ-2025-0040465",
+  "GJ-2025-0040585",
+  "GJ-2025-0040586",
+  "GJ-2025-0041383",
+  "GJ-2025-0041384",
+  "GJ-2026-0042076",
+  "GJ-2026-0042901",
+  "GJ-2026-0043463",
+  "GJ-2026-0043509"
+ ],
+ "document_ids": [
+  "doc-8506202426af32c4c665",
+  "doc-3cf5b98d9657592d1367",
+  "doc-730c6bad5449671d32fc"
+ ],
+ "reasoning": "Omar F. Carrman (p-00053, account executive) is the sales representative on four invoices booked just before the 2025 year-end and credited just after it: INV-40406 (17 Dec), INV-40474 (22 Dec), INV-40498 (23 Dec) and INV-40585 (29 Dec), credited on 5, 13 and 19 January 2026 by credit notes CN-40703, CN-40857, CN-40965 and CN-40974. incentive_statement-p-00053.csv lists these four invoices under 'Invoices credited after the period', 40,164.68 in total, against a Q4 target of 6,536,200.00 and booked sales of 6,446,356.33. credit_note-42076.html gives 'goods returned' as the reason; sales_order-41383.html names him as the representative. Revenue was booked in the wrong period to approach the quarterly target.",
+ "_pbc_ids": []
+}

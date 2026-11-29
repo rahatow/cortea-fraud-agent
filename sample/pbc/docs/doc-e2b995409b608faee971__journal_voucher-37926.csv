@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002787
+Posting date,2025-11-26
+Journal entry,GJ-2025-0037926
+Journal type,reclass
+Purpose,Reclass marketing per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Cyrus C. Halworth (p-00326)
+Approval route,override
+Approval recorded by,Cyrus C. Halworth (p-00326)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+MARKETING 001 Marketing,8952.43,
+OFFICE 001 Office and supplies,,8952.43
+Total,8952.43,8952.43

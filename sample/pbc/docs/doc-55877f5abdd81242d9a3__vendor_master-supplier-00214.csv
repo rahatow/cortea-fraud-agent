@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00214
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00214,Grenhaven Machine Tools Co,ACCT-262406226845,equipment,REG-75960339,6142 Canal Street; Tolland,-,2020-04-21,45,DAP buyer site

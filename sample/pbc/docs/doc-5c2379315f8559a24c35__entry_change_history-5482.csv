@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0005482
+Records,"GJ-2025-0005482, p-00111"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-01-29 13:23,Rafael B. Radson (p-00029),p-00111,people,leave_date,-,2025-02-01
+2025-02-03 11:40,Helen B. Oakfield (p-00088),p-00111,people,payroll_bank_ref,ACCT-504820441826,ACCT-282997543167
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-02-01,0.00,Rafael B. Radson (p-00029),HR-54063

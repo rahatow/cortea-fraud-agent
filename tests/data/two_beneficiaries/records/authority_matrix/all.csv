@@ -1,0 +1,10 @@
+Record,Authority matrix
+Source,"Scenario C Fixture Manufacturing, Inc."
+Number,Authority matrix
+
+Role,Title,Approval limit,Scope
+cfo,Chief financial officer,Unlimited,all
+fin_mgr,Finance manager,50000.00,own function
+ap_sup,Accounts payable supervisor,10000.00,own function
+ap,Accounts payable specialist,0.00,own function
+buyer,Buyer,5000.00,own function

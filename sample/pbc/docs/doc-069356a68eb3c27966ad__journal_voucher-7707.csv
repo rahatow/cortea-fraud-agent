@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000613
+Posting date,2025-03-17
+Journal entry,GJ-2025-0007707
+Journal type,payment
+Purpose,Wire payment - Arbview Leasing per agreement
+Reason,per agreement - Arbview Leasing
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+FREIGHT 001 Freight and logistics,7257.54,
+CASH 001 Cash,,7257.54
+Total,7257.54,7257.54

@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001063
+Posting date,2025-05-07
+Journal entry,GJ-2025-0013798
+Journal type,payment
+Purpose,Wire payment - Arbview Leasing per agreement
+Reason,per agreement - Arbview Leasing
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,11508.06,
+CASH 001 Cash,,11508.06
+Total,11508.06,11508.06

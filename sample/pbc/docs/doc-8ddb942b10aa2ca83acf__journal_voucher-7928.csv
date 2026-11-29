@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000626
+Posting date,2025-03-18
+Journal entry,GJ-2025-0007928
+Journal type,bank_fee
+Purpose,Arrangement fee RCF-01 Fenford Bank Corp
+Reason,Facility arrangement fee
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+BANK FEES 001 Bank charges,3000.00,
+CASH 001 Cash,,3000.00
+Total,3000.00,3000.00

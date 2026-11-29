@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00143
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00143,Kilington Optics LLC,ACCT-654466292386,goods,REG-54837346,343 Orchard Avenue; Ashby Cross,7881 Rowan Avenue; Wexcombe,2017-05-16,15,DDP buyer site

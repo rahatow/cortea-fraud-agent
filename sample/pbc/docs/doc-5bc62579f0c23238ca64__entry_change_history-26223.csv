@@ -1,0 +1,14 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0026223
+Records,"GJ-2025-0026223, p-00136"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-16 16:24,Aisha T. Pemson (p-00118),p-00136,people,leave_date,-,2025-07-19
+2025-07-20 12:10,Taylor N. Cromley (p-00203),p-00136,people,payroll_status,leaver,active
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+accrued_leave_payout,2025-07-19,1094.63,Maria S. Thornman (p-00318),HR-76768
+termination,2025-07-19,0.00,Aisha T. Pemson (p-00118),HR-14577

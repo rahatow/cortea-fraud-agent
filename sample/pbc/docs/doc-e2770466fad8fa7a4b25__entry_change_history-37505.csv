@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0037505
+Records,"GJ-2025-0037505, p-00316"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-11-02 14:17,Aisha T. Pemson (p-00118),p-00316,people,leave_date,-,2025-11-05
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-11-05,0.00,Aisha T. Pemson (p-00118),HR-20514

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00131
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00131,Jorway Launch Brokers Co,ACCT-724569926069,services,REG-97007743,1716 Juniper Street; Brightwater,971 Meadow Road; Brightwater,2018-03-05,30,-

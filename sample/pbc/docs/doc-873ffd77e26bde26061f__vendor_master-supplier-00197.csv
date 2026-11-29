@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00197
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00197,Monpoint Propellant Systems Ltd,ACCT-236578910589,goods,REG-64019206,5727 Cedar Street; Wexcombe,-,2024-07-02,15,DDP buyer site

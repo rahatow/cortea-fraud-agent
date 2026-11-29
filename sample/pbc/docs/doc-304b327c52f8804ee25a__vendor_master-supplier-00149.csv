@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00149
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00149,Ostiton Seals Inc,ACCT-865584367342,goods,REG-74692318,2873 Birch Street; Tolland,-,2021-12-25,5,DDP buyer site

@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0029804
+Records,"GJ-2025-0029804, p-00001"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-09-21 16:12,Rafael B. Radson (p-00029),p-00001,people,leave_date,-,2025-09-24
+2025-09-29 14:28,Jonas W. Caldfield (p-00151),p-00001,people,payroll_bank_ref,ACCT-992079169666,ACCT-622986073392
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-09-24,0.00,Rafael B. Radson (p-00029),HR-13739

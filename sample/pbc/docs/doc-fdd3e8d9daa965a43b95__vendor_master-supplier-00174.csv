@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00174
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00174,Vexmont Propellant Systems LLC,ACCT-476144579829,goods,REG-63948639,6371 Canal Street; Kettering Falls,-,2023-10-17,30,CPT buyer site

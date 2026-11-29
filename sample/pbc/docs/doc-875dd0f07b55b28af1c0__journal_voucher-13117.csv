@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000980
+Posting date,2025-05-01
+Journal entry,GJ-2025-0013117
+Journal type,payment
+Purpose,Wire payment - Dellgate Cleaning Co settlement of account
+Reason,settlement of account - Dellgate Cleaning Co
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,90230.46,
+CASH 001 Cash,,90230.46
+Total,90230.46,90230.46

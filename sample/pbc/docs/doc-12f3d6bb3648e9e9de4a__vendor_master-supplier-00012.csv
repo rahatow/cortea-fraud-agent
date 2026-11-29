@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00012
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00012,Selvard Consulting Co,ACCT-175747772490,services,REG-29274772,6889 Chapel Road; Kettering Falls,9814 Cedar Lane; Harlow Bay,2024-01-20,30,-

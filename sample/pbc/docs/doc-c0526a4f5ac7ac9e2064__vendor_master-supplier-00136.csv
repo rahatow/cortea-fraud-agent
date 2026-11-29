@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00136
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00136,Nevmont Fasteners Corp,ACCT-846876704780,goods,REG-43742024,240 Tannery Street; Eastmere,-,2018-12-24,45,DAP buyer site

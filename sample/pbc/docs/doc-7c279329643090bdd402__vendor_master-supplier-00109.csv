@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00109
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00109,Monwick Staffing Co,ACCT-722943878799,services,REG-99793005,8445 Linden Street; Marlow Heights,661 Cooper Avenue; Dunmore,2023-01-10,15,-

@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002190
+Posting date,2025-09-22
+Journal entry,GJ-2025-0029266
+Journal type,payment
+Purpose,Wire payment - Greniton Counsel per agreement
+Reason,per agreement - Greniton Counsel
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,1533.89,
+CASH 001 Cash,,1533.89
+Total,1533.89,1533.89

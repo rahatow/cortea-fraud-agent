@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00133
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00133,Camwell Fasteners Co,ACCT-743416301937,goods,REG-88144344,7742 Granary Avenue; Eastmere,-,2019-07-25,30,DAP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00242
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00242,Falshire Propellant Systems Inc,ACCT-110550849489,goods,REG-94855450,7276 Juniper Lane; Wexcombe,-,2018-12-16,30,DDP buyer site

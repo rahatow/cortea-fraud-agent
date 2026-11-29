@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00103
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00103,Arbcrest Consulting LLC,ACCT-980500846951,services,REG-21567014,2703 Foundry Lane; Tolland,4310 Rowan Road; Kettering Falls,2019-11-30,30,-

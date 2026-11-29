@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00045
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00045,Jorfield Launch Brokers Inc,ACCT-723218988085,services,REG-17958361,1653 Weaver Avenue; Ashby Cross,-,2024-06-26,30,-

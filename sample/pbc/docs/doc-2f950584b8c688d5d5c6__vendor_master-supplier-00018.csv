@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00018
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00018,Quixport Test Rigs Ltd,ACCT-592429145553,equipment,REG-46364025,4809 Linden Road; Ashby Cross,1113 Cedar Lane; Eastmere,2023-04-03,15,CPT buyer site

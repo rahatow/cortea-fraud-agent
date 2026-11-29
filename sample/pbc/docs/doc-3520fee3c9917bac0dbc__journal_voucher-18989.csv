@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001431
+Posting date,2025-06-23
+Journal entry,GJ-2025-0018989
+Journal type,reclass
+Purpose,Reclass office and supplies per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+OFFICE 001 Office and supplies,3040.86,
+FREIGHT 001 Freight and logistics,,3040.86
+Total,3040.86,3040.86

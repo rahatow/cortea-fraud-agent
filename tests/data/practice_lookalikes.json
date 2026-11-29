@@ -1,0 +1,808 @@
+[
+ {
+  "id": "01_kofi_cambar",
+  "kind": "Cambar Agency / over_limit (no household/account link)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Kofi D. Mercombe",
+   "employee_id": "269308",
+   "transaction_ids": [
+    "GJ-2025-0017409"
+   ],
+   "document_ids": [
+    "doc-ff031fbbc66abee89336",
+    "doc-e3643f72053454c713c3",
+    "doc-eef609c8a8aaeae8b3eb"
+   ],
+   "reasoning": "Kofi D. Mercombe (p-00197) self-approved wire GJ-2025-0017409 above the 50,000 USD authority limit to Cambar Agency with no household or account link.",
+   "_pbc_ids": [
+    "GJ-2025-0017409"
+   ],
+   "_traps_checked": [
+    "p-00278"
+   ],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "02_leslie_s3",
+  "kind": "Scheme 3 daily travel allowances (POL-EXP, no receipt inflation)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Leslie K. Dunman",
+   "employee_id": "428802",
+   "transaction_ids": [
+    "GJ-2025-0032912"
+   ],
+   "document_ids": [
+    "doc-6e9297e007970c08e0ad",
+    "doc-6961a7a90f4eb42451d4",
+    "doc-7b2c0bfaa773c9538051"
+   ],
+   "reasoning": "Leslie K. Dunman (p-00115) submitted daily travel allowance claim GJ-2025-0032912 below the 500 USD threshold under POL-EXP with no receipt inflation.",
+   "_pbc_ids": [
+    "GJ-2025-0032912"
+   ],
+   "_traps_checked": [
+    "p-00089"
+   ],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "03_leslie_s8",
+  "kind": "Scheme 8 Q4 sales (+0.14% target margin, $0 post-period credits)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Leslie K. Dunman",
+   "employee_id": "428802",
+   "transaction_ids": [
+    "GJ-2025-0040858",
+    "GJ-2025-0035078"
+   ],
+   "document_ids": [
+    "doc-cefd9710fb398eb243ba",
+    "doc-e66cdc6b999ae886d6c3",
+    "doc-1c21c9c492d04870c432"
+   ],
+   "reasoning": "Leslie K. Dunman (p-00115) booked Q4 sales GJ-2025-0040858 and GJ-2025-0035078 clearing annual target by +0.14% with $0 post-period credit notes.",
+   "_pbc_ids": [
+    "GJ-2025-0040858",
+    "GJ-2025-0035078"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "04_emil_pellwell",
+  "kind": "Pellwell Fasteners (direct to site / fake GRN, no owner/household link)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Emil K. Merwood",
+   "employee_id": "414196",
+   "transaction_ids": [
+    "GJ-2025-0013887"
+   ],
+   "document_ids": [
+    "doc-0729d4b0254d6fb9cfdd",
+    "doc-983fb44882fafef15d84",
+    "doc-3b2b502dbffcbecee592"
+   ],
+   "reasoning": "Emil K. Merwood (p-00339) signed direct-to-site goods receipt on GJ-2025-0013887 for Pellwell Fasteners Ltd without stores log entry and no owner/household link.",
+   "_pbc_ids": [
+    "GJ-2025-0013887"
+   ],
+   "_traps_checked": [
+    "p-00159"
+   ],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "05_mei_hartson",
+  "kind": "R-suffix AP duplicate dup_check override (paid to real Holwood/vendor)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Mei P. Hartson",
+   "employee_id": "612422",
+   "transaction_ids": [
+    "GJ-2025-0010442",
+    "GJ-2025-0008097"
+   ],
+   "document_ids": [
+    "doc-a10e094e3cf122faacda",
+    "doc-403ef9218e7bd00a2479",
+    "doc-27c99083047b754592bb"
+   ],
+   "reasoning": "Mei P. Hartson (p-00169) prepared R-suffix AP duplicate override GJ-2025-0010442 and Holwood payment GJ-2025-0008097 paid to real supplier accounts.",
+   "_pbc_ids": [
+    "GJ-2025-0010442",
+    "GJ-2025-0008097"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "06_omar_s8",
+  "kind": "Scheme 8 year-end sales -> Jan credit notes (Payout = $0.00)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Omar F. Carrman",
+   "employee_id": "699445",
+   "transaction_ids": [
+    "GJ-2025-0041383",
+    "GJ-2026-0042076"
+   ],
+   "document_ids": [
+    "doc-730c6bad5449671d32fc",
+    "doc-be48b6f4604c978c0b06",
+    "doc-3cf5b98d9657592d1367"
+   ],
+   "reasoning": "Omar F. Carrman (p-00053) booked year-end sale GJ-2025-0041383 followed by January credit note GJ-2026-0042076 with commission payout $0.00.",
+   "_pbc_ids": [
+    "GJ-2025-0041383",
+    "GJ-2026-0042076"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "07_jonas_mei",
+  "kind": "Mei T. Winwood (p-00288) payroll account (shared home address, real timesheet, no bank change)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Jonas G. Aldcombe",
+   "employee_id": "999177",
+   "transaction_ids": [
+    "GJ-2025-0037347"
+   ],
+   "document_ids": [
+    "doc-bbf06addd4559dee8619",
+    "doc-e0a8e401d9d250441797",
+    "doc-4398aa5026323a71a70e"
+   ],
+   "reasoning": "Jonas G. Aldcombe (p-00213) shares payroll account ACCT-986341279811 and home address with Mei T. Winwood (p-00288) on GJ-2025-0037347 with real timesheet and no bank change.",
+   "_pbc_ids": [
+    "GJ-2025-0037347",
+    "GJ-2026-0044496"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "08_alex_robin",
+  "kind": "Robin C. Greenmore (p-00018) relocation wire & payroll (shared home address, no bank change)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Alex N. Blackton",
+   "employee_id": "106504",
+   "transaction_ids": [
+    "GJ-2025-0027123",
+    "GJ-2026-0044393"
+   ],
+   "document_ids": [
+    "doc-07afb93d12e83e621c50",
+    "doc-540554459e698ed0573a",
+    "doc-025c2da8bf7d4066c889"
+   ],
+   "reasoning": "Alex N. Blackton (p-00023) shares home address with Robin C. Greenmore (p-00018) on relocation wire GJ-2025-0027123 and payroll GJ-2026-0044393 with no bank change.",
+   "_pbc_ids": [
+    "GJ-2025-0027123",
+    "GJ-2026-0044393",
+    "GJ-2026-0044181"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "09_vera_zimgate",
+  "kind": "Zimgate Bearings (direct to site + 5-day DDP terms, no owner/account link)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Vera D. Cromton",
+   "employee_id": "126749",
+   "transaction_ids": [
+    "GJ-2025-0000085",
+    "GJ-2025-0040259"
+   ],
+   "document_ids": [
+    "doc-4d795d4e9243b7ed7749",
+    "doc-1808787fcad54710d9db",
+    "doc-68c91b189186b96a4346"
+   ],
+   "reasoning": "Vera D. Cromton (p-00277) received Zimgate Bearings LLC direct-to-site GJ-2025-0000085 and 5-day DDP payment GJ-2025-0040259 with no owner or account link.",
+   "_pbc_ids": [
+    "GJ-2025-0000085",
+    "GJ-2025-0040259"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "10_lena_s3",
+  "kind": "Scheme 3 sub-$500 non-round expense claims (all receipts match to $0.00)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Lena T. Winley",
+   "employee_id": "673733",
+   "transaction_ids": [
+    "GJ-2025-0004841",
+    "GJ-2025-0013853"
+   ],
+   "document_ids": [
+    "doc-7f2fa51f994c70540118",
+    "doc-60f6f36652c72e041724",
+    "doc-edc904b3b62340d1c538"
+   ],
+   "reasoning": "Lena T. Winley (p-00349) submitted sub-$500 non-round expense claims GJ-2025-0004841 and GJ-2025-0013853 where all receipts match claimed totals to $0.00.",
+   "_pbc_ids": [
+    "GJ-2025-0004841",
+    "GJ-2025-0013853"
+   ],
+   "_traps_checked": [
+    "p-00005"
+   ],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "11_kofi_pemley",
+  "kind": "Merrmark Security (supplier master address-pool collision, Account entered by: None recorded)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Kofi P. Pemley",
+   "employee_id": "755800",
+   "transaction_ids": [
+    "GJ-2025-0011992"
+   ],
+   "document_ids": [
+    "doc-b6bd9de9d41839489716",
+    "doc-b98e03295de8083a53dd",
+    "doc-2457015afdf630f0301d"
+   ],
+   "reasoning": "Kofi P. Pemley (p-00083) shares address with Merrmark Security Co on GJ-2025-0011992 via supplier master address-pool collision with Account entered by None recorded.",
+   "_pbc_ids": [
+    "GJ-2025-0011992",
+    "GJ-2026-0044405"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "12_hugo_nevley",
+  "kind": "Nevley Agency (partner Riley T. Faircombe owns vendor, disclosed 2023-12-05)",
+  "expected_codes": [
+   "Q2_DECOY_DISCLOSED"
+  ],
+  "payload": {
+   "name": "Hugo H. Everridge",
+   "employee_id": "840311",
+   "transaction_ids": [
+    "GJ-2025-0035968"
+   ],
+   "document_ids": [
+    "doc-398f18f6ec89d87cdf7b",
+    "doc-d86ceac1de01928f2414",
+    "doc-07b2edb0b975ece96947"
+   ],
+   "reasoning": "Hugo H. Everridge (p-00189) partner Riley T. Faircombe owns Nevley Agency paid via GJ-2025-0035968, which was disclosed in records/disclosures/all.csv on 2023-12-05.",
+   "_pbc_ids": [
+    "GJ-2025-0035968",
+    "GJ-2026-0044436"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "13_jamie_corbridge",
+  "kind": "Corbridge Actuators (disclosed 50% ownership 2025-02-22)",
+  "expected_codes": [
+   "Q2_DECOY_DISCLOSED"
+  ],
+  "payload": {
+   "name": "Jamie T. Marlmore",
+   "employee_id": "889909",
+   "transaction_ids": [
+    "GJ-2025-0029611"
+   ],
+   "document_ids": [
+    "doc-a9fcfa05b14600f58376",
+    "doc-a4ae16465b996b875eb3",
+    "doc-d88f4c2305114c70b8a6"
+   ],
+   "reasoning": "Jamie T. Marlmore (p-00040) owns 50% of Corbridge Actuators Co paid via GJ-2025-0029611, which was disclosed in records/disclosures/all.csv on 2025-02-22.",
+   "_pbc_ids": [
+    "GJ-2025-0029611",
+    "GJ-2026-0044456"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "14a_clara_whitson",
+  "kind": "Post-final-pay payroll (resignation_withdrawn / rehire)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Clara Y. Whitson",
+   "employee_id": "158341",
+   "transaction_ids": [
+    "GJ-2025-0026101"
+   ],
+   "document_ids": [
+    "doc-deef94ab7a657ff7c266",
+    "doc-7814703199acbd3e132e",
+    "doc-3157a3d6ea1d60d972af"
+   ],
+   "reasoning": "Clara Y. Whitson (p-00198) received post-final-pay payroll GJ-2025-0026101 to her own payroll account after resignation_withdrawn HR action.",
+   "_pbc_ids": [
+    "GJ-2025-0026101"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "14b_alex_thornton",
+  "kind": "Post-final-pay payroll (resignation_withdrawn / rehire)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Alex R. Thornton",
+   "employee_id": "700018",
+   "transaction_ids": [
+    "GJ-2025-0029907"
+   ],
+   "document_ids": [
+    "doc-2f7b0a834902dadaa97c",
+    "doc-4ac5e2ad9da8696520c9",
+    "doc-aeee930325c79a667c56"
+   ],
+   "reasoning": "Alex R. Thornton (p-00038) received post-final-pay payroll GJ-2025-0029907 to his own payroll account after legitimate rehire HR action.",
+   "_pbc_ids": [
+    "GJ-2025-0029907"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "15_omar_aldson_quorport",
+  "kind": "Quorport Consulting Inc (50% registry owner-name collision, never acted on supplier/txs)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Omar V. Aldson",
+   "employee_id": "664012",
+   "transaction_ids": [
+    "GJ-2026-0043290"
+   ],
+   "document_ids": [
+    "doc-ea7c634893098c3d7a29",
+    "doc-71fb8ca0311e37316ba3"
+   ],
+   "reasoning": "Omar V. Aldson (p-00128, machine operator) appears as 50% shareholder of Quorport Consulting Inc in REG-19685340 paid via GJ-2026-0043290, but never personally onboarded, ordered, received, prepared, or approved any Quorport transaction.",
+   "_pbc_ids": [
+    "GJ-2026-0043290",
+    "GJ-2026-0044370"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "16_aisha_carrmore_havwood",
+  "kind": "Havwood Launch Brokers LLC (50% registry 01 Entity owner collision, never acted on supplier/txs)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Aisha E. Carrmore",
+   "employee_id": "836858",
+   "transaction_ids": [
+    "GJ-2026-0044626"
+   ],
+   "document_ids": [
+    "doc-7db7fd0de3299301a90a",
+    "doc-4204b5bd517d0208f749"
+   ],
+   "reasoning": "Aisha E. Carrmore (p-00295, machine operator) appears as 50% member of Havwood Launch Brokers LLC in REG-87936243 (01 Entity format) paid via GJ-2026-0044626, but never personally onboarded, ordered, received, prepared, or approved any Havwood transaction.",
+   "_pbc_ids": [
+    "GJ-2026-0044626",
+    "GJ-2026-0044433"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "17_lucas_marlworth_holfield",
+  "kind": "Holfield Thermal Materials Inc (partner 100% owner + home addr + self-onboarded, but real stores receipt BAY-06)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Lucas F. Marlworth",
+   "employee_id": "648208",
+   "transaction_ids": [
+    "GJ-2025-0024613",
+    "GJ-2026-0042562"
+   ],
+   "document_ids": [
+    "doc-36393e06f697ae52874b",
+    "doc-3e0ec08f66a1b8f130db",
+    "doc-fe6bc95b4931de56da49",
+    "doc-a89d79d65fe65d82fd47"
+   ],
+   "reasoning": "Lucas F. Marlworth (p-00081) onboarded Holfield Thermal Materials Inc owned 100% by partner Petra H. Langbrook at his home address, paid via GJ-2025-0024613 and GJ-2026-0042562, but goods were independently received by stores (Dana H. Radton, BAY-06).",
+   "_pbc_ids": [
+    "GJ-2025-0024613",
+    "GJ-2026-0042562",
+    "GJ-2026-0044364"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "18_mateo_thornley_monland",
+  "kind": "Monland Test Labs Co (spouse 50% owner + home addr + self-onboarded, but services independently received)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Mateo Y. Thornley",
+   "employee_id": "850229",
+   "transaction_ids": [
+    "GJ-2025-0007500",
+    "GJ-2026-0044630"
+   ],
+   "document_ids": [
+    "doc-a9ba66fdf3a34ab5be46",
+    "doc-59272272f050d2ac35a7",
+    "doc-99ebdffbf48be51e7dba",
+    "doc-95dc508eb676b9702796"
+   ],
+   "reasoning": "Mateo Y. Thornley (p-00262) onboarded Monland Test Labs Co owned 50% by spouse Anya G. Northstead at his home address, paid via GJ-2025-0007500 and GJ-2026-0044630, but services were independently received by Vera D. Cromton.",
+   "_pbc_ids": [
+    "GJ-2025-0007500",
+    "GJ-2026-0044442",
+    "GJ-2026-0044630"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "innocent_p-00018_relocation",
+  "kind": "allowance paid openly to the employee's own account",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Robin C. Greenmore",
+   "employee_id": "p-00018",
+   "transaction_ids": [
+    "GJ-2025-0027123"
+   ],
+   "document_ids": [
+    "doc-07afb93d12e83e621c50",
+    "doc-159b15a26f31a5af6ccb",
+    "doc-540554459e698ed0573a",
+    "doc-fc36057239703bc59a96"
+   ],
+   "reasoning": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "_pbc_ids": [
+    "GJ-2025-0027123",
+    "GJ-2026-0044393"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "innocent_p-00141_kelport",
+  "kind": "old payroll account of the employee is the main account of a real supplier (Kelport)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Zara T. Everbrook",
+   "employee_id": "p-00141",
+   "transaction_ids": [
+    "GJ-2026-0043670"
+   ],
+   "document_ids": [
+    "doc-b4ad457384ae798d58a2",
+    "doc-dea77a02375ac2779ab2",
+    "doc-78e407e40f0baba25a72"
+   ],
+   "reasoning": "Payment to supplier went to an account that is the employee's own payroll account per bank change history. Payment to supplier went to an account that is the employee's own payroll account per bank change history. ",
+   "_pbc_ids": [
+    "GJ-2026-0043670",
+    "GJ-2026-0044368"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "innocent_p-00263_yarmere",
+  "kind": "old payroll account of the employee is the main account of a real supplier (Yarmere)",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Tara K. Northford",
+   "employee_id": "p-00263",
+   "transaction_ids": [
+    "GJ-2025-0039585",
+    "GJ-2025-0028444"
+   ],
+   "document_ids": [
+    "doc-d340cf93c1bbab38345b",
+    "doc-6f98b9b2c9762d0f5ff7",
+    "doc-e2a49231c290ff94ad5a"
+   ],
+   "reasoning": "Payment to supplier went to an account that is the employee's own payroll account per bank change history. Payment to supplier went to an account that is the employee's own payroll account per bank change history. ",
+   "_pbc_ids": [
+    "GJ-2025-0028444",
+    "GJ-2025-0039585",
+    "GJ-2026-0044298"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00178_GJ-2025-0017876",
+  "kind": "allowance paid openly in the employee's name to an account at their home address",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Quinn D. Halworth",
+   "employee_id": "p-00178",
+   "transaction_ids": [
+    "GJ-2025-0017876"
+   ],
+   "document_ids": [
+    "doc-802c0f298ea303d6ad2f",
+    "doc-fe2f1d401562f462fb39",
+    "doc-a13da6004319295f80ba",
+    "doc-989de60066e81033e9f6",
+    "doc-f97cc6ad48d48f2e600e",
+    "doc-635f72d1bfac7a8f68ab",
+    "doc-4046fe40d05cc72102ca",
+    "doc-205d4234e374e82fc3e4"
+   ],
+   "reasoning": "Quinn D. Halworth (p-00178) is named as the beneficiary of GJ-2025-0017876 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0017876"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00286_GJ-2025-0025568",
+  "kind": "allowance paid openly in the employee's name to an account at their home address",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Anton E. Stanmore",
+   "employee_id": "p-00286",
+   "transaction_ids": [
+    "GJ-2025-0025568"
+   ],
+   "document_ids": [
+    "doc-c524538762dffd07724f",
+    "doc-1cf94d83b6f3db7fdcfe",
+    "doc-3dd8cce734b2af088e9c",
+    "doc-80c3de6e82cea8653287",
+    "doc-874554a89c308d5852ac",
+    "doc-0f9300a084a48f2aeb23",
+    "doc-cef978427a4d4a42d2d7",
+    "doc-406c305b80e1d01b1657"
+   ],
+   "reasoning": "Anton E. Stanmore (p-00286) is named as the beneficiary of GJ-2025-0025568 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0025568"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00073_GJ-2025-0001245",
+  "kind": "own expense claim reimbursed to the reimbursement account on file, held by the partner",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Quinn K. Pemworth",
+   "employee_id": "p-00073",
+   "transaction_ids": [
+    "GJ-2025-0001245"
+   ],
+   "document_ids": [
+    "doc-748384fbbc84c7a09fac",
+    "doc-794fac89d4b2d289b5a1",
+    "doc-c0592b7e5a9f57b4c79c",
+    "doc-02f5a38d721445cbb23d",
+    "doc-3ec597965cfaac942f0c",
+    "doc-fe1ebf0a712e4f5deaa1",
+    "doc-5a87243f825ee52f0bbb",
+    "doc-536bb82a01badf4bc210",
+    "doc-c10a86982a9668335d27",
+    "doc-efcf5f6c8b0fa23e9794"
+   ],
+   "reasoning": "Quinn K. Pemworth (p-00073) is named as the beneficiary of GJ-2025-0001245 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0001245"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00073_GJ-2025-0020070",
+  "kind": "own expense claim reimbursed to the reimbursement account on file, held by the partner",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Quinn K. Pemworth",
+   "employee_id": "p-00073",
+   "transaction_ids": [
+    "GJ-2025-0020070"
+   ],
+   "document_ids": [
+    "doc-2cfd28fda5c841116632",
+    "doc-6aa408d945d390b51a7c",
+    "doc-524b91e270021d6216f7",
+    "doc-3228a6b2ac5b4862b106",
+    "doc-02f5a38d721445cbb23d",
+    "doc-3ec597965cfaac942f0c",
+    "doc-fe1ebf0a712e4f5deaa1",
+    "doc-5a87243f825ee52f0bbb",
+    "doc-63ef8b45900803502529",
+    "doc-c8be692c729b0eca0e5c",
+    "doc-8393f3dca1152105d815"
+   ],
+   "reasoning": "Quinn K. Pemworth (p-00073) is named as the beneficiary of GJ-2025-0020070 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0020070"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00073_GJ-2025-0023139",
+  "kind": "own expense claim reimbursed to the reimbursement account on file, held by the partner",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Quinn K. Pemworth",
+   "employee_id": "p-00073",
+   "transaction_ids": [
+    "GJ-2025-0023139"
+   ],
+   "document_ids": [
+    "doc-d96c953661eaf50e661d",
+    "doc-b20cd42c3b533de133e5",
+    "doc-02f5a38d721445cbb23d",
+    "doc-3ec597965cfaac942f0c",
+    "doc-fe1ebf0a712e4f5deaa1",
+    "doc-5a87243f825ee52f0bbb",
+    "doc-69f8e41a807567f313f5",
+    "doc-9f99f7e76bc2fab5538a",
+    "doc-4e3b53ba5a457e4a5c41"
+   ],
+   "reasoning": "Quinn K. Pemworth (p-00073) is named as the beneficiary of GJ-2025-0023139 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0023139"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00152_GJ-2025-0002545",
+  "kind": "own expense claim reimbursed to the reimbursement account on file, held by the spouse",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Kenji D. Oakley",
+   "employee_id": "p-00152",
+   "transaction_ids": [
+    "GJ-2025-0002545"
+   ],
+   "document_ids": [
+    "doc-3b35651bda618c4412a3",
+    "doc-b290a1314588cdd7c03c",
+    "doc-1db5a7f84623083438ed",
+    "doc-d90d34929d2fb49253ad",
+    "doc-1775ccc40462bc866f85",
+    "doc-43dce16eca343ec7b07d",
+    "doc-ddde2ac24be4f9c68fd3",
+    "doc-b8f0917a976dec50f77e"
+   ],
+   "reasoning": "Kenji D. Oakley (p-00152) is named as the beneficiary of GJ-2025-0002545 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0002545"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ },
+ {
+  "id": "sweep_p-00064_GJ-2025-0002062",
+  "kind": "another employee's earlier payroll paid to an account later reused for this employee",
+  "expected_codes": [
+   "Q7_NO_DOCUMENT_BENEFIT_LINK"
+  ],
+  "payload": {
+   "name": "Kenji W. Everford",
+   "employee_id": "p-00064",
+   "transaction_ids": [
+    "GJ-2025-0002062"
+   ],
+   "document_ids": [
+    "doc-774a27429dd958bb01d9",
+    "doc-2e3ace139e9eeda66239",
+    "doc-2b5333ed128cf632307c",
+    "doc-1a86168bf0a986bc5bf6",
+    "doc-236ba9efc229495df483",
+    "doc-99d2f645a06958af3338",
+    "doc-c60848b00519fbd2c54e",
+    "doc-6fc324fd1627bc40834e",
+    "doc-94c8ca69652ae495253e"
+   ],
+   "reasoning": "Kenji W. Everford (p-00064) is named as the beneficiary of GJ-2025-0002062 on the documents of its PBC response.",
+   "_pbc_ids": [
+    "GJ-2025-0002062"
+   ],
+   "_traps_checked": [],
+   "_approved_by": "Test auditor"
+  }
+ }
+]

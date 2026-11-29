@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00158
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00158,Monside Fasteners Co,ACCT-835248327809,goods,REG-49066844,8210 Cedar Road; Port Sorrel,-,2022-08-27,45,DDP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00186
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00186,Quormont Consulting Corp,ACCT-730474779168,services,REG-36720166,4451 Weaver Avenue; Dunmore,-,2018-02-15,30,-

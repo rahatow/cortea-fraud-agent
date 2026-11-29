@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00222
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00222,Estridge Power Systems LLC,ACCT-576415839241,goods,REG-37957111,6101 Quarry Road; Kettering Falls,-,2025-09-18,30,CPT buyer site

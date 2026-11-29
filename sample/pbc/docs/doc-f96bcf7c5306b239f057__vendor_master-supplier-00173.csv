@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00173
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00173,Kilside Fasteners Ltd,ACCT-986673827610,goods,REG-10262916,7426 Foundry Lane; Port Sorrel,-,2017-03-09,15,DDP buyer site

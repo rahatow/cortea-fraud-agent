@@ -1,0 +1,24 @@
+{
+ "name": "Cyrus C. Halworth",
+ "employee_id": "361099",
+ "transaction_ids": [
+  "GJ-2025-0039831",
+  "GJ-2025-0038363",
+  "GJ-2025-0031469",
+  "GJ-2025-0022277",
+  "GJ-2025-0020750",
+  "GJ-2025-0001231",
+  "GJ-2025-0000884"
+ ],
+ "document_ids": [
+  "doc-22cbd02efdf02ff91834",
+  "doc-2c8aa7ea9d6595c4627c",
+  "doc-35df20407dc0feacd7bb",
+  "doc-c9c8b22e3eab1a8522f9"
+ ],
+ "reasoning": "Cyrus C. Halworth (p-00326, general ledger accountant) paid seven wires, 74,801.22 in total, to 'Jorbrook Architects', a payee that is not in the supplier list, booked to freight as 'settlement instalment'. The payee setup record for the beneficiary account ACCT-314404213645 shows the payee was keyed from a payee setup form with the address 9681 Rowan Avenue; Wexcombe, and that the account was entered on the first payment (GJ-2025-0000884) by Cyrus C. Halworth (payee_setup-ACCT-314404213645.html). 9681 Rowan Avenue; Wexcombe is his own home address (personnel_file-p-00326.html). He prepared every one of these wires. On GJ-2025-0039831 the journal voucher shows approval route 'override' with the approval recorded by Cyrus C. Halworth (journal_voucher-39831.csv), and the change history shows that he himself changed the approval from pending to 'approved as p-00197', the ID of his manager (entry_change_history-39831.csv). The money went to an account he set up at his own address.",
+ "_pbc_ids": [
+  "GJ-2025-0039831",
+  "GJ-2026-0044274"
+ ]
+}

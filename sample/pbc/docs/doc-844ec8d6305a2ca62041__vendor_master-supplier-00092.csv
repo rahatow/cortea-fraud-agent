@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00092
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00092,Braxbrook Propellant Systems Co,ACCT-268285396626,goods,REG-23134852,5709 Meadow Lane; Dunmore,-,2022-02-16,45,DDP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00104
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00104,Zenford Fasteners LLC,ACCT-956850663449,goods,REG-72014544,9504 Meadow Street; Wexcombe,6310 Orchard Street; Harlow Bay,2021-01-06,30,DDP buyer site

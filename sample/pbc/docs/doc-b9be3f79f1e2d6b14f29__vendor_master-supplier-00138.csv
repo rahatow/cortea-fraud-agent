@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00138
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00138,Varpoint Thermal Materials LLC,ACCT-798523871910,goods,REG-11585193,970 Canal Road; Ashby Cross,6152 Granary Road; Kettering Falls,2024-08-09,30,CPT buyer site

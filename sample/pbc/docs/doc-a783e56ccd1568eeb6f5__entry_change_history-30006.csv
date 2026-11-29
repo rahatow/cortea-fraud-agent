@@ -1,0 +1,14 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0030006
+Records,"GJ-2025-0030006, p-00043"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-06-10 15:01,Lucas K. Fairmore (p-00343),p-00043,people,leave_date,-,2025-06-13
+2025-06-14 14:16,Taylor N. Cromley (p-00203),p-00043,people,payroll_status,leaver,active
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+severance_agreement,2025-06-13,9639.00,Maria S. Thornman (p-00318),HR-15889
+termination,2025-06-13,0.00,Lucas K. Fairmore (p-00343),HR-40152

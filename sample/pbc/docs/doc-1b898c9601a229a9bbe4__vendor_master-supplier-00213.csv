@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00213
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00213,Paxmill Composites Ltd,ACCT-825650658977,goods,REG-54836763,3813 Bridge Avenue; Wexcombe,-,2022-11-08,30,CPT buyer site

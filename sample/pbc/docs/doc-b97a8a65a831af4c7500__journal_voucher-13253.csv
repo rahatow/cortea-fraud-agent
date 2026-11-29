@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001006
+Posting date,2025-05-01
+Journal entry,GJ-2025-0013253
+Journal type,reclass
+Purpose,Reclass marketing per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+MARKETING 001 Marketing,1587.13,
+FREIGHT 001 Freight and logistics,,1587.13
+Total,1587.13,1587.13

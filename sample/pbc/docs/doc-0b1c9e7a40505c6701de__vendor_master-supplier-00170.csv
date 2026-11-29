@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00170
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00170,Belford Actuators Inc,ACCT-860664074983,goods,REG-51378518,6728 Foundry Road; Harlow Bay,-,2021-07-11,30,DDP buyer site

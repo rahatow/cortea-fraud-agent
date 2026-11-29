@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003071
+Posting date,2025-12-31
+Journal entry,GJ-2025-0041855
+Journal type,payment
+Purpose,Wire payment - Norcrest Cleaning Co settlement of account
+Reason,settlement of account - Norcrest Cleaning Co
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Clara N. Merwell (p-00293)
+Approval route,override
+Approval recorded by,Clara N. Merwell (p-00293)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,35840.73,
+CASH 001 Cash,,35840.73
+Total,35840.73,35840.73

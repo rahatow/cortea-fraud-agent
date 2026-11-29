@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000062
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000062,Zenmill Minerals Ltd,ACCT-788082946288,30,REG-68733694,426 Bridge Road; Harlow Bay,616 Quarry Lane; Wexcombe,DDP buyer site,Anton L. Thornwick (p-00243)

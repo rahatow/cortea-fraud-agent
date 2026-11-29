@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00198
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00198,Braxley Insurance Brokers Co,ACCT-623675746602,services,REG-26195502,476 Birch Road; Tolland,3583 Mill Avenue; Harlow Bay,2018-07-12,30,-

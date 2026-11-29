@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0033735
+Records,"GJ-2025-0033735, p-00016"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-10-06 11:46,Lucas K. Fairmore (p-00343),p-00016,people,leave_date,-,2025-10-09
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-10-09,0.00,Lucas K. Fairmore (p-00343),HR-24475

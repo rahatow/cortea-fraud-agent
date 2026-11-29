@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00172
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00172,Aldervard Castings Corp,ACCT-673661228666,goods,REG-71747872,6101 Quarry Road; Kettering Falls,4169 Quarry Road; Eastmere,2019-09-10,30,DAP buyer site

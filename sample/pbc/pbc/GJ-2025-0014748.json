@@ -1,0 +1,76 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-836c0c36c1e147783bbd",
+   "download_path": "/api/practice/documents/doc-836c0c36c1e147783bbd",
+   "filename": "journal_voucher-14748.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-ea192062776a1b8b6b6f",
+   "download_path": "/api/practice/documents/doc-ea192062776a1b8b6b6f",
+   "filename": "capital_event-CE-2025-01.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-4e18e1cb401ea76a8fdd",
+   "download_path": "/api/practice/documents/doc-4e18e1cb401ea76a8fdd",
+   "filename": "board_resolution-BR-2025-02.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-151bc68771a5aed0387e",
+   "download_path": "/api/practice/documents/doc-151bc68771a5aed0387e",
+   "filename": "approval_record-14748.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-e9b3c021e7accc293561",
+   "download_path": "/api/practice/documents/doc-e9b3c021e7accc293561",
+   "filename": "entry_correspondence-14748.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-4e73d8dd0b3684792430",
+   "download_path": "/api/practice/documents/doc-4e73d8dd0b3684792430",
+   "filename": "entry_change_history-14748.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "18189d79-2562-4bb8-920b-15ef70690e93",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0014748"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 42334105,
+  "metered_units": 884,
+  "question_documents": 0,
+  "requests": 884,
+  "source_requests": 0,
+  "transaction_units": 884,
+  "unique_transaction_ids": 884
+ }
+}

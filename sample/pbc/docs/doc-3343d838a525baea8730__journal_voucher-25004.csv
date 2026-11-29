@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001877
+Posting date,2025-08-13
+Journal entry,GJ-2025-0025004
+Journal type,bank_interest
+Purpose,Interest per bank statement
+Reason,Interest per bank statement
+Prepared by,SYSTEM
+Approved by,None recorded
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+CASH 001 Cash,94.97,
+INTEREST 001 Interest income,,94.97
+Total,94.97,94.97

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00141
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00141,Holfield Thermal Materials Inc,ACCT-900520657181,goods,REG-11877430,3941 Bridge Avenue; Marlow Heights,7735 Orchard Lane; Brightwater,2021-12-09,15,CPT buyer site

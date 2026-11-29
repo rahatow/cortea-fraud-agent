@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00016
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00016,Holcliff Radiation Electronics LLC,ACCT-400255770776,goods,REG-73541540,9283 Rowan Street; Marlow Heights,-,2019-04-20,5,DAP buyer site

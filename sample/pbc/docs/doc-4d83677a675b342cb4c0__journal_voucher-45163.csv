@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003283
+Posting date,2026-01-30
+Journal entry,GJ-2026-0045163
+Journal type,payment
+Purpose,Wire payment - Braxley Insurance Brokers Co settlement of account
+Reason,settlement of account - Braxley Insurance Brokers Co
+Prepared by,Kofi D. Mercombe (p-00197)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,override
+Approval recorded by,Kofi D. Mercombe (p-00197)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+INSURANCE 001 Insurance,19237.92,
+CASH 001 Cash,,19237.92
+Total,19237.92,19237.92

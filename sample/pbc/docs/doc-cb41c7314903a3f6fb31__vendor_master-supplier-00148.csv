@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00148
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00148,Norington Consulting LLC,ACCT-439377396607,services,REG-92048099,8189 Cedar Lane; Ashby Cross,-,2023-09-25,15,-

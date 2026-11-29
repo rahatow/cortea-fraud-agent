@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00150
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00150,Havfield Castings Corp,ACCT-399992264817,goods,REG-29232832,9676 Weaver Street; Harlow Bay,3263 Larch Road; Tolland,2024-02-05,15,CPT buyer site

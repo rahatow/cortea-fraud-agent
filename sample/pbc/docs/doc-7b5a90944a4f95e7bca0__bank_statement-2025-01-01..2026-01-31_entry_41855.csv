@@ -1,0 +1,12 @@
+Record,Account statement extract
+Source,Dunmore Credit Bank
+Period,2025-01-01..2026-01-31
+Account,ACCT-124220711502
+Period from,2025-01-01
+Period to,2026-01-31
+Filter,entry=41855
+Items shown,all 1
+Opening balance,-
+
+Date,Journal entry,Description,Paid out,Paid in,Balance,Counterparty,Account
+2025-12-31,GJ-2025-0041855,Wire payment - Norcrest Cleaning Co settlement of account,35840.73,-,-,Norcrest Cleaning Co,ACCT-950356235376

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00024
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00024,Belham Cleaning LLC,ACCT-395532078831,services,REG-72757993,4156 Canal Avenue; Marlow Heights,6773 Bridge Road; Harlow Bay,2022-11-24,45,-

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00163
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00163,Kelridge Test Labs Inc,ACCT-921242677242,services,REG-78293981,8299 Larch Road; Port Sorrel,-,2021-10-25,45,-

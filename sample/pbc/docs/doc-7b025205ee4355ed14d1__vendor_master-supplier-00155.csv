@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00155
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00155,Jorbar Machine Tools Ltd,ACCT-193290984497,equipment,REG-92749395,7124 Cooper Road; Eastmere,-,2017-11-05,30,DDP buyer site

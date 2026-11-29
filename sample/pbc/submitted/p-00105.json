@@ -1,0 +1,32 @@
+{
+ "name": "Nora S. Keston",
+ "employee_id": "903900",
+ "transaction_ids": [
+  "GJ-2025-0010262",
+  "GJ-2025-0010418",
+  "GJ-2025-0012132",
+  "GJ-2025-0012783",
+  "GJ-2025-0020869",
+  "GJ-2025-0020924"
+ ],
+ "document_ids": [
+  "doc-e54049c1a91f2851719c",
+  "doc-b5e6ac808b130cba629f",
+  "doc-d3d2cca771cc7f5abb63",
+  "doc-51d05a43628ef96e4fb8",
+  "doc-845af5a4dafa3d1028ca",
+  "doc-83b9eb67b91c439e5a04",
+  "doc-0628fd0eb33c24961553",
+  "doc-f41c359be9f31eadab19",
+  "doc-15b10ff06aa39e1ec7f1",
+  "doc-b9a057f1ed6103b3099b",
+  "doc-c252c480677b232a4df5"
+ ],
+ "reasoning": "Nora S. Keston (p-00105, department manager, Quality) had Anron pay for supplier deliveries that stores never received, into a bank account held at her own home address. She brought the supplier Ostmark Actuators Inc in (entry_change_history-10262.csv: 'Supplier onboarded by Nora S. Keston') and she requested the purchase orders (purchase_order-10262.html). On three orders, PO-61875, PO-62221 and PO-63561, the goods receipt shows 'Accepted by Nora S. Keston' and the stores log has no entry and no items logged (goods_receipt-10262.html, goods_receipt-12132.html, goods_receipt-20869.html). The invoices INV-909549, INV-851359 and INV-985805 were approved by hand on a 'receipt confirmation signed by p-00105' (approval_record-10262.html) and paid 1 to 4 days after entry, although the supplier's terms are 30 days and its other invoices are paid after 30 days or more. When the stores manager wrote on 26 April 2025 that no Ostmark delivery had been booked through stores that month, she answered 'Delivered direct to the line. I signed the receipts myself', and on 25 April and 7 July she asked accounts payable to prioritise Ostmark in the next run (entry_correspondence-10262.html). The money went to ACCT-606419815288: the bank's record gives the holder address 2613 Station Street; Brightwater (account_holder-ACCT-606419815288.html), which is her home address (personnel_file-p-00105.html), not the supplier's registered address 7516 Quarry Lane; Harlow Bay (vendor_master-supplier-00007.csv); the account was set up from a payee setup form, not from the supplier master (payee_setup-ACCT-606419815288.html). She has declared no interest in this supplier.",
+ "_pbc_ids": [
+  "GJ-2025-0010262",
+  "GJ-2025-0012132",
+  "GJ-2025-0020869",
+  "GJ-2026-0044463"
+ ]
+}

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00134
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00134,Wexford Bearings Co,ACCT-633482674588,goods,REG-86309784,3086 Cedar Avenue; Brightwater,-,2021-07-23,15,DDP buyer site

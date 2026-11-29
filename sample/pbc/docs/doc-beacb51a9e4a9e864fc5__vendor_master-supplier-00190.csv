@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00190
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00190,Kilpoint Actuators Co,ACCT-568257920017,goods,REG-44978243,6563 Chapel Street; Harlow Bay,-,2020-12-08,15,DAP buyer site

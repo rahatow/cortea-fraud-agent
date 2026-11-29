@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000465
+Posting date,2025-02-27
+Journal entry,GJ-2025-0006023
+Journal type,payment
+Purpose,Wire payment - Belmere Freight LLC settlement of account
+Reason,settlement of account - Belmere Freight LLC
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+FREIGHT 001 Freight and logistics,3716.28,
+CASH 001 Cash,,3716.28
+Total,3716.28,3716.28

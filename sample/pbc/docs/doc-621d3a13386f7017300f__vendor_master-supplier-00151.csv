@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00151
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00151,Osthaven Actuators LLC,ACCT-108958501606,goods,REG-60420610,7857 Mill Road; Port Sorrel,-,2022-08-17,15,DAP buyer site

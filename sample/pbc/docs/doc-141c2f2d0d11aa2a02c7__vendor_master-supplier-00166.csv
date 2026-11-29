@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00166
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00166,Pellmont Seals LLC,ACCT-675297279108,goods,REG-10730772,8177 Cooper Street; Ashby Cross,-,2021-12-08,15,DAP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00246
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00246,Elkridge Staffing LLC,ACCT-992577542688,services,REG-92741189,8883 Mill Avenue; Kettering Falls,-,2022-05-29,30,-

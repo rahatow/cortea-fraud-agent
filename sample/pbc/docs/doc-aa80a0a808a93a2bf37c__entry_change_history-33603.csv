@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0033603
+Records,"GJ-2025-0033603, p-00007"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-10-21 08:46,Rafael B. Radson (p-00029),p-00007,people,leave_date,-,2025-10-24
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-10-24,0.00,Rafael B. Radson (p-00029),HR-31263

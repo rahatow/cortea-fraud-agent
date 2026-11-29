@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00017
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00017,Elkwood Seals Co,ACCT-689911246536,goods,REG-89119617,3520 Birch Lane; Kettering Falls,-,2019-05-20,45,DDP buyer site

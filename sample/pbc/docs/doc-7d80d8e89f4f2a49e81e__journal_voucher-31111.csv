@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002345
+Posting date,2025-10-03
+Journal entry,GJ-2025-0031111
+Journal type,payment
+Purpose,Wire payment - Monstone Software LLC settlement of account
+Reason,settlement of account - Monstone Software LLC
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+OFFICE 001 Office and supplies,13764.00,
+CASH 001 Cash,,13764.00
+Total,13764.00,13764.00

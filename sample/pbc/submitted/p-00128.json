@@ -1,0 +1,39 @@
+{
+ "name": "Omar V. Aldson",
+ "employee_id": "664012",
+ "transaction_ids": [
+  "GJ-2026-0043290",
+  "GJ-2025-0000979",
+  "GJ-2025-0001694",
+  "GJ-2025-0002502",
+  "GJ-2025-0003298",
+  "GJ-2025-0007942",
+  "GJ-2025-0008876",
+  "GJ-2025-0010522",
+  "GJ-2025-0011114",
+  "GJ-2025-0012069",
+  "GJ-2025-0012853",
+  "GJ-2025-0023164",
+  "GJ-2025-0023482",
+  "GJ-2025-0024249",
+  "GJ-2025-0024250",
+  "GJ-2025-0025929",
+  "GJ-2025-0026715",
+  "GJ-2025-0026832",
+  "GJ-2025-0027278",
+  "GJ-2025-0034724",
+  "GJ-2025-0035875",
+  "GJ-2026-0042198",
+  "GJ-2026-0042689",
+  "GJ-2026-0043006"
+ ],
+ "document_ids": [
+  "doc-ea7c634893098c3d7a29",
+  "doc-71fb8ca0311e37316ba3"
+ ],
+ "reasoning": "Omar V. Aldson (p-00128, machine operator) owns 50 percent of Quorport Consulting Inc, a supplier of the company: the company registry extract REG-19685340 names him as a shareholder since 2016 (registry_extract-REG-19685340.html). The supplier master record supplier-00223 uses the same registry number and registered address. He joined the company on 2023-06-04 (personnel_file-p-00128.html) and the register of disclosed outside interests has no entry for him, so the interest was never declared. The company paid Quorport Consulting Inc throughout 2025 on 5-day terms, far faster than other suppliers, and also by manual wires outside accounts payable. The cited entries are the invoices and payments to this supplier. Staff who only entered or released the payments as part of their job are not accused.",
+ "_pbc_ids": [
+  "GJ-2026-0043290",
+  "GJ-2026-0044370"
+ ]
+}

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00223
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00223,Quorport Consulting Inc,ACCT-838135884024,services,REG-19685340,8321 Chapel Street; Port Sorrel,-,2020-08-12,5,-

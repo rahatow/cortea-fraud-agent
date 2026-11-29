@@ -1,0 +1,11 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0042398
+Records,"GJ-2026-0042398, GJ-2025-0041476, supplier-00226"
+Further changes,no
+Supplier onboarded on,2019-05-22
+Supplier onboarded by,Vera D. Cromton (p-00277)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-07-23 15:52,Morgan T. Fairbrook (p-00156),supplier-00226,vendors,bank_notice,-,ACCT-869698370586
+2026-01-06 13:58,Aisha V. Blackwick (p-00159),GJ-2026-0042398,payments,bank_ref,ACCT-844245658317,ACCT-869698370586

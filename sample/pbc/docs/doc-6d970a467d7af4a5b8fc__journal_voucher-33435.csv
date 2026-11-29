@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002481
+Posting date,2025-10-27
+Journal entry,GJ-2025-0033435
+Journal type,payment
+Purpose,Wire payment - Havford Surveyors per agreement
+Reason,per agreement - Havford Surveyors
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,5666.05,
+CASH 001 Cash,,5666.05
+Total,5666.05,5666.05

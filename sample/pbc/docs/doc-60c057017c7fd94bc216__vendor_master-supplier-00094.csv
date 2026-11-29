@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00094
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00094,Nevgate Optics Inc,ACCT-637719844905,goods,REG-11732203,4860 Canal Road; Harlow Bay,2471 Chapel Road; Ashby Cross,2023-05-14,15,DAP buyer site

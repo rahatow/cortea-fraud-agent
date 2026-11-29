@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00037
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00037,Paxcrest Legal Services Inc,ACCT-508308098124,services,REG-33027835,4664 Meadow Street; Marlow Heights,-,2025-07-13,30,-

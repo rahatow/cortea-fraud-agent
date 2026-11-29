@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002376
+Posting date,2025-10-10
+Journal entry,GJ-2025-0031755
+Journal type,reclass
+Purpose,Reclass repairs and maintenance per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,1256.47,
+PROF FEES 001 Professional fees,,1256.47
+Total,1256.47,1256.47

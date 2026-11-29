@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00245
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00245,Belmere Freight LLC,ACCT-615553306841,services,REG-43273933,5978 Larch Road; Ashby Cross,-,2020-09-28,15,-

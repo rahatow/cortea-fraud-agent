@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00004
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00004,Grenmont Facilities Co,ACCT-399568905725,services,REG-87701786,9061 Juniper Lane; Tolland,-,2025-02-18,15,-

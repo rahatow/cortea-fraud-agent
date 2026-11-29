@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00052
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00052,Holstone Machine Tools LLC,ACCT-918507993969,equipment,REG-45103050,3212 Juniper Avenue; Marlow Heights,-,2019-07-12,30,DAP buyer site

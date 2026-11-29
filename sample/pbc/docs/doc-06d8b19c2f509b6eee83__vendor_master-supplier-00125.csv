@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00125
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00125,Alderford Optics Ltd,ACCT-826633848129,goods,REG-89133017,3298 Mill Avenue; Kettering Falls,5188 Quarry Street; Brightwater,2018-12-28,45,DDP buyer site

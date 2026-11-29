@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00228
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00228,Ixwick Propellant Systems LLC,ACCT-678142241091,goods,REG-72127370,5514 Quarry Avenue; Wexcombe,-,2019-04-11,15,CPT buyer site

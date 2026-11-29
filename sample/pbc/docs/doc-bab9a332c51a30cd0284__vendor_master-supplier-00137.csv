@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00137
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00137,Killey Bearings LLC,ACCT-797571298800,goods,REG-18257238,4230 Cedar Street; Kettering Falls,8708 Meadow Avenue; Kettering Falls,2019-11-16,45,DDP buyer site

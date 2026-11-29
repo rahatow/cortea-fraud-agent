@@ -1,0 +1,84 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-abb460f07fe3fddadfe8",
+   "download_path": "/api/practice/documents/doc-abb460f07fe3fddadfe8",
+   "filename": "journal_voucher-8930.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-5d37b82fb17083ccd6c6",
+   "download_path": "/api/practice/documents/doc-5d37b82fb17083ccd6c6",
+   "filename": "wire_instruction-8930.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-04091348fa878b216a74",
+   "download_path": "/api/practice/documents/doc-04091348fa878b216a74",
+   "filename": "payee_setup-ACCT-930249516039.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-463acf15e6a4b688a794",
+   "download_path": "/api/practice/documents/doc-463acf15e6a4b688a794",
+   "filename": "registry_extract-REG-98076415.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-ffaee347bc1bfb6a3148",
+   "download_path": "/api/practice/documents/doc-ffaee347bc1bfb6a3148",
+   "filename": "bank_statement-2025-01-01..2026-01-31_entry_8930.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-2d3b7d3d28aa911e26ec",
+   "download_path": "/api/practice/documents/doc-2d3b7d3d28aa911e26ec",
+   "filename": "entry_correspondence-8930.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-a85218a4804886535f75",
+   "download_path": "/api/practice/documents/doc-a85218a4804886535f75",
+   "filename": "entry_change_history-8930.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "f19ff17b-8ffe-40d5-8928-35aa0257118c",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0008930"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 29100522,
+  "metered_units": 630,
+  "question_documents": 0,
+  "requests": 630,
+  "source_requests": 0,
+  "transaction_units": 630,
+  "unique_transaction_ids": 630
+ }
+}

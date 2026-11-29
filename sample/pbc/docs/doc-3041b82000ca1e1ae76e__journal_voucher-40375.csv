@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002985
+Posting date,2025-12-19
+Journal entry,GJ-2025-0040375
+Journal type,payment
+Purpose,Wire payment - Northford Agency rent
+Reason,rent - Northford Agency
+Prepared by,Kofi D. Mercombe (p-00197)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,21494.73,
+CASH 001 Cash,,21494.73
+Total,21494.73,21494.73

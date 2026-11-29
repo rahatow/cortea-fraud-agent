@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Fraud-risk review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="app-header">
+  <span class="app-name">Fraud-risk review</span>
+  <span class="app-ctx" id="eng-title">No engagement open</span>
+  <div class="app-tools">
+    <label for="auditor">Auditor <input id="auditor" type="text" placeholder="Your name" autocomplete="name"></label>
+    <label class="btn-header">Open file<input id="file" type="file" accept=".json,application/json"></label>
+  </div>
+</header>
+<div class="shell">
+  <nav class="sidenav" id="nav" aria-label="Sections">
+    <a href="#/approval" data-tab="approval">Ready for approval <span class="count" data-count="approval"></span></a>
+    <a href="#/overview" data-tab="overview">Overview</a>
+    <a href="#/findings" data-tab="findings">Findings <span class="count" data-count="findings"></span></a>
+    <a href="#/requests" data-tab="requests">PBC requests <span class="count" data-count="requests"></span></a>
+    <a href="#/screened" data-tab="screened">Screened items <span class="count" data-count="screened"></span></a>
+    <a href="#/journal" data-tab="journal">Journal</a>
+    <a href="#/ask" data-tab="ask" id="nav-ask" hidden>Ask the engagement</a>
+    <a href="#/accuracy" data-tab="accuracy">Accuracy</a>
+    <a href="#/export" data-tab="export">Export</a>
+    <a href="#/about" data-tab="about">About</a>
+    <div class="sidenav-foot">
+      Runs on this computer. The page makes no network requests.
+      <div id="src" class="mono"></div>
+    </div>
+  </nav>
+  <main id="main"><p class="t2">Loading engagement…</p></main>
+</div>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

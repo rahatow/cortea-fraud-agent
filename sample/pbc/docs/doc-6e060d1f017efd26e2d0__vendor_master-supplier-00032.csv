@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00032
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00032,Havburn Freight LLC,ACCT-960290155012,services,REG-52868317,9609 Larch Street; Port Sorrel,-,2021-08-01,15,-

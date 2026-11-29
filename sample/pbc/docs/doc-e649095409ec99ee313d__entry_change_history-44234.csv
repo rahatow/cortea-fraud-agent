@@ -1,0 +1,12 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0044234
+Records,"GJ-2026-0044234, p-00323"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-01-18 11:51,Peter G. Elmson (p-00160),p-00323,people,payroll_bank_ref,ACCT-525525310502,ACCT-985253922766
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+None recorded,-,-,-,-

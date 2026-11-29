@@ -1,0 +1,21 @@
+{
+ "name": "Clara N. Merwell",
+ "employee_id": "286351",
+ "transaction_ids": [
+  "GJ-2025-0003082",
+  "GJ-2025-0006346",
+  "GJ-2025-0009923",
+  "GJ-2025-0020852",
+  "GJ-2025-0033390"
+ ],
+ "document_ids": [
+  "doc-ec9f6193e4ed4b7b1944",
+  "doc-9ab9f2c1620b74b5dc3f",
+  "doc-fff2040b299a7a6fdfdd"
+ ],
+ "reasoning": "Clara N. Merwell (p-00293, General ledger accountant, approval limit 0.00) paid 'Lorford Counsel monthly retainer' wires into her own bank account. Her January 2025 payslip PAYSLIP-2025-01-286351 (doc-ec9f6193e4ed4b7b1944) was paid to account ACCT-608757243969. Her payroll bank change history (doc-9ab9f2c1620b74b5dc3f) shows that on 2025-03-01 her payroll account was changed from ACCT-608757243969 to ACCT-406773893544. The wire instruction WIRE-3747 for GJ-2025-0009923 (doc-fff2040b299a7a6fdfdd) sends 898.33 USD to beneficiary 'Lorford Counsel' at the same account ACCT-608757243969, prepared and approved by Clara N. Merwell herself. The ledger has 5 such Lorford wires (GJ-2025-0003082, 0006346, 0009923, 0020852, 0033390; 1,869.30 USD in total), all prepared and approved by her, outside her period-end close delegation windows (records/delegations/all.csv). Lorford Counsel is not in the supplier list and has no address on file; the payee is a front for her own account.",
+ "_pbc_ids": [
+  "GJ-2025-0002100",
+  "GJ-2025-0009923"
+ ]
+}

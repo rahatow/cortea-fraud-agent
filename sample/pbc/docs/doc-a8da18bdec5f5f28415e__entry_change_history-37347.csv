@@ -1,0 +1,14 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0037347
+Records,"GJ-2025-0037347, p-00288"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-08-22 09:47,Lucas F. Marlworth (p-00081),p-00288,people,leave_date,-,2025-08-25
+2025-08-26 16:31,Peter G. Elmson (p-00160),p-00288,people,payroll_status,leaver,active
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+severance_agreement,2025-08-25,9915.37,Maria S. Thornman (p-00318),HR-59353
+termination,2025-08-25,0.00,Lucas F. Marlworth (p-00081),HR-33493

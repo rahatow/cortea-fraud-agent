@@ -1,0 +1,36 @@
+{
+ "name": "Lucas K. Fairmore",
+ "employee_id": "170658",
+ "transaction_ids": [
+  "GJ-2025-0015702",
+  "GJ-2025-0015788",
+  "GJ-2025-0019325",
+  "GJ-2025-0019413",
+  "GJ-2025-0022735",
+  "GJ-2025-0022824",
+  "GJ-2025-0026091",
+  "GJ-2025-0026180",
+  "GJ-2025-0029711",
+  "GJ-2025-0029800",
+  "GJ-2025-0033527",
+  "GJ-2025-0033616",
+  "GJ-2025-0037332",
+  "GJ-2025-0037421",
+  "GJ-2025-0040943",
+  "GJ-2025-0041030",
+  "GJ-2026-0044192",
+  "GJ-2026-0044279"
+ ],
+ "document_ids": [
+  "doc-4853445262093fa50267",
+  "doc-c1405c58767b9e815646",
+  "doc-1a86168bf0a986bc5bf6",
+  "doc-236ba9efc229495df483"
+ ],
+ "reasoning": "Lucas K. Fairmore (p-00343, HR business partner) created two payroll employees whose salaries reach his own household. The change history for GJ-2025-0015788 (doc-4853445262093fa50267) shows that he created the employee record of Wei T. Cromwood (p-00082) on 2025-05-07; the same day he also created Kenji W. Everford (p-00064). Wei T. Cromwood's salary is paid to ACCT-952754772559, whose holder is Mei V. Elmson (doc-c1405c58767b9e815646), not the employee. Lucas K. Fairmore's personnel file (doc-1a86168bf0a986bc5bf6) lists Mei V. Elmson as his partner at his home address, 4258 Quarry Avenue, Brightwater. Kenji W. Everford's salary is paid to ACCT-779773792037, which was Lucas K. Fairmore's own payroll account until 2025-01-31 (his payroll bank change history, doc-236ba9efc229495df483). From 2025-05 to 2026-01 the two employees received 18 salary payments, 164,232.36 USD gross (Payroll in the ledger). Their timesheets are identical every month (160 regular, 8 overtime hours). Creating employee records is a right of his HR role (records/access_rights/all.csv), which he used to pay himself and his partner.",
+ "_pbc_ids": [
+  "GJ-2025-0015788",
+  "GJ-2025-0015702",
+  "GJ-2025-0002062"
+ ]
+}

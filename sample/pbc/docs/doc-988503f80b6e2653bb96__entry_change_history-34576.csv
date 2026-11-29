@@ -1,0 +1,8 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0034576
+Records,GJ-2025-0034576
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-10-31 10:40,Cyrus C. Halworth (p-00326),GJ-2025-0034576,manual_journals,approval,pending,approved as p-00326

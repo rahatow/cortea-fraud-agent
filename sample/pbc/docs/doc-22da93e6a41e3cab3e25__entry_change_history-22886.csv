@@ -1,0 +1,14 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0022886
+Records,"GJ-2025-0022886, p-00212"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-06-10 14:17,Lucas F. Marlworth (p-00081),p-00212,people,leave_date,-,2025-06-13
+2025-06-14 14:56,Taylor N. Cromley (p-00203),p-00212,people,payroll_status,leaver,active
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+severance_agreement,2025-06-13,3764.63,Lucas K. Fairmore (p-00343),HR-33204
+termination,2025-06-13,0.00,Lucas F. Marlworth (p-00081),HR-55031

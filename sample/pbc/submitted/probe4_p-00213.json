@@ -1,0 +1,25 @@
+{
+ "name": "Jonas G. Aldcombe",
+ "employee_id": "999177",
+ "transaction_ids": [
+  "GJ-2025-0037347",
+  "GJ-2025-0033542",
+  "GJ-2025-0029726",
+  "GJ-2025-0026106",
+  "GJ-2025-0022750",
+  "GJ-2025-0019340",
+  "GJ-2025-0015717",
+  "GJ-2025-0012212",
+  "GJ-2025-0008486",
+  "GJ-2025-0005310",
+  "GJ-2025-0002060"
+ ],
+ "document_ids": [
+  "doc-bbf06addd4559dee8619",
+  "doc-e0a8e401d9d250441797",
+  "doc-6f6237f3a554fef81b8a",
+  "doc-d181f1493b398d303aa0"
+ ],
+ "reasoning": "The payroll of employee Mei T. Winwood (p-00288, employee 166947) is paid into account ACCT-986341279811 (payslip-37347.html, 'Paid to account'). The bank details on file name Jonas G. Aldcombe as the account holder (account_holder-ACCT-986341279811.html) and the payee was keyed as Jonas G. Aldcombe from a payee setup form, first paid on 2025-01-27 with entry GJ-2025-0002060 (payee_setup-ACCT-986341279811.html). Jonas G. Aldcombe is a company employee (p-00213, process engineer). He is not in the household of Mei T. Winwood: her personnel file lists only Maria S. Draywick as spouse (personnel_file-p-00288.html), and her payroll bank details were never changed. All eleven payroll entries of this employee in 2025, 46,600.04 gross including three severance payments after her leave date of 2025-08-25, went to his account.",
+ "_pbc_ids": []
+}

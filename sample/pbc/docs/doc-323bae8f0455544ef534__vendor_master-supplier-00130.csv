@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00130
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00130,Rinmere Consulting Co,ACCT-387807176635,services,REG-33017628,6890 Meadow Avenue; Brightwater,-,2019-01-16,15,-

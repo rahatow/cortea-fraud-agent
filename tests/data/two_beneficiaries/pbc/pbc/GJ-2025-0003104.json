@@ -1,0 +1,26 @@
+{
+ "resolved_scope": {
+  "transaction_ids": [
+   "GJ-2025-0003104"
+  ]
+ },
+ "documents": [
+  {
+   "document_id": "doc-sc00culpeps00000007",
+   "filename": "payee_setup-ACCT-270797257342.html"
+  },
+  {
+   "document_id": "doc-sc00culpeah00000008",
+   "filename": "account_holder-ACCT-270797257342.html"
+  },
+  {
+   "document_id": "doc-sc00culpepf00000009",
+   "filename": "personnel_file-p-00029.html"
+  },
+  {
+   "document_id": "doc-sc00bse0000000004",
+   "filename": "bank_statement-2025-01-01..2026-01-31_entry_3104.csv"
+  }
+ ],
+ "unavailable": []
+}

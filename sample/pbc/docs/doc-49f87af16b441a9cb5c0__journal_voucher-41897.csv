@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003083
+Posting date,2026-01-02
+Journal entry,GJ-2026-0041897
+Journal type,rent
+Purpose,Wire payment - Ostridge Properties LLC rent Spares depot 2026-01
+Reason,Monthly rent Spares depot under LS-04R
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+RENT 001 Rent and occupancy,20800.00,
+CASH 001 Cash,,20800.00
+Total,20800.00,20800.00

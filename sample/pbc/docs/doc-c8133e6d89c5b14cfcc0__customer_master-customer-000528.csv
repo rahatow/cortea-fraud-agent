@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000528
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000528,Monpoint Minerals Ltd,ACCT-220662181434,60,REG-87976917,7635 Weaver Road; Marlow Heights,8144 Juniper Avenue; Tolland,CPT buyer site,Rafael N. Blackmore (p-00010)

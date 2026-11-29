@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002881
+Posting date,2025-12-02
+Journal entry,GJ-2025-0038612
+Journal type,insurance_premium
+Purpose,Wire payment - Zimvard Insurance Corp premium POL-112435 2025-12
+Reason,Monthly instalment of directors and officers premium
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+INSURANCE 001 Insurance,1000.00,
+CASH 001 Cash,,1000.00
+Total,1000.00,1000.00

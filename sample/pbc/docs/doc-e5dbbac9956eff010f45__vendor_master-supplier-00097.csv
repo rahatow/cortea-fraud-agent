@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00097
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00097,Zenbridge Castings Corp,ACCT-124532163245,goods,REG-70621028,5914 Juniper Lane; Port Sorrel,-,2024-09-23,30,DAP buyer site

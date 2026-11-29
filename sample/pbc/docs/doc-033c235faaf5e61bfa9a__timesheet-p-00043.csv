@@ -1,0 +1,16 @@
+Record,Timesheet and attendance summary
+Source,"Anron Manufacturing, Inc."
+Employee number,942837
+Name,Esme A. Evercombe
+Person ID,p-00043
+
+Period,Regular hours,Overtime hours,Days absent,Payslip journal
+2025-01,160,2,1,GJ-2025-0002341
+2025-02,160,14,0,GJ-2025-0005591
+2025-03,160,17,0,GJ-2025-0008768
+2025-04,160,13,1,GJ-2025-0012492
+2025-05,160,12,0,GJ-2025-0015997
+2025-06,78,0,0,GJ-2025-0019622
+2025-07,160,3,0,GJ-2025-0023035
+2025-08,160,10,0,GJ-2025-0026386
+2025-09,160,18,0,GJ-2025-0030006

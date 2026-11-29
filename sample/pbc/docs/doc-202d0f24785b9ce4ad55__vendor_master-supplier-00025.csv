@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00025
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00025,Braxmere Test Rigs Ltd,ACCT-683621311676,equipment,REG-66240717,5842 Station Road; Eastmere,-,2023-01-22,30,DAP buyer site

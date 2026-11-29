@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000346
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000346,Northshire Mining Corp,ACCT-672225859636,15,REG-45810071,4197 Harbor Avenue; Brightwater,1219 Chapel Lane; Port Sorrel,DAP buyer site,Grace M. Drayford (p-00161)

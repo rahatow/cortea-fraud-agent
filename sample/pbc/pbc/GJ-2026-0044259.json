@@ -1,0 +1,100 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-4fac9707e87f3abcc2db",
+   "download_path": "/api/practice/documents/doc-4fac9707e87f3abcc2db",
+   "filename": "payslip-44259.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-975e29f0d823fd4c6b70",
+   "download_path": "/api/practice/documents/doc-975e29f0d823fd4c6b70",
+   "filename": "payee_setup-ACCT-281364248889.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-41c119cd3fd8fcf69ebb",
+   "download_path": "/api/practice/documents/doc-41c119cd3fd8fcf69ebb",
+   "filename": "account_holder-ACCT-281364248889.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-57168f8f44a24cb659ac",
+   "download_path": "/api/practice/documents/doc-57168f8f44a24cb659ac",
+   "filename": "personnel_file-p-00026.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-a801fa05c4ce0139d046",
+   "download_path": "/api/practice/documents/doc-a801fa05c4ce0139d046",
+   "filename": "bank_change_history-p-00026.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-6a7ef46133fd079bf55f",
+   "download_path": "/api/practice/documents/doc-6a7ef46133fd079bf55f",
+   "filename": "timesheet-p-00026.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-7976caebec64057d7c21",
+   "download_path": "/api/practice/documents/doc-7976caebec64057d7c21",
+   "filename": "bank_statement-2025-01-01..2026-01-31_ledger_CASH_002_entry_44259.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-0b80dc06e965963b49f1",
+   "download_path": "/api/practice/documents/doc-0b80dc06e965963b49f1",
+   "filename": "entry_correspondence-44259.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-c154bd4bf9bf06b42279",
+   "download_path": "/api/practice/documents/doc-c154bd4bf9bf06b42279",
+   "filename": "entry_change_history-44259.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "23fcbb75-d96c-437a-97a7-1fa71e71dd3f",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2026-0044259"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 13477442,
+  "metered_units": 169,
+  "question_documents": 0,
+  "requests": 169,
+  "source_requests": 0,
+  "transaction_units": 169,
+  "unique_transaction_ids": 169
+ }
+}

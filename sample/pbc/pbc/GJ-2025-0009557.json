@@ -1,0 +1,68 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-d2590b9e6ae0a6ee2ac0",
+   "download_path": "/api/practice/documents/doc-d2590b9e6ae0a6ee2ac0",
+   "filename": "journal_voucher-9557.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-bce496242b131526c69e",
+   "download_path": "/api/practice/documents/doc-bce496242b131526c69e",
+   "filename": "stock_count_sheet-SC-2025-Q1-SITE-05.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-0654d38597bd5ac12251",
+   "download_path": "/api/practice/documents/doc-0654d38597bd5ac12251",
+   "filename": "stock_movements-2025-01-01..2026-01-31_item_S00022-02_S00022-04_S00039-01_S00044-03_S00061-06_S00075-02_S00086.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-207a278d74ef4b9252bc",
+   "download_path": "/api/practice/documents/doc-207a278d74ef4b9252bc",
+   "filename": "entry_correspondence-9557.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-45fe0332cd1ea1e7b47d",
+   "download_path": "/api/practice/documents/doc-45fe0332cd1ea1e7b47d",
+   "filename": "entry_change_history-9557.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "284f66b1-3065-4d80-8251-41356d902244",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0009557"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 42793478,
+  "metered_units": 890,
+  "question_documents": 0,
+  "requests": 890,
+  "source_requests": 0,
+  "transaction_units": 890,
+  "unique_transaction_ids": 890
+ }
+}

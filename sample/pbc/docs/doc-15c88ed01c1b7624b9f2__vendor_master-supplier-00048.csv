@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00048
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00048,Merrmark Security Co,ACCT-817602380612,services,REG-45594926,102 Rowan Road; Wexcombe,9126 Cooper Road; Marlow Heights,2023-06-30,15,-

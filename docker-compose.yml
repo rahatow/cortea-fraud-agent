@@ -1,0 +1,64 @@
+# Engagement with the optional ClickHouse store. The network is internal: no container can reach the internet.
+#   export CLICKHOUSE_PASSWORD='<choose one>'
+#   docker compose up --build --abort-on-container-exit agent      # screen the sample and store it
+#   docker compose exec clickhouse clickhouse-client --user auditor --password "$CLICKHOUSE_PASSWORD" \
+#       --database cortea --query "SELECT scheme, count(), round(sum(amount)) FROM findings GROUP BY scheme"
+#   docker compose --profile ui up ui                               # working papers on http://127.0.0.1:8765/
+#   docker compose down                                             # data stays in the volume clickhouse-data
+# Your own engagement: replace ./sample with your folder in the agent service (ledger.csv + records/).
+name: cortea-fraud-agent
+
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.3.74.3
+    environment:
+      CLICKHOUSE_DB: cortea
+      CLICKHOUSE_USER: auditor
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?set CLICKHOUSE_PASSWORD}
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "0"
+    volumes:
+      - clickhouse-data:/var/lib/clickhouse
+    networks: [engagement]
+    ulimits:
+      nofile: {soft: 262144, hard: 262144}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1:8123/ping || exit 1"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+  agent:
+    build: .
+    image: cortea-fraud-agent
+    depends_on:
+      clickhouse: {condition: service_healthy}
+    environment:
+      CLICKHOUSE_USER: auditor
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?set CLICKHOUSE_PASSWORD}
+      CLICKHOUSE_DATABASE: cortea
+    volumes:
+      - ./sample:/data:ro
+      - out:/out
+    networks: [engagement]
+    command: ["run", "--ledger", "/data/ledger.csv", "--records", "/data/records", "--out", "/out",
+              "--company", "Anron Manufacturing, Inc.", "--engagement-id", "ENG-SAMPLE",
+              "--store", "clickhouse=http://clickhouse:8123"]
+
+  ui:
+    image: cortea-fraud-agent
+    profiles: [ui]
+    environment:
+      AIKIDO_BLOCK: "true"
+    volumes:
+      - out:/out:ro
+    ports:
+      - "127.0.0.1:8765:8765"
+    command: ["serve", "--out", "/out", "--host", "0.0.0.0"]
+
+networks:
+  engagement:
+    internal: true
+
+volumes:
+  clickhouse-data:
+  out:

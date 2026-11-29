@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00053
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00053,Zimside Seals LLC,ACCT-278521968995,goods,REG-36643865,5714 Bridge Road; Kettering Falls,-,2020-11-03,5,DDP buyer site

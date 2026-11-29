@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00063
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00063,Lorview Cleaning Co,ACCT-810348314253,services,REG-71306067,8126 Station Avenue; Dunmore,-,2023-01-07,45,-

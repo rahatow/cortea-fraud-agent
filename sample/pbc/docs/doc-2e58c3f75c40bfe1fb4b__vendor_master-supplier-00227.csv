@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00227
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00227,Quorington Bearings Ltd,ACCT-316336224535,goods,REG-65251882,9666 Cedar Lane; Eastmere,-,2024-06-02,45,DDP buyer site

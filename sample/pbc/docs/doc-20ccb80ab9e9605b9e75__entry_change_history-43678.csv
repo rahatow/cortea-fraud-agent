@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0043678
+Records,"GJ-2026-0043678, GJ-2026-0042136, supplier-00123"
+Further changes,no
+Supplier onboarded on,2025-06-21
+Supplier onboarded by,Quinn K. Pemworth (p-00073)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-06-21 10:47,Morgan T. Fairbrook (p-00156),supplier-00123,vendors,record,-,created at request of p-00073

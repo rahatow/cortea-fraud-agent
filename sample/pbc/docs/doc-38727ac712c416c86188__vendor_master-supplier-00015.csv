@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00015
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00015,Grenstone Energy Corp,ACCT-662487436827,services,REG-20095770,2401 Station Street; Brightwater,-,2022-05-05,30,-

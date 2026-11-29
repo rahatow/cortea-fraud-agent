@@ -1,0 +1,11 @@
+Record,Staff directory
+Source,"Scenario C Fixture Manufacturing, Inc."
+Number,Staff directory
+
+Person ID,Employee no,Name,Title,Department,Site,Manager
+p-00001,100001,Elena R. Vance,Chief financial officer,Finance,Dunmore,
+p-00002,100002,Marcus T. Bell,Finance manager,Finance,Dunmore,Elena R. Vance (p-00001)
+p-00003,100003,Nadia K. Brooks,Accounts payable supervisor,Finance,Dunmore,Marcus T. Bell (p-00002)
+p-00004,100004,Liam P. Foster,Buyer,Procurement,Dunmore,Elena R. Vance (p-00001)
+p-00026,260126,Hugo D. Caldworth,Accounts payable specialist,Finance,Dunmore,Nadia K. Brooks (p-00003)
+p-00029,290129,Robin F. Langman,Buyer,Procurement,Dunmore,Elena R. Vance (p-00001)

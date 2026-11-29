@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00069
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00069,Ostmark Cleaning LLC,ACCT-393316498648,services,REG-39626824,5565 Chapel Street; Port Sorrel,-,2022-09-23,45,-

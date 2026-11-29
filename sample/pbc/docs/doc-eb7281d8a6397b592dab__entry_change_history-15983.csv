@@ -1,0 +1,14 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0015983
+Records,"GJ-2025-0015983, p-00051"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-04-16 15:37,Lucas K. Fairmore (p-00343),p-00051,people,leave_date,-,2025-04-19
+2025-04-20 11:55,Taylor N. Cromley (p-00203),p-00051,people,payroll_status,leaver,active
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+accrued_leave_payout,2025-04-19,1200.98,Anya N. Stockford (p-00333),HR-36054
+termination,2025-04-19,0.00,Lucas K. Fairmore (p-00343),HR-39183

@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003249
+Posting date,2026-01-28
+Journal entry,GJ-2026-0044791
+Journal type,payment
+Purpose,Wire payment - Zenside Translations per agreement
+Reason,per agreement - Zenside Translations
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Clara N. Merwell (p-00293)
+Approval route,override
+Approval recorded by,Clara N. Merwell (p-00293)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+OFFICE 001 Office and supplies,4805.96,
+CASH 001 Cash,,4805.96
+Total,4805.96,4805.96

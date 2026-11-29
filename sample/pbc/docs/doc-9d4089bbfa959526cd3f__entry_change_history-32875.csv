@@ -1,0 +1,10 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0032875
+Records,"GJ-2025-0032875, GJ-2025-0027511, supplier-00140"
+Further changes,no
+Supplier onboarded on,2021-09-28
+Supplier onboarded by,Callum E. Northwood (p-00019)
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-09-04 08:00,Mei P. Hartson (p-00169),GJ-2025-0027511,purchases,dup_check,flagged,overridden

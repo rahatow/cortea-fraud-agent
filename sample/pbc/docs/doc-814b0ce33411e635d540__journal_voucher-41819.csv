@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003066
+Posting date,2025-12-31
+Journal entry,GJ-2025-0041819
+Journal type,loan_repayment
+Purpose,Instalment 4 TL-01 Fenford Bank Corp
+Reason,Scheduled quarterly instalment of term loan
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+LOAN 001 Term loan payable,200000.00,
+CASH 001 Cash,,200000.00
+Total,200000.00,200000.00

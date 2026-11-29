@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00087
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00087,Moncliff Cleaning Ltd,ACCT-412989846403,services,REG-89677595,1887 Linden Lane; Harlow Bay,-,2019-05-08,30,-

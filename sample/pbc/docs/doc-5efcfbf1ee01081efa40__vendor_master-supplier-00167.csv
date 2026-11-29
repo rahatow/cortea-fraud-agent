@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00167
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00167,Elkvard Bearings Corp,ACCT-812301324074,goods,REG-11231127,7654 Canal Road; Port Sorrel,-,2019-03-08,45,DDP buyer site

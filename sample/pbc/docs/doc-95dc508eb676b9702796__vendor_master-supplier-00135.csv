@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00135
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00135,Monland Test Labs Co,ACCT-192937592862,services,REG-31231117,3268 Weaver Lane; Dunmore,6993 Weaver Avenue; Dunmore,2023-10-12,15,-

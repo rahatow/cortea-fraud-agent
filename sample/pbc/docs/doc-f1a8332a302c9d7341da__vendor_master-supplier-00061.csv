@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00061
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00061,Monbrook Alloys Inc,ACCT-915250067995,goods,REG-34036029,3644 Harbor Road; Brightwater,-,2024-03-22,30,DAP buyer site

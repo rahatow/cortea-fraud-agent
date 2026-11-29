@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00211
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00211,Iskport Vacuum Chambers Inc,ACCT-713910680314,equipment,REG-63823434,9566 Larch Lane; Tolland,1630 Tannery Street; Port Sorrel,2020-01-23,30,DAP buyer site

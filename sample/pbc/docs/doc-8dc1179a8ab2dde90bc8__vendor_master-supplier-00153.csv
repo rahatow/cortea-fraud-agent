@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00153
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00153,Falcrest Machine Tools Co,ACCT-984866203500,equipment,REG-43157976,7648 Mill Lane; Brightwater,2444 Tannery Road; Marlow Heights,2018-11-19,15,CPT buyer site

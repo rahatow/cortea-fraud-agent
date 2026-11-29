@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001651
+Posting date,2025-07-17
+Journal entry,GJ-2025-0021889
+Journal type,reclass
+Purpose,Reclass freight and logistics per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+FREIGHT 001 Freight and logistics,1235.10,
+INSURANCE 001 Insurance,,1235.10
+Total,1235.10,1235.10

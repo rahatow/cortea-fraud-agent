@@ -1,0 +1,8 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2026-0044860
+Records,"GJ-2026-0044860, customer-000586"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2026-01-29 08:38,Laura E. Winwood (p-00167),GJ-2026-0044860,sales,release_hold,awaiting shipment,released

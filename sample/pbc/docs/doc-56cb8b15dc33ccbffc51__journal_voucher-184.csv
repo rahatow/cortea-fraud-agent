@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000125
+Posting date,2025-01-06
+Journal entry,GJ-2025-0000184
+Journal type,reclass
+Purpose,Reclass utilities per account review
+Reason,Reclassification between expense accounts after review
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+UTILITIES 001 Utilities,994.69,
+INSURANCE 001 Insurance,,994.69
+Total,994.69,994.69

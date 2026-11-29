@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00093
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00093,Kelport Propellant Systems Corp,ACCT-984405167130,goods,REG-89345282,663 Bridge Road; Dunmore,123 Rowan Avenue; Harlow Bay,2023-05-20,30,CPT buyer site

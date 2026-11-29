@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00126
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00126,Dellbridge Fasteners LLC,ACCT-539025346367,goods,REG-29255049,8880 Chapel Street; Port Sorrel,3335 Mill Street; Dunmore,2024-06-11,30,CPT buyer site

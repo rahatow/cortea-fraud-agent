@@ -1,0 +1,134 @@
+{
+ "source": "Cortea Practice engagement, 5,116 received PBC documents",
+ "note": "Exception fields of the document templates: filled in at most 30 % of documents of their kind in Practice, selected by review; filled == 0 means never used in Practice; forced == true means kept by its wording although the Practice sample overstates its fill rate. Leads only, never a finding.",
+ "slots": [
+  {
+   "kind": "ap_voucher",
+   "label": "Duplicate check overridden by",
+   "docs": 55,
+   "filled": 3
+  },
+  {
+   "kind": "ap_voucher",
+   "label": "[table] Later adjustment",
+   "docs": 55,
+   "filled": 1
+  },
+  {
+   "kind": "bank_change_history",
+   "label": "[table] Changed on",
+   "docs": 339,
+   "filled": 22
+  },
+  {
+   "kind": "bank_statement",
+   "label": "Opening balance",
+   "docs": 209,
+   "filled": 0
+  },
+  {
+   "kind": "claim_form",
+   "label": "Later adjustments",
+   "docs": 33,
+   "filled": 0
+  },
+  {
+   "kind": "entry_change_history",
+   "label": "Further changes",
+   "docs": 654,
+   "filled": 0
+  },
+  {
+   "kind": "entry_change_history",
+   "label": "[table] Changed at",
+   "docs": 654,
+   "filled": 149
+  },
+  {
+   "kind": "entry_change_history",
+   "label": "[table] HR action",
+   "docs": 170,
+   "filled": 44
+  },
+  {
+   "kind": "entry_correspondence",
+   "label": "Further messages",
+   "docs": 298,
+   "filled": 0
+  },
+  {
+   "kind": "expense_claims_list",
+   "label": "Further pages",
+   "docs": 18,
+   "filled": 0
+  },
+  {
+   "kind": "journal_voucher",
+   "label": "Approval recorded by",
+   "docs": 205,
+   "filled": 15
+  },
+  {
+   "kind": "journal_voucher",
+   "label": "Reverses entry",
+   "docs": 205,
+   "filled": 0
+  },
+  {
+   "kind": "payee_setup",
+   "label": "Account entered on that payment by",
+   "docs": 503,
+   "filled": 114
+  },
+  {
+   "kind": "payment_instruction",
+   "label": "Beneficiary account keyed manually by",
+   "docs": 230,
+   "filled": 1
+  },
+  {
+   "kind": "personnel_file",
+   "label": "Expense reimbursement account",
+   "docs": 350,
+   "filled": 7
+  },
+  {
+   "kind": "personnel_file",
+   "label": "Leave date",
+   "docs": 350,
+   "filled": 33
+  },
+  {
+   "kind": "personnel_file",
+   "label": "[table] HR action",
+   "docs": 350,
+   "filled": 56
+  },
+  {
+   "kind": "supplier_contract_file",
+   "label": "[table] Reference",
+   "docs": 45,
+   "filled": 6
+  },
+  {
+   "kind": "timesheet",
+   "label": "[table] Period",
+   "docs": 21,
+   "filled": 6
+  },
+  {
+   "kind": "vendor_change_history",
+   "label": "[table] Effective on",
+   "docs": 249,
+   "filled": 6
+  },
+  {
+   "kind": "sales_order",
+   "label": "Billing release overridden by",
+   "docs": 22,
+   "filled": 17,
+   "forced": true,
+   "why": "exception field by its wording; the Practice sample was requested to look at exactly these orders, so its fill rate is biased"
+  }
+ ]
+}

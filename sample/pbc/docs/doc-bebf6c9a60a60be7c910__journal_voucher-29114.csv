@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002178
+Posting date,2025-09-19
+Journal entry,GJ-2025-0029114
+Journal type,payment
+Purpose,Wire payment - Campoint Planning service fee
+Reason,service fee - Campoint Planning
+Prepared by,Kofi D. Mercombe (p-00197)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+FREIGHT 001 Freight and logistics,11119.85,
+CASH 001 Cash,,11119.85
+Total,11119.85,11119.85

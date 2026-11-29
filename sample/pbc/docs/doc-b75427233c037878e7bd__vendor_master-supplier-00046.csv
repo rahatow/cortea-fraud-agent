@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00046
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00046,Wexmont Freight Co,ACCT-953099928398,services,REG-84945556,8625 Birch Street; Tolland,-,2019-02-08,30,-

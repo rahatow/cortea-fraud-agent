@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003111
+Posting date,2026-01-02
+Journal entry,GJ-2026-0041980
+Journal type,rent
+Purpose,Wire payment - Braxington Properties LLC rent Vacuum test facility 2026-01
+Reason,Monthly rent Vacuum test facility under LS-02
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+RENT 001 Rent and occupancy,17000.00,
+CASH 001 Cash,,17000.00
+Total,17000.00,17000.00

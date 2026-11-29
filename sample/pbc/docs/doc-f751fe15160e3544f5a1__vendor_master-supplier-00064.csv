@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00064
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00064,Vexway Freight LLC,ACCT-130618638344,services,REG-88354184,9506 Harbor Road; Port Sorrel,-,2018-02-07,30,-

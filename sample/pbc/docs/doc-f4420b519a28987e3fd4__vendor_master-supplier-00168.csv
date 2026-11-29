@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00168
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00168,Vexshire Fasteners Co,ACCT-140540842441,goods,REG-63498770,1003 Harbor Lane; Wexcombe,-,2023-08-28,30,CPT buyer site

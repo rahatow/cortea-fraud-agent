@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000605
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000605,Lumbridge Orbital Resources Inc,ACCT-473366406525,60,REG-63268730,1293 Tannery Road; Eastmere,-,DDP buyer site,Diego C. Blackley (p-00179)

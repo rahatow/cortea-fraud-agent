@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00237
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00237,Lorington Radiation Electronics Ltd,ACCT-409767927931,goods,REG-79070614,7651 Mill Street; Kettering Falls,-,2025-01-08,30,CPT buyer site

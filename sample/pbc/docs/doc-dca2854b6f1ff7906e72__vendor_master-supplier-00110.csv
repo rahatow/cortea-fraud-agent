@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00110
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00110,Holport Energy Ltd,ACCT-375196831020,services,REG-93497424,6101 Quarry Road; Kettering Falls,-,2023-06-05,30,-

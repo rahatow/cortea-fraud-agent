@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002755
+Posting date,2025-11-24
+Journal entry,GJ-2025-0037100
+Journal type,payment
+Purpose,Wire payment - Ostside Realty per agreement
+Reason,per agreement - Ostside Realty
+Prepared by,Kofi D. Mercombe (p-00197)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,override
+Approval recorded by,Kofi D. Mercombe (p-00197)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+REPAIRS 001 Repairs and maintenance,6889.70,
+CASH 001 Cash,,6889.70
+Total,6889.70,6889.70

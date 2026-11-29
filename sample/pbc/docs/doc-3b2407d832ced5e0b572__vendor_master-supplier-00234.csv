@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00234
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00234,Camvard Composites Inc,ACCT-263094210394,goods,REG-78916879,3451 Canal Street; Marlow Heights,-,2025-10-07,45,CPT buyer site

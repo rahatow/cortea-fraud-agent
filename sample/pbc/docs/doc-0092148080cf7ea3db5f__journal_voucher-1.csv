@@ -1,0 +1,34 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000102
+Posting date,2025-01-01
+Journal entry,GJ-2025-0000001
+Journal type,opening
+Purpose,Prior-year closing balances
+Reason,Prior-year closing balances
+Prepared by,SYSTEM
+Approved by,Mateo Y. Thornley (p-00262)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+CASH 001 Cash,56377012.32,
+CASH 002 Payroll bank account,885897.13,
+INVENTORY 001 Inventory,27046740.51,
+FIXED ASSET 001 Property and equipment,41809849.45,
+ACCUM DEPR 001 Accumulated depreciation,,15337809.26
+ACCRUED 001 Accrued expenses,,511236.65
+SALES TAX 001 Sales tax payable,,293189.00
+WH PAYABLE 001 Payroll withholdings payable,,423325.86
+AR 001 Accounts receivable,9915386.18,
+AP 001 Accounts payable,,4197982.28
+LOAN 001 Term loan payable,,4000000.00
+LAND 001 Land,750000.00,
+BUILDINGS 001 Buildings,1750000.00,
+LAND 001 Land,750000.00,
+BUILDINGS 001 Buildings,1750000.00,
+SHARE CAPITAL 001 Share capital,,2000000.00
+SHARE PREMIUM 001 Additional paid-in capital,,9000000.00
+CAPITAL 001 Retained earnings,,105271342.54
+Total,141034885.59,141034885.59

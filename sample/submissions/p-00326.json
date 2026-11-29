@@ -1,0 +1,31 @@
+{
+ "name": "Cyrus C. Halworth",
+ "employee_id": "361099",
+ "transaction_ids": [
+  "GJ-2025-0039831",
+  "GJ-2025-0038363",
+  "GJ-2025-0031469",
+  "GJ-2025-0022277",
+  "GJ-2025-0020750",
+  "GJ-2025-0001231",
+  "GJ-2025-0000884"
+ ],
+ "document_ids": [
+  "doc-22cbd02efdf02ff91834",
+  "doc-2c8aa7ea9d6595c4627c"
+ ],
+ "reasoning": "Cyrus C. Halworth (p-00326, General ledger accountant) benefited from supplier nobody can find. payee 'Jorbrook Architects' (ACCT-314404213645) was set up at 9681 Rowan Avenue; Wexcombe, the home address of Cyrus C. Halworth (p-00326); account entered by Cyrus C. Halworth (p-00326). Of the 7 cited ledger entries, 7 are payments out of the company, 74,801.44 in total; the cited documents tie the money to this person or their household. Staff who only processed the entries as part of their job (Kofi D. Mercombe) are not named.",
+ "_scheme_id": 4,
+ "_case_id": "F-002",
+ "_pbc_ids": [
+  "GJ-2025-0039831",
+  "GJ-2026-0044274"
+ ],
+ "_traps_checked": [
+  "p-00197"
+ ],
+ "_approved_by": "",
+ "_second_reviewer": "",
+ "_benefit_link": "payee 'Jorbrook Architects' (ACCT-314404213645) was set up at 9681 Rowan Avenue; Wexcombe, the home address of Cyrus C. Halworth (p-00326); account entered by Cyrus C. Halworth (p-00326)",
+ "_guard": "READY_FOR_REVIEW"
+}

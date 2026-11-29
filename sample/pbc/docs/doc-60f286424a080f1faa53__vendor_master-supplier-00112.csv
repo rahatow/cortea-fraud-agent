@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00112
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00112,Elkmark Staffing Inc,ACCT-429547653818,services,REG-14822440,7229 Bridge Road; Tolland,-,2025-05-13,30,-

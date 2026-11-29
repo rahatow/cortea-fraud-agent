@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000309
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000309,Selford Deep Space Mining Ltd,ACCT-225611105142,15,REG-56823400,2697 Rowan Street; Kettering Falls,-,CPT buyer site,Leslie K. Dunman (p-00115)

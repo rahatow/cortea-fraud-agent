@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00022
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00022,Zenhaven Fasteners Corp,ACCT-304654001220,goods,REG-19638117,1530 Orchard Road; Port Sorrel,-,2025-01-06,30,DAP buyer site

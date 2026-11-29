@@ -1,0 +1,12 @@
+Record,Account statement extract
+Source,Dunmore Credit Bank
+Period,2025-01-01..2026-01-31
+Account,ACCT-124220711502
+Period from,2025-01-01
+Period to,2026-01-31
+Filter,entry=38507
+Items shown,all 1
+Opening balance,-
+
+Date,Journal entry,Description,Paid out,Paid in,Balance,Counterparty,Account
+2025-12-02,GJ-2025-0038507,Supplier payment,45246.79,-,-,Kilham Radiation Electronics Ltd,ACCT-848997059743

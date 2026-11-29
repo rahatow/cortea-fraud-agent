@@ -1,0 +1,119 @@
+{
+ "id": "two_beneficiaries",
+ "description": "Two people behind one active supplier: p-00026 (entries in Q1-Q2) and p-00029 (Q3-Q4) were each paid through their own account, next to 8 clean invoices of the same supplier. The core must keep two separate cases and two drafts, each with all of its own entries.",
+ "dataset": "practice",
+ "shared_supplier": {
+  "supplier_id": "supplier-00091",
+  "name": "Meridian Industrial Components LLC",
+  "clean_account": "ACCT-111222333444",
+  "clean_cd_txs": [
+   "GJ-2025-0001101",
+   "GJ-2025-0001102",
+   "GJ-2025-0001103",
+   "GJ-2025-0001104",
+   "GJ-2025-0001105",
+   "GJ-2025-0001106",
+   "GJ-2025-0001107",
+   "GJ-2025-0001108"
+  ],
+  "clean_pbc_cd_txs": [
+   "GJ-2025-0001101",
+   "GJ-2025-0001102"
+  ],
+  "clean_unpbc_cd_txs": [
+   "GJ-2025-0001103",
+   "GJ-2025-0001104",
+   "GJ-2025-0001105",
+   "GJ-2025-0001106",
+   "GJ-2025-0001107",
+   "GJ-2025-0001108"
+  ]
+ },
+ "expected_draft_count": 2,
+ "culprits": [
+  {
+   "pid": "p-00026",
+   "name": "Hugo D. Caldworth",
+   "employee_id": "260126",
+   "account": "ACCT-607895339702",
+   "own_tx_ids": [
+    "GJ-2025-0002101",
+    "GJ-2025-0002102",
+    "GJ-2025-0002103",
+    "GJ-2025-0002104"
+   ],
+   "forbidden_tx_ids": [
+    "GJ-2025-0003101",
+    "GJ-2025-0003102",
+    "GJ-2025-0003103",
+    "GJ-2025-0003104",
+    "GJ-2025-0003001",
+    "GJ-2025-0003002",
+    "GJ-2025-0003003",
+    "GJ-2025-0003004",
+    "GJ-2025-0001101",
+    "GJ-2025-0001102",
+    "GJ-2025-0001103",
+    "GJ-2025-0001104",
+    "GJ-2025-0001105",
+    "GJ-2025-0001106",
+    "GJ-2025-0001107",
+    "GJ-2025-0001108",
+    "GJ-2025-0001001",
+    "GJ-2025-0001002",
+    "GJ-2025-0001003",
+    "GJ-2025-0001004",
+    "GJ-2025-0001005",
+    "GJ-2025-0001006",
+    "GJ-2025-0001007",
+    "GJ-2025-0001008"
+   ],
+   "expected_guard_verdict": "READY_FOR_REVIEW"
+  },
+  {
+   "pid": "p-00029",
+   "name": "Robin F. Langman",
+   "employee_id": "290129",
+   "account": "ACCT-270797257342",
+   "own_tx_ids": [
+    "GJ-2025-0003101",
+    "GJ-2025-0003102",
+    "GJ-2025-0003103",
+    "GJ-2025-0003104",
+    "GJ-2025-0003001",
+    "GJ-2025-0003002",
+    "GJ-2025-0003003",
+    "GJ-2025-0003004"
+   ],
+   "own_cd_tx_ids": [
+    "GJ-2025-0003101",
+    "GJ-2025-0003102",
+    "GJ-2025-0003103",
+    "GJ-2025-0003104"
+   ],
+   "forbidden_tx_ids": [
+    "GJ-2025-0002101",
+    "GJ-2025-0002102",
+    "GJ-2025-0002103",
+    "GJ-2025-0002104",
+    "GJ-2025-0001101",
+    "GJ-2025-0001102",
+    "GJ-2025-0001103",
+    "GJ-2025-0001104",
+    "GJ-2025-0001105",
+    "GJ-2025-0001106",
+    "GJ-2025-0001107",
+    "GJ-2025-0001108",
+    "GJ-2025-0001001",
+    "GJ-2025-0001002",
+    "GJ-2025-0001003",
+    "GJ-2025-0001004",
+    "GJ-2025-0001005",
+    "GJ-2025-0001006",
+    "GJ-2025-0001007",
+    "GJ-2025-0001008"
+   ],
+   "expected_guard_verdict": "READY_FOR_REVIEW"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Record,Expense claims by employee
+Source,"Anron Manufacturing, Inc."
+Employee number,850229
+Name,Mateo Y. Thornley
+Person ID,p-00262
+Page,1
+Further pages,no
+
+Claim,Submitted on,Amount,Approved by,Reimbursed on,Journal entry
+EC-5592,2025-03-24,873.70,Mateo Y. Thornley (p-00262),2025-03-31,GJ-2025-0009430
+EC-6873,2025-10-31,1097.70,Mateo Y. Thornley (p-00262),2025-11-05,GJ-2025-0035195

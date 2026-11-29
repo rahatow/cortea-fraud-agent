@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00217
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00217,Orlwell Security Corp,ACCT-765014474239,services,REG-74854539,4141 Rowan Avenue; Marlow Heights,-,2025-02-19,15,-

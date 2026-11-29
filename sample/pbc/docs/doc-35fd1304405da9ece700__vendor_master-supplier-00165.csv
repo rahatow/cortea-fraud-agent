@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00165
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00165,Estway Radiation Electronics Inc,ACCT-826785704927,goods,REG-86713798,8533 Granary Street; Brightwater,-,2020-12-30,30,CPT buyer site

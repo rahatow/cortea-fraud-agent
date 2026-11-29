@@ -1,0 +1,6 @@
+Record,Customer master data
+Source,"Anron Manufacturing, Inc."
+Number,customer-000296
+
+Customer ID,Name,Bank account,Terms (days),Registry no,Registered address,Billing address,Delivery terms,Account rep
+customer-000296,Belwell Belt Resources LLC,ACCT-673075103342,45,REG-33781282,3506 Birch Avenue; Kettering Falls,1596 Juniper Avenue; Port Sorrel,DDP buyer site,Omar F. Carrman (p-00053)

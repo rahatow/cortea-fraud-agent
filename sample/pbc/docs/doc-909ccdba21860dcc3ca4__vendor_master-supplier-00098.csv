@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00098
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00098,Ternmere Radiation Electronics Ltd,ACCT-845900641335,goods,REG-39609679,2912 Orchard Avenue; Dunmore,-,2023-02-27,45,DDP buyer site

@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00146
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00146,Jorford Facilities Co,ACCT-909686509939,services,REG-21936709,1969 Linden Avenue; Brightwater,2130 Mill Avenue; Ashby Cross,2018-04-04,30,-

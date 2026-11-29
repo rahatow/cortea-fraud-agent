@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00123
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00123,Ulwell Alloys Inc,ACCT-240937988340,goods,REG-14091783,9037 Station Avenue; Wexcombe,-,2025-06-21,15,CPT buyer site

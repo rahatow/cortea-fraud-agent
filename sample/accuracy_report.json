@@ -1,0 +1,373 @@
+{
+  "synthetic": {
+    "companies": 205,
+    "practice_companies": 200,
+    "final_scale_companies": 5,
+    "culprits": 2500,
+    "found": 2499,
+    "recall": 0.9996,
+    "drafts": 1250,
+    "drafts_correct": 1250,
+    "false_drafts": 0,
+    "guard_passed": 1184,
+    "guard_false_passed": 0,
+    "traps_leaked": 0,
+    "by_scheme": {
+      "1": {
+        "name": "Supplier owned by an employee",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 210,
+        "drafts_correct": 210,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "2": {
+        "name": "Invoice paid twice / into another account",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 210,
+        "drafts_correct": 210,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "3": {
+        "name": "Inflated expense claims",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "4": {
+        "name": "Supplier nobody can find",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 210,
+        "drafts_correct": 210,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "5": {
+        "name": "Payroll to someone who isn't there",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "6": {
+        "name": "Purchases split under a limit",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 210,
+        "drafts_correct": 210,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "7": {
+        "name": "Prices drifting up",
+        "culprits": 205,
+        "found": 205,
+        "drafts": 205,
+        "drafts_correct": 205,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "8": {
+        "name": "Sales booked in the wrong period",
+        "culprits": 210,
+        "found": 209,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "9": {
+        "name": "Stock or assets disappearing",
+        "culprits": 210,
+        "found": 210,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "10": {
+        "name": "Stock counted but not there",
+        "culprits": 205,
+        "found": 205,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "11": {
+        "name": "Costs recorded as assets",
+        "culprits": 205,
+        "found": 205,
+        "drafts": 0,
+        "drafts_correct": 0,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      },
+      "12": {
+        "name": "Sales that aren't real",
+        "culprits": 205,
+        "found": 205,
+        "drafts": 205,
+        "drafts_correct": 205,
+        "false_drafts": 0,
+        "traps_leaked": 0
+      }
+    },
+    "splits": {
+      "practice_200": {
+        "companies": 200,
+        "culprits": 2400,
+        "found": 2400,
+        "recall": 1.0,
+        "drafts": 1200,
+        "drafts_correct": 1200,
+        "false_drafts": 0,
+        "guard_passed": 1134,
+        "guard_false_passed": 0,
+        "traps_leaked": 0,
+        "by_scheme": {
+          "1": {
+            "name": "Supplier owned by an employee",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "2": {
+            "name": "Invoice paid twice / into another account",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "3": {
+            "name": "Inflated expense claims",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "4": {
+            "name": "Supplier nobody can find",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "5": {
+            "name": "Payroll to someone who isn't there",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "6": {
+            "name": "Purchases split under a limit",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "7": {
+            "name": "Prices drifting up",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "8": {
+            "name": "Sales booked in the wrong period",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "9": {
+            "name": "Stock or assets disappearing",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "10": {
+            "name": "Stock counted but not there",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "11": {
+            "name": "Costs recorded as assets",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "12": {
+            "name": "Sales that aren't real",
+            "culprits": 200,
+            "found": 200,
+            "drafts": 200,
+            "drafts_correct": 200,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          }
+        }
+      },
+      "final_scale_5": {
+        "companies": 5,
+        "culprits": 100,
+        "found": 99,
+        "recall": 0.99,
+        "drafts": 50,
+        "drafts_correct": 50,
+        "false_drafts": 0,
+        "guard_passed": 50,
+        "guard_false_passed": 0,
+        "traps_leaked": 0,
+        "by_scheme": {
+          "1": {
+            "name": "Supplier owned by an employee",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 10,
+            "drafts_correct": 10,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "2": {
+            "name": "Invoice paid twice / into another account",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 10,
+            "drafts_correct": 10,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "3": {
+            "name": "Inflated expense claims",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "4": {
+            "name": "Supplier nobody can find",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 10,
+            "drafts_correct": 10,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "5": {
+            "name": "Payroll to someone who isn't there",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "6": {
+            "name": "Purchases split under a limit",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 10,
+            "drafts_correct": 10,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "7": {
+            "name": "Prices drifting up",
+            "culprits": 5,
+            "found": 5,
+            "drafts": 5,
+            "drafts_correct": 5,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "8": {
+            "name": "Sales booked in the wrong period",
+            "culprits": 10,
+            "found": 9,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "9": {
+            "name": "Stock or assets disappearing",
+            "culprits": 10,
+            "found": 10,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "10": {
+            "name": "Stock counted but not there",
+            "culprits": 5,
+            "found": 5,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "11": {
+            "name": "Costs recorded as assets",
+            "culprits": 5,
+            "found": 5,
+            "drafts": 0,
+            "drafts_correct": 0,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          },
+          "12": {
+            "name": "Sales that aren't real",
+            "culprits": 5,
+            "found": 5,
+            "drafts": 5,
+            "drafts_correct": 5,
+            "false_drafts": 0,
+            "traps_leaked": 0
+          }
+        }
+      }
+    }
+  },
+  "generated_at": "2026-11-28T18:58:50Z"
+}

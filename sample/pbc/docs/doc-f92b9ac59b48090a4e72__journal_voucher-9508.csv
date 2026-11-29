@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000716
+Posting date,2025-03-31
+Journal entry,GJ-2025-0009508
+Journal type,stock_count_adjustment
+Purpose,Stock count adjustment SC-2025-Q1-SITE-02
+Reason,Book stock adjusted to quarterly physical count
+Prepared by,Cyrus C. Halworth (p-00326)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+INVENTORY ADJ 001 Stock count variance,92.74,
+INVENTORY 001 Inventory,,92.74
+Total,92.74,92.74

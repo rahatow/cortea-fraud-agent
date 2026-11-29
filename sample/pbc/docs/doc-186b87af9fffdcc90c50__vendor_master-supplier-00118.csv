@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00118
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00118,Dellgate Cleaning Co,ACCT-669615535656,services,REG-15701238,3746 Rowan Lane; Kettering Falls,-,2022-01-20,15,-

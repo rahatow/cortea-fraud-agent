@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00191
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00191,Ternvard Fasteners Inc,ACCT-941912737931,goods,REG-19666531,1432 Linden Street; Marlow Heights,3644 Cooper Street; Tolland,2020-06-04,30,DDP buyer site

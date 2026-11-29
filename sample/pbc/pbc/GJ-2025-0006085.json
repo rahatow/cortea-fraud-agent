@@ -1,0 +1,60 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-51ad624fb360ee622f1d",
+   "download_path": "/api/practice/documents/doc-51ad624fb360ee622f1d",
+   "filename": "journal_voucher-6085.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-f51f601e9d058d319691",
+   "download_path": "/api/practice/documents/doc-f51f601e9d058d319691",
+   "filename": "loan_notice-6085.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-f5b287023bce433ebd69",
+   "download_path": "/api/practice/documents/doc-f5b287023bce433ebd69",
+   "filename": "entry_correspondence-6085.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-82764bf09f2f7909b12d",
+   "download_path": "/api/practice/documents/doc-82764bf09f2f7909b12d",
+   "filename": "entry_change_history-6085.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "d045256d-a2cb-4eb7-8297-b0cd1025fd54",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0006085"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 41600254,
+  "metered_units": 869,
+  "question_documents": 0,
+  "requests": 869,
+  "source_requests": 0,
+  "transaction_units": 869,
+  "unique_transaction_ids": 869
+ }
+}

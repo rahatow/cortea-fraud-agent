@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00230
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00230,Quixbrook Test Rigs Inc,ACCT-549946713599,equipment,REG-38186293,1686 Juniper Road; Brightwater,-,2021-06-13,30,DDP buyer site

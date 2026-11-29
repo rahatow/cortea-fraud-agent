@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00176
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00176,Zimshire Staffing Inc,ACCT-757062294849,services,REG-55910000,1980 Tannery Avenue; Marlow Heights,-,2022-12-22,45,-

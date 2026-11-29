@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00026
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00026,Grenway Alloys Ltd,ACCT-119889481910,goods,REG-40365745,6314 Mill Lane; Port Sorrel,6762 Quarry Road; Tolland,2019-10-24,45,DDP buyer site

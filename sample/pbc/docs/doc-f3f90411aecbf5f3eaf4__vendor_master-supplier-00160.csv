@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00160
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00160,Cammere Actuators Inc,ACCT-122865747856,goods,REG-35921868,2321 Granary Road; Tolland,-,2025-05-12,45,DAP buyer site

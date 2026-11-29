@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001375
+Posting date,2025-06-16
+Journal entry,GJ-2025-0018214
+Journal type,payment
+Purpose,Wire payment - Havford Surveyors per agreement
+Reason,per agreement - Havford Surveyors
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+RENT 001 Rent and occupancy,6293.31,
+CASH 001 Cash,,6293.31
+Total,6293.31,6293.31

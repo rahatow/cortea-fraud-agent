@@ -1,0 +1,8 @@
+Record,Warehouse dispatch log extract
+Source,"Anron Manufacturing, Inc."
+Sales order,SO-635944
+Customer invoice,INV-40010
+Order type,goods
+
+Delivery note,Shipped on,Carrier,Site,Journal entry
+DN-16496,2025-12-01,Rail,Fabrication plant,GJ-2025-0038337

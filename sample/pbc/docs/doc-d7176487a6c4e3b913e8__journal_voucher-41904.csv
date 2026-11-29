@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-003085
+Posting date,2026-01-02
+Journal entry,GJ-2026-0041904
+Journal type,rent
+Purpose,Wire payment - Paxcliff Properties LLC rent Head office 2026-01
+Reason,Monthly rent Head office under LS-01
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+RENT 001 Rent and occupancy,20000.00,
+CASH 001 Cash,,20000.00
+Total,20000.00,20000.00

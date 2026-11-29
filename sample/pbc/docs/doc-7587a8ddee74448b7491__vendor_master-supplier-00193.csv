@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00193
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00193,Orlside Castings Inc,ACCT-927856994625,goods,REG-95291881,6839 Granary Road; Harlow Bay,-,2023-06-14,30,DAP buyer site

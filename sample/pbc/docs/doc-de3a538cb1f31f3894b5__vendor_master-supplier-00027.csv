@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00027
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00027,Northiton Launch Brokers Corp,ACCT-938260503582,services,REG-85098914,1152 Orchard Lane; Port Sorrel,-,2022-11-28,45,-

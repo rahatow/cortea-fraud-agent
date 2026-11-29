@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00120
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00120,Lorford Seals LLC,ACCT-764411429856,goods,REG-38384764,2296 Birch Avenue; Marlow Heights,-,2022-09-11,45,CPT buyer site

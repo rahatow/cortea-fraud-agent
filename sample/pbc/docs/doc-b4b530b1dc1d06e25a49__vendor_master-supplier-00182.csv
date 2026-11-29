@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00182
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00182,Kelridge Radiation Electronics Co,ACCT-395022595534,goods,REG-45898755,3536 Rowan Avenue; Harlow Bay,-,2017-05-06,30,DDP buyer site

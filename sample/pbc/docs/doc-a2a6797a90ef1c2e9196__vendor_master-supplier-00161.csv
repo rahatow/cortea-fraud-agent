@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00161
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00161,Grenway Castings Co,ACCT-918064315160,goods,REG-93679059,6987 Linden Avenue; Marlow Heights,-,2022-08-17,45,DDP buyer site

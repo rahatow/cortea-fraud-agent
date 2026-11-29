@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-001880
+Posting date,2025-08-13
+Journal entry,GJ-2025-0025037
+Journal type,loan_repayment
+Purpose,Repayment RCF-01 Fenford Bank Corp
+Reason,Voluntary repayment of revolving credit facility
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Jordan G. Thornbrook (p-00209)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+LOAN 002 Revolving credit facility,150000.00,
+CASH 001 Cash,,150000.00
+Total,150000.00,150000.00

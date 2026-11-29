@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00247
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00247,Lumiton Power Systems Corp,ACCT-313808688391,goods,REG-59626740,2273 Weaver Street; Eastmere,-,2023-09-11,45,DAP buyer site

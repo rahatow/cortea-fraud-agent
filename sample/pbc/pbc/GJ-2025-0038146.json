@@ -1,0 +1,92 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-a6159b725c648306e775",
+   "download_path": "/api/practice/documents/doc-a6159b725c648306e775",
+   "filename": "delivery_note-38146.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-bf9c68811f0c426f7d03",
+   "download_path": "/api/practice/documents/doc-bf9c68811f0c426f7d03",
+   "filename": "customer_master-customer-000345.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-1fa196b17bcc073dda87",
+   "download_path": "/api/practice/documents/doc-1fa196b17bcc073dda87",
+   "filename": "registry_extract-REG-56196554.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-ce39d551337b18aa7a04",
+   "download_path": "/api/practice/documents/doc-ce39d551337b18aa7a04",
+   "filename": "contract_file-customer-000345.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-bef38b965fb888e98440",
+   "download_path": "/api/practice/documents/doc-bef38b965fb888e98440",
+   "filename": "bonus_plan_statement-p-00115.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-1214233e94d354a58a89",
+   "download_path": "/api/practice/documents/doc-1214233e94d354a58a89",
+   "filename": "incentive_statement-p-00115.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-d3250389b289947ceaeb",
+   "download_path": "/api/practice/documents/doc-d3250389b289947ceaeb",
+   "filename": "entry_correspondence-38146.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-1d3fdf644d2486d5248c",
+   "download_path": "/api/practice/documents/doc-1d3fdf644d2486d5248c",
+   "filename": "entry_change_history-38146.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "3629841f-8699-48a6-a00d-c6f5cf8531e2",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0038146"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 5930854,
+  "metered_units": 48,
+  "question_documents": 0,
+  "requests": 48,
+  "source_requests": 0,
+  "transaction_units": 48,
+  "unique_transaction_ids": 48
+ }
+}

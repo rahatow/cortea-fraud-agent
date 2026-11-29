@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00116
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00116,Dellridge Software Inc,ACCT-231958464783,services,REG-54736882,3376 Station Avenue; Tolland,-,2023-12-13,30,-

@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0019562
+Records,"GJ-2025-0019562, p-00254"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-06-25 12:00,Aisha T. Pemson (p-00118),p-00254,people,leave_date,-,2025-06-28
+2025-07-01 10:14,Taylor N. Cromley (p-00203),p-00254,people,payroll_bank_ref,ACCT-797344489967,ACCT-421979247595
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-06-28,0.00,Aisha T. Pemson (p-00118),HR-83054

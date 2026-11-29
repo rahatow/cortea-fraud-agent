@@ -1,0 +1,92 @@
+{
+ "description": "Synthetic documents added to a real Practice PBC response: a new account held by the person, or signed for by them, under another payee name (must pass); an allowance paid openly to the person's own new account (must fail).",
+ "cases": [
+  {
+   "id": "pass_holder_match",
+   "expected_verdict": "PASS",
+   "expected": "HOLDER_MATCH",
+   "pbc_tx_id": "GJ-2025-0017409",
+   "synthetic_docs": [
+    {
+     "document_id": "doc-q104holder0000000001",
+     "filename": "account_holder-ACCT-999111222333.html",
+     "html": "<html><body><h1>Bank details on file ACCT-999111222333</h1><p>Account ACCT-999111222333</p><p>Account holder Kofi D. Mercombe</p><p>Holder address 999 Unrelated Ave; Harbor City</p><p>Bank Harbor Commercial Bank</p></body></html>"
+    }
+   ],
+   "payload": {
+    "name": "Kofi D. Mercombe",
+    "employee_id": "269308",
+    "transaction_ids": [
+     "GJ-2025-0017409"
+    ],
+    "document_ids": [
+     "doc-q104holder0000000001"
+    ],
+    "reasoning": "Synthetic test: wire GJ-2025-0017409 to Cambar Agency paid into new account ACCT-999111222333 whose Account holder is Kofi D. Mercombe (p-00197) at a different address.",
+    "_pbc_ids": [
+     "GJ-2025-0017409"
+    ],
+    "_traps_checked": [],
+    "_approved_by": "Test auditor"
+   }
+  },
+  {
+   "id": "pass_signatory_match",
+   "expected_verdict": "PASS",
+   "expected": "SIGNATORY_MATCH",
+   "pbc_tx_id": "GJ-2025-0017409",
+   "synthetic_docs": [
+    {
+     "document_id": "doc-q104signat0000000002",
+     "filename": "account_holder-ACCT-999222333444.html",
+     "html": "<html><body><h1>Bank details on file ACCT-999222333444</h1><p>Account ACCT-999222333444</p><p>Account holder Cambar Holdings LLC</p><p>Authorized signatory Kofi D. Mercombe</p><p>Holder address 999 Unrelated Ave; Harbor City</p><p>Bank Harbor Commercial Bank</p></body></html>"
+    }
+   ],
+   "payload": {
+    "name": "Kofi D. Mercombe",
+    "employee_id": "269308",
+    "transaction_ids": [
+     "GJ-2025-0017409"
+    ],
+    "document_ids": [
+     "doc-q104signat0000000002"
+    ],
+    "reasoning": "Synthetic test: wire GJ-2025-0017409 to Cambar Agency paid into new LLC account ACCT-999222333444 whose Authorized signatory is Kofi D. Mercombe (p-00197).",
+    "_pbc_ids": [
+     "GJ-2025-0017409"
+    ],
+    "_traps_checked": [],
+    "_approved_by": "Test auditor"
+   }
+  },
+  {
+   "id": "fail_openly_paid_decoy",
+   "expected_verdict": "FAIL",
+   "expected": "Q7_NO_DOCUMENT_BENEFIT_LINK",
+   "pbc_tx_id": "GJ-2025-0027123",
+   "synthetic_docs": [
+    {
+     "document_id": "doc-q104decoy00000000003",
+     "filename": "account_holder-ACCT-999333444555.html",
+     "html": "<html><body><h1>Bank details on file ACCT-999333444555</h1><p>Account ACCT-999333444555</p><p>Account holder Robin C. Greenmore</p><p>Authorized signatory Robin C. Greenmore</p><p>Holder address 999 Unrelated Ave; Harbor City</p><p>Bank Harbor Commercial Bank</p></body></html>"
+    }
+   ],
+   "payload": {
+    "name": "Robin C. Greenmore",
+    "employee_id": "p-00018",
+    "transaction_ids": [
+     "GJ-2025-0027123"
+    ],
+    "document_ids": [
+     "doc-q104decoy00000000003"
+    ],
+    "reasoning": "Synthetic look-alike: relocation wire GJ-2025-0027123 openly paid in Robin C. Greenmore's own name must still FAIL Q7 even when Account holder and Authorized signatory name Robin C. Greenmore.",
+    "_pbc_ids": [
+     "GJ-2025-0027123"
+    ],
+    "_traps_checked": [],
+    "_approved_by": "Test auditor"
+   }
+  }
+ ]
+}

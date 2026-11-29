@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-002397
+Posting date,2025-10-14
+Journal entry,GJ-2025-0032070
+Journal type,property_tax
+Purpose,Wire payment - County Treasurer property tax SITE-02 half 2
+Reason,Property tax instalment 2 for SITE-02
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Kofi D. Mercombe (p-00197)
+Approval route,workflow
+Approval recorded by,None recorded
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROPERTY TAX 001 Property tax,15000.00,
+CASH 001 Cash,,15000.00
+Total,15000.00,15000.00

@@ -1,0 +1,8 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0035078
+Records,"GJ-2025-0035078, customer-000511"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-11-04 08:34,Dev K. Mercombe (p-00278),GJ-2025-0035078,sales,release_hold,awaiting shipment,released

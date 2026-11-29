@@ -1,0 +1,18 @@
+Record,Journal voucher
+Source,"Anron Manufacturing, Inc."
+Voucher,JV-000456
+Posting date,2025-02-26
+Journal entry,GJ-2025-0005891
+Journal type,payment
+Purpose,Wire payment - Selvard Consulting Co settlement of account
+Reason,settlement of account - Selvard Consulting Co
+Prepared by,Clara N. Merwell (p-00293)
+Approved by,Clara N. Merwell (p-00293)
+Approval route,override
+Approval recorded by,Clara N. Merwell (p-00293)
+Reverses entry,None recorded
+
+Account,Debit,Credit
+PROF FEES 001 Professional fees,1365.00,
+CASH 001 Cash,,1365.00
+Total,1365.00,1365.00

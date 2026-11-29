@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00177
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00177,Yarmere Insurance Brokers LLC,ACCT-839916025774,services,REG-60172625,9126 Meadow Street; Harlow Bay,-,2017-06-26,15,-

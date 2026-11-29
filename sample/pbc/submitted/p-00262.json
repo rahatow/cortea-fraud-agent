@@ -1,0 +1,45 @@
+{
+ "name": "Mateo Y. Thornley",
+ "employee_id": "850229",
+ "transaction_ids": [
+  "GJ-2025-0007500",
+  "GJ-2026-0044630",
+  "GJ-2025-0000396",
+  "GJ-2025-0001784",
+  "GJ-2025-0001849",
+  "GJ-2025-0004076",
+  "GJ-2025-0004077",
+  "GJ-2025-0004604",
+  "GJ-2025-0006534",
+  "GJ-2025-0007475",
+  "GJ-2025-0009684",
+  "GJ-2025-0009685",
+  "GJ-2025-0009754",
+  "GJ-2025-0011401",
+  "GJ-2025-0014704",
+  "GJ-2025-0017028",
+  "GJ-2025-0028858",
+  "GJ-2025-0030989",
+  "GJ-2025-0031520",
+  "GJ-2025-0033226",
+  "GJ-2025-0033303",
+  "GJ-2025-0033506",
+  "GJ-2025-0035855",
+  "GJ-2025-0035856",
+  "GJ-2026-0042731",
+  "GJ-2025-0021815",
+  "GJ-2025-0035410"
+ ],
+ "document_ids": [
+  "doc-a9ba66fdf3a34ab5be46",
+  "doc-59272272f050d2ac35a7",
+  "doc-99ebdffbf48be51e7dba",
+  "doc-95dc508eb676b9702796"
+ ],
+ "reasoning": "Mateo Y. Thornley (p-00262, chief financial officer) brought Monland Test Labs Co into the company and benefits from it through his household. The change history names him as the person who onboarded the supplier (entry_change_history-7500.csv: 'Supplier onboarded by Mateo Y. Thornley', 2023-10-12). The company registry extract REG-31231117 names Anya G. Northstead as a 50 percent partner (registry_extract-REG-31231117.html); his personnel file lists Anya G. Northstead as his spouse at 3268 Weaver Lane; Dunmore (personnel_file-p-00262.html), and the supplier master record gives the same address as the supplier's registered address (vendor_master-supplier-00135.csv). He declared no interest: the register of disclosed outside interests has no entry for him, and there is no contract on file for the supplier. The cited entries are the invoices and payments to Monland Test Labs Co in the period. Staff who ordered, received or paid as part of their job are not accused.",
+ "_pbc_ids": [
+  "GJ-2025-0007500",
+  "GJ-2026-0044442",
+  "GJ-2026-0044630"
+ ]
+}

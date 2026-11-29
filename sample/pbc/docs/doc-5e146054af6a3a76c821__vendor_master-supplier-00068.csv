@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00068
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00068,Galbridge Facilities Co,ACCT-358642966456,services,REG-90200198,2488 Bridge Avenue; Kettering Falls,-,2022-08-02,15,-

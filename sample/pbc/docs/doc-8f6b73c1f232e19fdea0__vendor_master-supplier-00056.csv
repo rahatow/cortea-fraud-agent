@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00056
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00056,Nevstone Legal Services Ltd,ACCT-330753599922,services,REG-91514066,3960 Rowan Lane; Brightwater,-,2023-02-27,15,-

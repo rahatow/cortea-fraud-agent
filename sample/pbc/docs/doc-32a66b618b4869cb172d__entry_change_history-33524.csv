@@ -1,0 +1,13 @@
+Record,Change history about a ledger entry
+Source,"Anron Manufacturing, Inc."
+Journal entry,GJ-2025-0033524
+Records,"GJ-2025-0033524, p-00313"
+Further changes,no
+
+Changed at,Changed by,Record,Record type,Field,Old value,New value
+2025-10-22 09:17,Maria S. Thornman (p-00318),p-00313,people,leave_date,-,2025-10-25
+2025-11-02 09:56,Helen B. Oakfield (p-00088),p-00313,people,payroll_bank_ref,ACCT-836088919498,ACCT-133006305261
+
+HR actions on the employee record
+HR action,Effective on,Amount,Approved by,Reference
+termination,2025-10-25,0.00,Maria S. Thornman (p-00318),HR-95985

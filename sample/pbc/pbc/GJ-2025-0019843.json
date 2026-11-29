@@ -1,0 +1,84 @@
+{
+ "dataset": "practice",
+ "dataset_version": "world-186ed3502dd6",
+ "documents": [
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-9019dfc907e7f01fa480",
+   "download_path": "/api/practice/documents/doc-9019dfc907e7f01fa480",
+   "filename": "ap_adjustment_note-19843.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-02a1dfb4bcfe3fe77365",
+   "download_path": "/api/practice/documents/doc-02a1dfb4bcfe3fe77365",
+   "filename": "vendor_master-supplier-00243.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-694792b5b1e5a271c1c3",
+   "download_path": "/api/practice/documents/doc-694792b5b1e5a271c1c3",
+   "filename": "registry_extract-REG-12480740.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "application/pdf",
+   "document_id": "doc-13ba0a62866e25591e7b",
+   "download_path": "/api/practice/documents/doc-13ba0a62866e25591e7b",
+   "filename": "supplier_contract_file-supplier-00243.pdf",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-6f4cb4d7ee422e6ceee2",
+   "download_path": "/api/practice/documents/doc-6f4cb4d7ee422e6ceee2",
+   "filename": "vendor_change_history-supplier-00243.csv",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/html",
+   "document_id": "doc-4a116a36193e68b97747",
+   "download_path": "/api/practice/documents/doc-4a116a36193e68b97747",
+   "filename": "entry_correspondence-19843.html",
+   "sha256": null
+  },
+  {
+   "bytes": null,
+   "content_type": "text/csv",
+   "document_id": "doc-ba5e21ad9dc58b9fef71",
+   "download_path": "/api/practice/documents/doc-ba5e21ad9dc58b9fef71",
+   "filename": "entry_change_history-19843.csv",
+   "sha256": null
+  }
+ ],
+ "metered": {
+  "question_documents": 0,
+  "transaction_units": 1
+ },
+ "request_id": "76714fbd-4b33-4a88-b6ed-59c2a2505495",
+ "resolved_scope": {
+  "sources": [],
+  "transaction_ids": [
+   "GJ-2025-0019843"
+  ]
+ },
+ "status": "ready",
+ "unavailable": [],
+ "usage": {
+  "bytes_downloaded": 41880684,
+  "metered_units": 881,
+  "question_documents": 0,
+  "requests": 881,
+  "source_requests": 0,
+  "transaction_units": 881,
+  "unique_transaction_ids": 881
+ }
+}

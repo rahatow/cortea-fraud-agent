@@ -1,0 +1,6 @@
+Record,Supplier master data
+Source,"Anron Manufacturing, Inc."
+Number,supplier-00128
+
+Supplier ID,Name,Remittance account,Category,Registry no,Registered address,Invoicing address,Onboarded on,Terms (days),Delivery terms
+supplier-00128,Quixwell Actuators Corp,ACCT-182481161567,goods,REG-86386810,725 Bridge Road; Harlow Bay,-,2022-07-12,30,DDP buyer site
