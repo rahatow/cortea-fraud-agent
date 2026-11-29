@@ -458,6 +458,11 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
 
   `requirements.txt` pins every package of the optional Zen module (the scan asked for a lockfile).
 
+  Re-scan of this public repository on 29 Nov 2026: 10 issues fixed that day; 16 open, 15 medium and 1 low, none
+  critical or high (the rows above marked "Accepted" and "Under review").
+
+  ![Aikido scan of cortea-fraud-agent, 29 Nov 2026](docs/aikido-scan-2026-11-29.webp)
+
 ## Tests
 
 ```bash
