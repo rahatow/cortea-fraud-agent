@@ -1,0 +1,12 @@
+{
+ "dataset": "practice",
+ "ledger": "sample/ledger.csv",
+ "records": "sample/records",
+ "pbc_cache": "work/pbc",
+ "out": "work/protocol",
+ "cortea_token_env": "CORTEA_API_KEY",
+ "units_ceiling": 30,
+ "batch_size": 8,
+ "approvers": ["Ann Auditor", "Bob Reviewer"],
+ "ai": {"mode": "none", "provider": "gemini", "model": "gemini-4-hydrogen", "fallback_model": "gemini-4-argon"}
+}

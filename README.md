@@ -46,6 +46,93 @@ ledger and records alone. With the received PBC documents (`--pbc sample/pbc`) i
 beneficiary, and 6 submission drafts. `sample/engagement.json` and `sample/submissions/` are that second result, so
 `serve` without `--out` shows it at once.
 
+## Protocol (one command)
+
+`protocol` walks the whole engagement workflow we used on Practice and Final, so that anyone with the same inputs
+gets the same decisions. It is resumable: state is in `<out>/state.json`, every step is logged in
+`<out>/journal.jsonl`, and a re-run continues where it stopped.
+
+```
+python3 -m cortea_fraud_agent protocol --config protocol.example.json          # walk until the next stop
+python3 -m cortea_fraud_agent protocol status --config protocol.example.json
+python3 -m cortea_fraud_agent protocol approve-batch 1 --by "Ann Auditor" --config protocol.example.json
+python3 -m cortea_fraud_agent protocol decline-batch 1 --by "Ann Auditor" --config protocol.example.json
+python3 -m cortea_fraud_agent protocol approve-finding p-00105 --by "Ann Auditor" --second-reviewer "Bob Reviewer" --config ...
+python3 -m cortea_fraud_agent protocol reject-finding p-00105 --by "Ann Auditor" --reason "..." --config ...
+python3 -m cortea_fraud_agent protocol submit --config protocol.example.json [--send]
+```
+
+**Inputs** (config JSON, see `protocol.example.json`; paths are relative to the config file): `ledger`, `records`,
+`pbc_cache` (received PBC documents; purchases are cached here and never bought twice), `out`, `dataset`,
+`units_ceiling` (all units charged to this engagement, counted from `<pbc_cache>/requests.jsonl`), `batch_size`,
+`approvers` (named auditors; only they can approve), `ai`. The Cortea token is never in the config: `cortea_token_env`
+names an environment variable (default `CORTEA_API_KEY`) or `cortea_token_file` names a file. The token is read only
+at the moment of a purchase or a submission and is never written to state, journal or output.
+
+**Steps**
+1. Screen: the rule-based core (`run`) on ledger, records and the PBC documents received so far.
+2. Free look-alike checks from the catalogue of innocent look-alikes: delegation valid on the date (demotes only: a
+   delegation covers the right to approve, not money reaching the approver), interest disclosed before the first
+   transaction, policy allowance (per diem without receipt), reversal or void later in the ledger.
+3. Evidence score E per case: each observation multiplies E (decisive for x10, for x3, neutral x1, against /3,
+   decisive against /10). E orders the queue and gives the stop rule (E >= 30 with a document: stop buying).
+   It is not a probability of anything; `<out>/evidence.json` shows every observation with its source.
+4. Purchase batch: at most `batch_size` entries, never more than the units left under `units_ceiling`, only cases with
+   a distinguishing free clue and no clearing record. **Stop 1:** `<out>/pending_approval/batch-N.json` waits for
+   `approve-batch N --by NAME` (or `decline-batch`, which closes purchasing). The approval stores a digest of the
+   entry list; a changed batch is not bought. The ceiling is checked again before every single request.
+5. Buy through the existing PBC client (one entry per request, idempotency key, cache), then screen again.
+6. Drafts: the core's submission drafts that pass the review gate on substance.
+7. AI roles (skipped in mode `none`): reader (leads only, never a finding), defender (can block a finding or flag a
+   doubt, nothing else), writer (can only replace the reasoning text and narrow the cited documents; every amount it
+   writes must be an amount of the cited entries; if the rewritten finding fails the gate, the core's text is kept).
+   The severity sentence (cash out on the cited entries, % of performance materiality) is computed by the software.
+   Before a batch, an optional judge can only hold entries back. **Stop 2:** `<out>/findings/<pid>.json` waits for
+   `approve-finding PID --by NAME --second-reviewer NAME` (a different person) or `reject-finding`.
+8. Submit: only approved findings, through the review gate again. Dry run unless `--send`.
+
+**AI modes** (`ai.mode`)
+- `none` (default): rules only. The protocol completes; the core's text is the finding text.
+- `api`: the client's own model over its API. `ai.provider` `gemini` (key from `GEMINI_API_KEY`, `store: false`,
+  `ai.model` with `ai.fallback_model`), or `module:Class` for any other provider (a class with
+  `run_role(role, prompt, task)` returning the JSON result).
+- `mcp`: the client's own agent (Claude Desktop, Antigravity, any MCP client) does the thinking. The protocol writes
+  tasks and exits as waiting; start `python3 -m cortea_fraud_agent mcp --protocol-config CONFIG` in the client. Next to
+  the Evidence Gate tools it offers `list_tasks`, `get_task(role, case_id)` (role brief, answer schema, material) and
+  `submit_role_result(role, case_id, result)`. Then run `protocol` again.
+
+In both `api` and `mcp` a role result is accepted only if it matches the role schema, every entry number exists in the
+ledger, every cited document was received in this engagement and every quote is found word for word in that document.
+Rejected results are kept in `<out>/ai/rejected/` with the reasons. No role can name a new person, add an entry or a
+document, or pass the review gate.
+
+**Reproduce Practice**
+```
+mkdir -p work && cp -a sample/pbc work/pbc                 # the same PBC documents we received (923 entries)
+python3 -m cortea_fraud_agent protocol --config protocol.example.json
+```
+With the full cache and `units_ceiling` at or below 923 nothing is bought; the protocol stops at stop 2 with the six
+Practice findings waiting for approval (Callum E. Northwood, Nora S. Keston, Clara N. Merwell, Cyrus C. Halworth,
+Emil K. Merwood, Lucas K. Fairmore; checked 29.11 with `ai.mode none`, 17 s). With an
+empty `work/pbc` it starts from a cold cache and stops at stop 1 with the first batch.
+
+**What is and is not reproducible.** The rules, the same inputs and the same PBC cache give the same batches, the same
+scores and the same drafts every time. Live model text (api or mcp) varies from run to run; it never changes a decision
+on its own, because a finding passes only with documents that the gate checks, and only a named auditor approves it.
+The protocol never calls the Cortea API except for an approved purchase batch or `submit --send`.
+
+**Limits of this version (honest list).**
+- Use `protocol approve-finding`, not the older `approve` command: `approve` signs the file but does not update the
+  protocol state, so `protocol submit` would skip that finding.
+- The free look-alike checks cover 4 of the 13 look-alike types (delegation, disclosure, policy allowance, reversal);
+  the other types need PBC documents and are left to the core, the review gate and the defender.
+- The "rule not verified" route (a person named only by an AI reader, without a core draft) is not automated: reader
+  results are leads in `protocol status` and suggested entries for the next batch, never findings.
+- A defender objection that cites a records file or a ledger entry is checked for existence of the source; word-for-word
+  quote checks apply to received documents.
+- The AI reader reads each purchased batch and the drafted cases; in `mcp` mode the packet reading and the judge are
+  advisory and do not block the protocol.
+
 ## What it does
 
 | Step | What you get |
@@ -85,6 +172,9 @@ python3 -m cortea_fraud_agent usage        --dataset DS
 python3 -m cortea_fraud_agent accuse       --dataset DS SUBMISSION.json --ledger L --records R --pbc P [--send]
 python3 -m cortea_fraud_agent mcp          --engagement FILE --ledger L --records R --pbc P [--journal FILE.jsonl]
 python3 -m cortea_fraud_agent leads        --records R --pbc P [--ledger L] --out O [--atlas-out FILE.json]
+python3 -m cortea_fraud_agent protocol     [status|approve-batch N|decline-batch N|approve-finding PID|reject-finding PID|submit]
+                                           --config CONFIG.json [--by NAME] [--second-reviewer NAME] [--send]
+python3 -m cortea_fraud_agent mcp          --protocol-config CONFIG.json     # Evidence Gate + protocol role tools
 ```
 
 ### Inputs
@@ -328,7 +418,7 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
 python3 -m unittest discover -s tests -t .
 ```
 
-63 tests (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
+81 tests, 18 of them for `protocol` on the sample with a local fake Cortea API and a fake AI backend (`tests/test_protocol.py`: both human stops, the units ceiling counted on the fake server, only approved findings sent, MCP results citing documents not received are rejected, `none` mode end to end) (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
 no beneficiary is named without PBC documents; damaged PBC files are skipped; the review gate rejects a finding without a money-to-person document
 link and accepts one with a household account holder; the local server serves only the UI and the engagement file; the ClickHouse store and the Gemini reader are checked against local fake servers; Evidence Gate over the real MCP protocol passes 6 of 6 API-confirmed findings and stops 13 of 13 rejected ones; the review gate stops 29 Practice look-alikes, passes a new account held or signed for by the person under another payee name and stops the same account on an allowance paid openly to them; two people behind one supplier stay two cases with two drafts, each citing only its own payments and a wide run drafts only the 6 confirmed people; `reproduce_practice.sh` gives the 6 drafts; the leads layer keeps the six confirmed people on renamed document layouts where the core drafts 1 and 0.
 

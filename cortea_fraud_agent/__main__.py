@@ -89,6 +89,11 @@ def _mcp(argv):
     return mcp_server.main(argv)
 
 
+def _protocol(argv):
+    from . import protocol
+    return protocol.main(argv)
+
+
 def _leads(argv):
     from . import leads
     return leads.main(argv)
@@ -211,10 +216,11 @@ def _accuse(argv):
 
 COMMANDS = {"run": _run, "serve": _serve, "review": _review, "entities": _entities, "materiality": _materiality,
             "pbc": _pbc, "usage": _usage, "approve": _approve, "accuse": _accuse, "mcp": _mcp,
-            "leads": _leads}
+            "leads": _leads, "protocol": _protocol}
 
 USAGE = """usage: python3 -m cortea_fraud_agent <command> [options]
 
+  protocol     the whole engagement protocol in one resumable command (two human stops; ai.mode none|api|mcp)
   run          screen ledger + records for 12 fraud schemes, write <out>/engagement.json
   serve        local working-papers page (http://127.0.0.1:8765/)
   review       pre-submission review gate for a finding that names a person

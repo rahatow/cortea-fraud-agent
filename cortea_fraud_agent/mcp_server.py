@@ -11,6 +11,11 @@ a person is supported by documents. Four read-only tools:
     check_claim     review gate: is "this person did it, on these entries, shown by these documents" supported?
 
 Nothing is requested from the client and nothing is submitted: PBC requests and approvals stay with the auditor.
+
+With --protocol-config CONFIG (the config of `protocol`) three more tools let the client's own agent do the protocol's
+AI roles: list_tasks, get_task(role, case_id) and submit_role_result(role, case_id, result). submit_role_result is the
+only tool that writes: it stores a role result after validation (schema, entries exist, documents were received,
+quotes are found word for word) as a draft that the protocol and the auditor then use.
 Python 3.9, standard library only. stdout carries JSON-RPC only; everything else goes to stderr.
 
     python3 -m cortea_fraud_agent mcp --engagement out/engagement.json \
@@ -428,8 +433,54 @@ def t_list_leads(E, a):
             "leads": out, "note": note}
 
 
+# ---------------------------------------------------------------- protocol role tools (only with --protocol-config)
+PROTOCOL_TOOLS = [
+    {"name": "list_tasks",
+     "description": "Open protocol tasks for this agent: role (judge, reader, defender, writer) and case id. "
+                    "Do each task with get_task and answer with submit_role_result.",
+     "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "get_task",
+     "description": "One protocol task: the role brief, the JSON schema of the answer, and the material (draft finding, "
+                    "ledger lines, company records, received documents). Use get_source for more.",
+     "inputSchema": {"type": "object", "properties": {"role": {"type": "string", "enum": ["judge", "reader", "defender", "writer"]},
+                                                      "case_id": {"type": "string"}}, "required": ["role", "case_id"]}},
+    {"name": "submit_role_result",
+     "description": "Hand in the JSON result of a task. The protocol accepts it only if it matches the role schema, every "
+                    "entry number exists in the ledger, every cited document was received in this engagement and every "
+                    "quote is found word for word. An accepted result is a draft: the auditor decides.",
+     "inputSchema": {"type": "object", "properties": {"role": {"type": "string"}, "case_id": {"type": "string"},
+                                                      "result": {"type": "object"}},
+                     "required": ["role", "case_id", "result"]}},
+]
+
+
+def _pcfg(E):
+    from . import protocol as P
+    return P.load_config(E.a.protocol_config)
+
+
+def t_list_tasks(E, a):
+    from . import protocol as P
+    return {"tasks": [t for t in P.open_tasks(_pcfg(E)) if not t["done"]]}
+
+
+def t_get_task(E, a):
+    from . import protocol as P
+    cfg = _pcfg(E)
+    p = P.task_path(cfg, str(a.get("role", "")), str(a.get("case_id", "")))
+    if not os.path.exists(p):
+        return {"status": "not_found", "error": "no such task"}
+    return P.read_json(p)
+
+
+def t_submit_role_result(E, a):
+    from . import protocol as P
+    return P.submit_role_result(_pcfg(E), str(a.get("role", "")), str(a.get("case_id", "")), a.get("result"))
+
+
 HANDLERS = {"list_findings": t_list_findings, "get_finding": t_get_finding, "get_source": t_get_source,
             "check_claim": t_check_claim, "list_leads": t_list_leads}
+PROTOCOL_HANDLERS = {"list_tasks": t_list_tasks, "get_task": t_get_task, "submit_role_result": t_submit_role_result}
 
 
 # ---------------------------------------------------------------- JSON-RPC over stdio
@@ -479,15 +530,17 @@ def serve(E, stdin=None):
         elif method == "ping":
             reply(mid, {})
         elif method == "tools/list":
-            reply(mid, {"tools": TOOLS})
+            reply(mid, {"tools": TOOLS + (PROTOCOL_TOOLS if getattr(E.a, "protocol_config", None) else [])})
         elif method == "tools/call":
             name, args = params.get("name"), params.get("arguments") or {}
-            if name not in HANDLERS:
+            if name in PROTOCOL_HANDLERS and getattr(E.a, "protocol_config", None):
+                pass
+            elif name not in HANDLERS:
                 reply(mid, error={"code": -32602, "message": "unknown tool: %s" % name})
                 continue
             t0 = time.time()
             try:
-                res = HANDLERS[name](E, args)
+                res = (HANDLERS.get(name) or PROTOCOL_HANDLERS[name])(E, args)
                 reply(mid, {"content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False, indent=1)}],
                             "isError": False})
                 journal(E, name, args, res.get("status", "ok") if isinstance(res, dict) else "ok", time.time() - t0)
@@ -503,13 +556,25 @@ def serve(E, stdin=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="cortea_fraud_agent mcp",
                                  description="Evidence Gate: evidence tools for an auditor's AI agent (MCP over stdio).")
-    ap.add_argument("--engagement", required=True, help="engagement.json written by `run`")
+    ap.add_argument("--engagement", help="engagement.json written by `run` (default with --protocol-config: the last screen)")
+    ap.add_argument("--protocol-config", help="optional: engagement config of `protocol`; adds the role tools list_tasks, "
+                                              "get_task and submit_role_result (results are validated before the protocol "
+                                              "accepts them)")
     ap.add_argument("--ledger", help="general ledger CSV (for get_source and check_claim)")
     ap.add_argument("--records", help="company records folder")
     ap.add_argument("--pbc", help="folder with received PBC documents: pbc/<ENTRY>.json and docs/<doc_id>__<file>")
     ap.add_argument("--dataset", help="engagement name shown to the agent (default: name of the --pbc folder)")
     ap.add_argument("--journal", help="optional: append every tool call to this JSONL file (working-paper trail)")
     a = ap.parse_args(argv)
+    if a.protocol_config:
+        from . import protocol as P
+        cfg = P.load_config(a.protocol_config)
+        st = P.load_state(cfg)
+        a.engagement = a.engagement or os.path.join(st.get("screen_dir") or cfg["out"], "engagement.json")
+        a.ledger, a.records, a.pbc = a.ledger or cfg["ledger"], a.records or cfg["records"], a.pbc or cfg["pbc_cache"]
+        a.dataset = a.dataset or cfg["dataset"]
+    if not a.engagement:
+        ap.error("--engagement is required (or --protocol-config)")
     E = Engagement(a)
     E.eng()
     log("ready: %d findings, dataset %s" % (len(E.findings()), E.dataset))
