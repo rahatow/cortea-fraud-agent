@@ -1330,6 +1330,19 @@ def verify_document_benefit_link(
     }
 
 
+SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,80}$")
+
+
+def approval_digest(payload):
+    """SHA-256 of what the auditor approves: every field that is sent, the cited PBC responses and the names of the
+    approver and second reviewer. `approve` stores it; the gate recomputes it, so a change after approval is caught."""
+    import hashlib
+    body = {k: v for k, v in payload.items() if not k.startswith("_")}
+    for k in ("_pbc_ids", "_approved_by", "_second_reviewer"):
+        body[k] = payload.get(k)
+    return hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
 def load_received_doc_ids(pbc_dir, pbc_ids):
     """Return (valid_doc_ids_set, missing_pbc_ids_list, doc_meta_map) from <pbc_dir>/pbc/<tx>.json."""
     valid_ids = set()
@@ -1338,7 +1351,7 @@ def load_received_doc_ids(pbc_dir, pbc_ids):
     resp_dir = pathlib.Path(pbc_dir) / "pbc"
     for txid in pbc_ids:
         f = resp_dir / ("%s.json" % txid)
-        if not f.exists():
+        if not SAFE_ID.match(str(txid)) or not f.exists():
             missing_pbc.append(txid)
             continue
         try:
@@ -1428,6 +1441,13 @@ def evaluate_finding(payload, ledger_path, records_dir, pbc_dir, preloaded=None)
         errors.append("SCHEMA: 'reasoning' must be 50 to 4000 chars (got %d)." % len(reasoning))
     if not approved_by:
         errors.append("APPROVAL: '_approved_by' is empty. AI supports, auditors decide: a named auditor must approve.")
+    elif not payload.get("_approval_digest"):
+        errors.append("APPROVAL: the approval was not recorded with `approve` (no _approval_digest).")
+    elif payload.get("_approval_digest") != approval_digest(payload):
+        errors.append("APPROVAL: the finding changed after approval; approve it again after reading the new version.")
+    bad_ids = [x for x in pbc_ids if not SAFE_ID.match(str(x))]
+    if bad_ids:
+        errors.append("SCHEMA: '_pbc_ids' must be plain entry numbers (got %s)." % bad_ids[:3])
     if not second:
         warnings.append("SECOND_REVIEWER: '_second_reviewer' is empty (engagement quality review not recorded).")
     elif approved_by and second.lower() == approved_by.lower():

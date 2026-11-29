@@ -191,10 +191,14 @@ class Engagement(object):
         return self._doc_index
 
     def doc_file(self, did):
-        if not self.pbc or not re.match(r"^doc-[0-9a-f]+$", did):
+        """A received document: listed in a PBC response (pbc/<entry>.json) and a regular file inside <pbc>/docs."""
+        if not self.pbc or not re.match(r"^doc-[0-9a-f]+$", did) or did not in self.docs():
             return None
-        hits = glob.glob(os.path.join(self.pbc, "docs", did + "__*"))
-        return hits[0] if hits else None
+        root = os.path.realpath(os.path.join(self.pbc, "docs"))
+        for p in glob.glob(os.path.join(root, did + "__*")):
+            if not os.path.islink(p) and os.path.isfile(p) and os.path.realpath(p).startswith(root + os.sep):
+                return p
+        return None
 
     # ---- staff directory
     def staff(self):
@@ -314,13 +318,17 @@ def t_get_source(E, a):
         rel = m.group(1).split("#", 1)[0].strip().lstrip("/")
         full = os.path.realpath(os.path.join(E.records, rel))
         root = os.path.realpath(E.records)
-        if not (full == root or full.startswith(root + os.sep)) or os.path.basename(full).startswith("."):
+        inside = full[len(root):].lstrip(os.sep)
+        if (not (full == root or full.startswith(root + os.sep))
+                or any(part.startswith(".") for part in inside.split(os.sep) if part)
+                or any(part.startswith(".") for part in rel.split("/") if part not in ("",))):
             raise ValueError("path is outside the records folder")
         if os.path.isdir(full):
             return {"ref": "records:" + rel, "kind": "records folder", "files": sorted(os.listdir(full))[:200]}
         if not os.path.exists(full):
             raise ValueError("no such record: %s" % rel)
-        with open(full, encoding="utf-8", errors="replace") as f:
+        fd = os.open(full, os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0))  # the checked path, not a link swapped in later
+        with os.fdopen(fd, encoding="utf-8", errors="replace") as f:
             raw = f.read()
         text = strip_html(raw) if full.lower().endswith((".html", ".htm")) else raw
         return {"ref": "records:" + rel, "kind": "company record", "text": text[:cap], "truncated": len(text) > cap}

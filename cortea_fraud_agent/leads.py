@@ -726,6 +726,11 @@ def build_atlas(records, pbc, max_fill=0.3):
 
 
 # ---------------------------------------------------------------- output
+def _md(text):
+    """A value from client documents as plain text in a Markdown table: no HTML, no column breaks."""
+    return html.escape(str(text or ""), quote=False).replace("|", "\\|").replace("\n", " ")
+
+
 def write_outputs(out, res, top=40):
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "leads.json"), "w", encoding="utf-8") as fh:
@@ -741,13 +746,12 @@ def write_outputs(out, res, top=40):
                 "|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for i, r in enumerate(res["summary"][:top], 1):
             f.write("| %d | %s (%s) | %s | %.2f | %.2f | %.2f | %d | %d | %d | %d | %d | %d | %s |\n" % (
-                i, r["name"], r["pid"], r["title"], r["score"], r["money_path"], r["action"], r["A"], r["B"], r["C"], r["E"],
-                r["X"],
-                r["D_entries"], ", ".join(r["entries"][:4])))
+                i, _md(r["name"]), _md(r["pid"]), _md(r["title"]), r["score"], r["money_path"], r["action"], r["A"], r["B"],
+                r["C"], r["E"], r["X"], r["D_entries"], _md(", ".join(r["entries"][:4]))))
         f.write("\nSignals: " + "; ".join("%s = %s" % (k[0], v) for k, v in SIGNAL_TEXT.items()) + ".\n")
         f.write("\n## Rare fields (filled in at most %.0f %% of their documents)\n\n" % (100 * res["rare"]))
         for x in res["rare_fields"]:
-            f.write("- %s · \"%s\": %d of %d\n" % (x["kind"], x["label"], x["filled"], x["docs"]))
+            f.write("- %s · \"%s\": %d of %d\n" % (_md(x["kind"]), _md(x["label"]), x["filled"], x["docs"]))
 
 
 def main(argv=None):

@@ -63,6 +63,7 @@ class ReviewGate(unittest.TestCase):
              "reasoning": "Payment %s went to %s held by %s, partner of %s per the personnel file." % (self.tx, ACCOUNT, HOUSEHOLD, PERSON[0]),
              "_pbc_ids": [self.tx], "_traps_checked": [], "_approved_by": "Auditor A", "_second_reviewer": "Reviewer B"}
         p.update(kw)
+        p.setdefault("_approval_digest", G.approval_digest(p))  # as `approve` records it
         return p
 
     def check(self, payload, pbc):
@@ -88,6 +89,18 @@ class ReviewGate(unittest.TestCase):
     def test_rejects_without_named_approver(self):
         r = self.check(self.submission(_approved_by=""), self.make_pbc(HOUSEHOLD))
         self.assertEqual([e.split(":")[0] for e in r["errors"]], ["APPROVAL"])
+
+    def test_rejects_a_finding_changed_after_approval(self):
+        p = self.submission()
+        p["transaction_ids"] = p["transaction_ids"] + ["GJ-2025-0000001"]
+        r = self.check(p, self.make_pbc(HOUSEHOLD))
+        self.assertIn("APPROVAL", [e.split(":")[0] for e in r["errors"]])
+        r = self.check(dict(self.submission(), _approval_digest=None), self.make_pbc(HOUSEHOLD))
+        self.assertIn("APPROVAL", [e.split(":")[0] for e in r["errors"]])
+
+    def test_rejects_unsafe_pbc_ids(self):
+        r = self.check(self.submission(_pbc_ids=["../../etc/passwd", self.tx]), self.make_pbc(HOUSEHOLD))
+        self.assertIn("SCHEMA", [e.split(":")[0] for e in r["errors"]])
 
     def test_rejects_same_person_as_second_reviewer(self):
         r = self.check(self.submission(_second_reviewer="auditor a"), self.make_pbc(HOUSEHOLD))

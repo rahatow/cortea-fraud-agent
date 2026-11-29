@@ -1062,7 +1062,9 @@ def extract_document(
     ai_adapter: Optional[OptionalAIAdapter] = None,
 ) -> Dict[str, Any]:
     doc_id = doc_meta.get("document_id", "")
-    filename = doc_meta.get("filename", "")
+    filename = os.path.basename(doc_meta.get("filename", "") or "")  # PBC metadata names a file, never a path
+    if not re.match(r"^[A-Za-z0-9_.-]+$", doc_id or ""):
+        doc_id = ""
     doc_type = filename.split("-", 1)[0] if "-" in filename else os.path.splitext(filename)[0]
 
     # Locate cached file
@@ -1071,6 +1073,9 @@ def extract_document(
         matches = glob.glob(os.path.join(docs_dir, f"{doc_id}__*"))
         expected = matches[0] if matches else ""
 
+    if expected and (os.path.islink(expected)
+                     or not os.path.realpath(expected).startswith(os.path.realpath(docs_dir) + os.sep)):
+        expected = ""  # a symlink or a file outside the PBC folder is not a received document
     if not expected or not os.path.isfile(expected):
         return {
             "document_id": doc_id,

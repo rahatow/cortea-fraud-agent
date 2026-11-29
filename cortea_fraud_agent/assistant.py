@@ -485,8 +485,8 @@ def verify_citations(
                 )
                 continue
 
-            full_path = os.path.abspath(os.path.join(resolved_records, rel_path))
-            base_abs = os.path.abspath(resolved_records)
+            full_path = os.path.realpath(os.path.join(resolved_records, rel_path))  # symlinks resolved first
+            base_abs = os.path.realpath(resolved_records)
             if not (full_path == base_abs or full_path.startswith(base_abs + os.sep)):
                 rejected.append("Records path escapes records directory: {}".format(ref))
                 continue

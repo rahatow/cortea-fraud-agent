@@ -12,6 +12,7 @@ A new run of the same engagement id replaces that engagement's rows.
 import base64
 import json
 import os
+import sys
 import urllib.parse
 import urllib.request
 
@@ -52,6 +53,10 @@ class ClickHouse(object):
     def __init__(self, url=None, database=None, user=None, password=None, timeout=60):
         from .netguard import http_url
         self.url = http_url((url or os.environ.get("CORTEA_CLICKHOUSE_URL") or DEFAULT_URL).rstrip("/"))
+        host = urllib.parse.urlsplit(self.url).hostname or ""
+        if self.url.startswith("http://") and host not in ("localhost", "127.0.0.1", "::1", "clickhouse"):
+            sys.stderr.write("WARN ClickHouse over plain http to %s: credentials and ledger data are not encrypted; "
+                             "use https or a private network\n" % host)
         self.database = database or os.environ.get("CLICKHOUSE_DATABASE") or "cortea"
         self.user = user if user is not None else os.environ.get("CLICKHOUSE_USER", "")
         self.password = password if password is not None else os.environ.get("CLICKHOUSE_PASSWORD", "")

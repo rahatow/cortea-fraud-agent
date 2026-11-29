@@ -16,8 +16,10 @@ Without an Aikido account key Zen runs only locally and reports nothing. Zen has
 http.server, so every request gets a Zen WSGI request context here; Zen then checks file, shell, SQL and outgoing
 HTTP calls made while serving the request against that request's input.
 """
+import base64
 import functools
 import glob
+import hmac
 import html as htmlmod
 import http.server
 import json
@@ -124,8 +126,8 @@ class Sources(object):
                     problems.append("%s: quote not found in the document" % ref)
             elif ref.startswith("records:"):
                 rel = ref[8:].split("#", 1)[0]
-                base = self.records or ""
-                path = os.path.normpath(os.path.join(base, rel))
+                base = os.path.realpath(self.records) if self.records else ""
+                path = os.path.realpath(os.path.join(base, rel))  # symlinks resolved before the containment check
                 if not base or not path.startswith(base + os.sep) or not os.path.isfile(path):
                     problems.append("%s: records file not found" % ref)
                 elif quote not in _doc_text(path):
@@ -184,11 +186,17 @@ class Sources(object):
                      "server_check": {"ok": not problems, "problems": problems}, "model": str(ans.get("model") or "")}
 
     def find_doc(self, doc_id):
-        d = os.path.join(self.pbc or "", "docs")
-        if self.pbc and os.path.isdir(d):
+        """A received document by id: a regular file inside <pbc>/docs (symlinks and anything outside are refused)."""
+        if not self.pbc or not doc_id or not re.match(r"^[A-Za-z0-9_.-]+$", doc_id):
+            return None, None
+        d = os.path.realpath(os.path.join(self.pbc, "docs"))
+        if os.path.isdir(d):
             for fn in os.listdir(d):
                 if fn.startswith(doc_id + "__"):
-                    return os.path.join(d, fn), fn[len(doc_id) + 2:]
+                    p = os.path.join(d, fn)
+                    if os.path.islink(p) or not os.path.isfile(p) or not os.path.realpath(p).startswith(d + os.sep):
+                        return None, None
+                    return p, fn[len(doc_id) + 2:]
         return None, None
 
     def doc_index(self):
@@ -247,8 +255,39 @@ def enable_aikido():
     return aikido_zen
 
 
+def new_access_key():
+    """Random access key for one run of the local server (printed in the URL; sent back as a same-site cookie)."""
+    return base64.urlsafe_b64encode(os.urandom(18)).decode("ascii").rstrip("=")
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     src = Sources()
+    access_key = None  # None: no key check (tests); serve() always sets one
+    _set_cookie = False
+
+    def key_ok(self):
+        """Every request must carry the access key: in the URL once (?key=...), then in a same-site cookie."""
+        if not self.access_key:
+            return True
+        q = self.path.partition("?")[2]
+        for part in q.split("&"):
+            k, _, v = part.partition("=")
+            if k == "key" and hmac.compare_digest(v, self.access_key):
+                self._set_cookie = True
+                return True
+        for c in (self.headers.get("Cookie") or "").split(";"):
+            k, _, v = c.strip().partition("=")
+            if k == "cortea_key" and hmac.compare_digest(v, self.access_key):
+                return True
+        return False
+
+    def deny(self):
+        body = b"Open the address printed by `serve`: it carries the access key of this run.\n"
+        self.send_response(401)
+        self.send_header("Content-Type", "text/plain; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
 
     def zen_context(self):
         """Give Zen the current request (WSGI-style environ) and apply its IP / user-agent block lists."""
@@ -296,6 +335,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_POST(self):
+        if not self.key_ok():
+            return self.deny()
         if ZEN is not None:
             blocked = self.zen_context()
             if blocked:
@@ -324,6 +365,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
+        if not self.key_ok():
+            return self.deny()
         if ZEN is not None:
             blocked = self.zen_context()
             if blocked:
@@ -352,20 +395,24 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if fn.endswith(".csv"):
                 ctype = "text/plain; charset=utf-8"  # show in the browser instead of downloading
             extra = {"Content-Disposition": 'inline; filename="%s"' % fn.replace('"', "")}
-            if ctype.startswith("text/html"):
-                # client documents are data: no scripts, no requests from them
-                extra["Content-Security-Policy"] = "sandbox; default-src 'none'; img-src data:; style-src 'unsafe-inline'"
+            # client documents are data: no scripts and no requests from any of them (HTML, SVG, PDF ...)
+            extra["Content-Security-Policy"] = "sandbox; default-src 'none'; img-src data:; style-src 'unsafe-inline'"
             with open(p, "rb") as f:
                 return self.send_body(f.read(), ctype, extra)
         return super().do_GET()
 
     def end_headers(self):
         self.send_header("X-Content-Type-Options", "nosniff")
+        if self._set_cookie:
+            self.send_header("Set-Cookie", "cortea_key=%s; Path=/; HttpOnly; SameSite=Strict" % self.access_key)
+            self._set_cookie = False
         super().end_headers()
 
 
-def make_server(engagement, host="127.0.0.1", port=8765, pbc=None, submissions=None, ledger=None, records=None):
-    handler = type("EngagementHandler", (Handler,), {"src": Sources(engagement, pbc, submissions, ledger, records)})
+def make_server(engagement, host="127.0.0.1", port=8765, pbc=None, submissions=None, ledger=None, records=None,
+                access_key=None):
+    handler = type("EngagementHandler", (Handler,), {"src": Sources(engagement, pbc, submissions, ledger, records),
+                                                     "access_key": access_key})
     return http.server.ThreadingHTTPServer((host, port), functools.partial(handler, directory=ui_dir()))
 
 
@@ -374,8 +421,11 @@ def serve(engagement, host="127.0.0.1", port=8765, pbc=None, submissions=None, a
         enable_aikido()
         print("Runtime protection: Aikido Zen %s, %s" % (getattr(ZEN, "PKG_VERSION", ""),
               "blocking" if os.environ.get("AIKIDO_BLOCK", "").lower() in ("1", "true") else "detection only"))
-    srv = make_server(engagement, host, port, pbc, submissions, ledger, records)
-    print("Working papers: http://%s:%d/  (engagement: %s)" % (host, srv.server_address[1], engagement))
+    key = new_access_key()
+    srv = make_server(engagement, host, port, pbc, submissions, ledger, records, access_key=key)
+    shown = "127.0.0.1" if host in ("0.0.0.0", "::") else host
+    print("Working papers: http://%s:%d/?key=%s  (engagement: %s)" % (shown, srv.server_address[1], key, engagement))
+    print("The key is new for every run; requests without it get 401.")
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

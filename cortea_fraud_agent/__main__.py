@@ -149,8 +149,10 @@ def _approve(argv):
     a = ap.parse_args(argv)
     with open(a.submission, encoding="utf-8") as f:
         d = json.load(f)
+    from . import review_gate
     d["_approved_by"], d["_second_reviewer"] = a.by, a.second_reviewer
     d["_approved_at"] = dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+    d["_approval_digest"] = review_gate.approval_digest(d)  # the gate refuses the draft if it changes afterwards
     with open(a.submission, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
     print("%s: approved by %s%s" % (a.submission, a.by, (", second reviewer " + a.second_reviewer) if a.second_reviewer else ""))
@@ -232,6 +234,7 @@ The core needs no AI, no network and no API keys; pbc, usage and accuse with --s
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
+    os.umask(0o077)  # outputs hold client data: readable by the running user only
     if not argv or argv[0] in ("-h", "--help", "help"):
         sys.stdout.write(USAGE)
         return 0

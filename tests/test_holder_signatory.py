@@ -51,7 +51,9 @@ class HolderSignatory(unittest.TestCase):
         self.assertEqual(len(self.cases), 3)
         for c in self.cases:
             with self.subTest(case=c["id"]):
-                res = G.evaluate_finding(dict(c["payload"]), LEDGER, RECORDS, self.pbc_with(c), preloaded=self.pre)
+                p = dict(c["payload"])
+                p["_approval_digest"] = G.approval_digest(p)  # as `approve` records it
+                res = G.evaluate_finding(p, LEDGER, RECORDS, self.pbc_with(c), preloaded=self.pre)
                 self.assertEqual(res["verdict"], c["expected_verdict"], res["errors"])
                 if c["expected_verdict"] == "PASS":
                     ev = res["checks"]["doc_benefit_link"]["evidence"]

@@ -32,7 +32,7 @@ docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/client:/data:
 docker run --rm -p 127.0.0.1:8765:8765 -v "$PWD/out:/out:ro" cortea-fraud-agent serve --out /out --host 0.0.0.0
 ```
 
-Open http://127.0.0.1:8765/.
+Open the address that `serve` prints: http://127.0.0.1:8765/?key=... (a new access key on every run).
 
 **Python**
 
@@ -301,18 +301,26 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
   into file, process, database or outgoing HTTP calls. Tested: a path-traversal attempt from a query parameter is
   blocked (`AikidoPathTraversal`) while pages load normally (`tests/test_aikido.py`, runs in the Docker image).
   Without an Aikido account key Zen runs only locally and reports nothing; IP and bot block lists need the account.
-- **Repository scan (Aikido cloud), 2026-11-29.** Code, dependencies, Dockerfile and leaked credentials: 0 critical,
-  0 high, 4 medium.
+- **Repository scan (Aikido cloud), 2026-11-29.** Code, dependencies, Dockerfile and leaked credentials. The
+  first scan found 4 medium issues; the AI code analysis that followed found 14 groups (1 high). What we did:
 
-  | Finding | Where | What we did |
-  |---|---|---|
-  | User input in an HTTP request may allow SSRF | `cortea_api.py`, `store_clickhouse.py` and 2 others | URLs come only from the auditor's own configuration, not from client documents. Added `netguard.py`: only http(s) URLs with a host, and only paths on the configured API server (a `download_path` that names another host is refused); `tests/test_netguard.py` |
-  | File inclusion via reading a file | `assistant.py`, `cortea_api.py` and 10 others | Command-line tools read the files the auditor names. The local server serves only the UI, the engagement file, drafts and the PBC folder it was given; path traversal is blocked (`tests/test_cli.py`, `tests/test_aikido.py`). Accepted |
-  | `wrapt` 1.17.3: race condition | optional Aikido Zen dependency | Pinned by `aikido_zen` 1.2.38 to `wrapt<2.0` on Python 3.9. No advisory in OSV for this version. Used only with `serve --aikido`; the core imports no package. Accepted until Zen allows a newer version |
-  | `regex` 2024.11.6: memory corruption | optional Aikido Zen dependency | Pinned by `aikido_zen` 1.2.38 to `regex<2025` on Python 3.9. No advisory in OSV for this version. Zen runs only inside the local working-papers server (bound to 127.0.0.1 by default). Accepted until Zen allows a newer version |
+  | Finding (severity) | What we did |
+  |---|---|
+  | Unauthenticated remote access to the working papers (high, `serve.py`) | Fixed: every run of `serve` makes a new random access key and prints the address with it; requests without it get 401; the browser keeps it in an HttpOnly, SameSite=Strict cookie (`tests/test_serve_access.py`) |
+  | Caller-controlled metadata bypasses the auditor approval (`review_gate.py`) | Fixed: `approve` stores a SHA-256 digest of the approved draft; the gate refuses a draft without it or changed after it (`tests/test_review_gate.py`). The approval is a record, not a login: protect the drafts folder like other working papers |
+  | Path traversal: PBC metadata, `_pbc_ids`, person IDs as file names, symlinked documents, records references (`entities.py`, `review_gate.py`, `audit.py`, `serve.py`, `mcp_server.py`, `assistant.py`) | Fixed: file names from PBC metadata are reduced to a base name; `_pbc_ids` and person IDs must be plain identifiers; symlinks are resolved before every containment check and symlinked documents are refused; records are opened without following a final symlink |
+  | Hidden folders and documents outside the received responses (`mcp_server.py`) | Fixed: Evidence Gate refuses any hidden path component and opens only documents listed in a received PBC response |
+  | Untrusted SVG documents run script when opened (`serve.py`) | Fixed: every client document is served with `Content-Security-Policy: sandbox` (no scripts, no requests) |
+  | Client field labels as HTML in the leads report (`leads.py`) | Fixed: values from client documents are escaped in `leads.md` |
+  | SSRF in HTTP requests (`cortea_api.py`, `store_clickhouse.py`, `ai_gemini.py`, `assistant.py`) | Fixed: `netguard.py` allows only http(s) URLs with a host and only paths on the configured API server (`tests/test_netguard.py`) |
+  | Credentials over plain HTTP to a remote ClickHouse (`store_clickhouse.py`) | Fixed: a warning for plain http to any host other than localhost or the compose service; use https or a private network |
+  | Output files world-readable under a permissive umask (`audit.py`) | Fixed: the command line sets umask 077, so outputs are readable by the running user only |
+  | Leads list employee identities (`leads.py`) | Accepted: naming who appears in the documents is the purpose of an audit lead; the report is local working paper and says that a lead is not a finding |
+  | File inclusion via reading a file (12 places) | Accepted: command-line tools read the files the auditor names; the server and Evidence Gate read only inside their configured folders (above) |
+  | Business logic bypass, cross-tenant isolation, data authenticity, input validation, resource consumption, discarded journal results | Under review: details are in the scan; none of them sends data out or names a person without the review gate |
+  | `wrapt` 1.17.3 and `regex` 2024.11.6 (optional Aikido Zen dependencies) | Accepted: `aikido_zen` 1.2.38 pins `wrapt<2.0` and `regex<2025` on Python 3.9; OSV lists no advisory for these versions; used only with `serve --aikido` |
 
-  The scan also asked for a lockfile: `requirements.txt` now pins every package of the optional Zen module, including
-  its dependencies.
+  `requirements.txt` pins every package of the optional Zen module (the scan asked for a lockfile).
 
 ## Tests
 
@@ -320,7 +328,7 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
 python3 -m unittest discover -s tests -t .
 ```
 
-52 tests (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
+58 tests (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
 no beneficiary is named without PBC documents; damaged PBC files are skipped; the review gate rejects a finding without a money-to-person document
 link and accepts one with a household account holder; the local server serves only the UI and the engagement file; the ClickHouse store and the Gemini reader are checked against local fake servers; Evidence Gate over the real MCP protocol passes 6 of 6 API-confirmed findings and stops 13 of 13 rejected ones; the review gate stops 29 Practice look-alikes, passes a new account held or signed for by the person under another payee name and stops the same account on an allowance paid openly to them; two people behind one supplier stay two cases with two drafts, each citing only its own payments and a wide run drafts only the 6 confirmed people; `reproduce_practice.sh` gives the 6 drafts; the leads layer keeps the six confirmed people on renamed document layouts where the core drafts 1 and 0.
 

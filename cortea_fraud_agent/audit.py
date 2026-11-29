@@ -558,6 +558,8 @@ def draft_submissions(findings, E, C, docs, a):
         except Exception as ex:
             verdict = "error: %r" % (ex,)
         sub["_guard"] = verdict
+        if not re.match(r"^[A-Za-z0-9_.-]+$", str(pid)) or str(pid).startswith("."):
+            continue  # a person ID from client records is a file name here, never a path
         with open(os.path.join(outdir, "%s.json" % pid), "w", encoding="utf-8") as fh:
             json.dump(sub, fh, ensure_ascii=False, indent=1)
         for f in g["findings"]:
