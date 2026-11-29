@@ -5,6 +5,43 @@ with risk indicators across 12 fraud-risk schemes for auditor review, suggests t
 client (PBC request) for each case, and shows the chain from every finding to its evidence.
 **AI supports. Auditors decide.**
 
+## Results at a glance
+
+| Case | What happened |
+|---|---|
+| Practice (45,165 entries, 6 people to find) | All 6 named. 20 PBC requests from an empty start. The review gate stops all 13 look-alikes the API rejected. |
+| Final (Bnron Manufacturing: 1,077,766 lines, 460,795 entries, 20 people to find) | 13 findings submitted, 92 PBC units. Results are announced after the event. |
+| Same model with and without the gate (19 Practice answers, `gemini-4-hydrogen`) | Alone: 4 of 6 found, 4 of 13 cleared people named. Behind Evidence Gate: 6 of 6, 0 of 13. In-sample: the gate rule was built on these answers. |
+| Tests | 81 tests, 3 runs with identical results. |
+| Partner technologies | Cortea, Google Gemini, ClickHouse and Aikido, each with what we used it for: [Partner technologies](#partner-technologies). |
+
+## How it works
+
+```mermaid
+flowchart TD
+    A[Ledger + company records] --> B[12 scheme detectors]
+    B --> C["Opportunity: rights, limits, delegations"]
+    C --> D[Free look-alike checks]
+    D --> E[Evidence score]
+    E --> F{{"STOP: auditor approves the PBC batch"}}
+    F --> G[PBC documents from the client]
+    G --> H["AI roles: judge, reader, defender, writer<br/>mode: api | mcp | none"]
+    H --> I["Review gate: 8 checks"]
+    I --> J{{"STOP: auditor approves the finding"}}
+    J --> K[Cortea API]
+```
+
+AI roles cannot name a person; only the review gate can.
+
+## What we learned (for audit teams)
+
+- **A control breach alone proves nothing.** On Practice we sent 13 wrong findings before all 6 were found.
+- **The change history of a record is the most valuable single document.** 3 of the last 4 Final findings came from "record created by".
+- **Match addresses and accounts across documents, not names.** Weswell, Garworth, Radman: a supplier or payee account at the employee's home address. Every surname match was false.
+- **Buying documents on a pattern alone finds look-alikes.** 0 of 15 in three Final batches in a row. Buy only when a free clue separates the case from its look-alike.
+- **The client's policy text decides legitimacy.** Own labour with signed timesheets (POL-CAP) and unit-of-measure fixes (POL-STK) were innocent.
+- **The person who posted the entry is rarely the one who benefits.** GL and AP staff were executors; the beneficiaries sat in HR and payroll, sales, and department management.
+
 - Runs on the auditor's machine or inside the client's infrastructure. Client data does not leave it.
 - The core has no AI, no network access and no API keys. Python 3.9 standard library only, no `pip install`.
 - Partner technologies are optional modules, off by default (see [Partner technologies](#partner-technologies)).
@@ -320,6 +357,15 @@ that does not start the server. For client data, use a model inside the client's
 | **ClickHouse** | Optional engagement store (`run --store clickhouse`): ledger lines, findings, people, evidence, PBC requests and journal as SQL tables, for ledgers with millions of lines and for queries across engagements. | Off. Runs in the firm's or client's own infrastructure; `docker-compose.yml` keeps it on an internal network. |
 
 The core (detectors, benefit rule, PBC request choice, review gate, journal) works without any of them.
+
+**How we used it**
+
+| Technology | How we used it |
+|---|---|
+| **Cortea** | PBC File requests and the findings API on both cases. Final: 92 PBC units, 13 findings, each sent only after a named human approval. Practice: 6 of 6 people found. |
+| **Google Gemini** | In the product: the optional reader for scans (receipt totals read on 25 of 25 Practice receipts; local OCR without AI 16 of 25), the AI roles of `protocol` in `api` mode (judge, reader, defender, writer) and the assistant in the working papers. In our work: a second, independent reviewer (a Google Antigravity agent on Gemini) cross-checked every finding before it was sent, and blind judges on Gemini checked PBC batches before purchase. The comparison "alone 4 of 13 cleared people named, behind Evidence Gate 0 of 13" ran on `gemini-4-hydrogen` with `store: false`. |
+| **ClickHouse** | Engagement store for million-line ledgers (`run --store clickhouse`; `docker-compose.yml` runs `clickhouse/clickhouse-server:26.3.74.3` on an internal network). Checked against a local fake ClickHouse HTTP server in `tests/test_store_clickhouse.py`. |
+| **Aikido** | Zen protects the working-papers server at run time (`serve --aikido`; a path-traversal attempt is blocked in `tests/test_aikido.py`). The cloud scan of this repository and what we fixed: [Security](#security). |
 
 ### Optional AI module
 
