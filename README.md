@@ -10,7 +10,7 @@ client (PBC request) for each case, and shows the chain from every finding to it
 | Case | What happened |
 |---|---|
 | Practice (45,165 entries, 6 people to find) | All 6 named. 20 PBC requests from an empty start. The review gate stops all 13 look-alikes the API rejected. |
-| Final (Bnron Manufacturing: 1,077,766 lines, 460,795 entries, 20 people to find) | 13 findings submitted, 92 PBC units. Results are announced after the event. |
+| Final (Bnron Manufacturing: 1,077,766 lines, 460,795 entries, 20 people to find) | 14 findings submitted, 100 PBC units. Results are announced after the event. |
 | Same model with and without the gate (19 Practice answers, `gemini-4-hydrogen`) | Alone: 4 of 6 found, 4 of 13 cleared people named. Behind Evidence Gate: 6 of 6, 0 of 13. In-sample: the gate rule was built on these answers. |
 | Tests | 81 tests, 3 runs with identical results. |
 | Partner technologies | Cortea, Google Gemini, ClickHouse and Aikido, each with what we used it for: [Partner technologies](#partner-technologies). |
@@ -362,7 +362,7 @@ The core (detectors, benefit rule, PBC request choice, review gate, journal) wor
 
 | Technology | How we used it |
 |---|---|
-| **Cortea** | PBC File requests and the findings API on both cases. Final: 92 PBC units, 13 findings, each sent only after a named human approval. Practice: 6 of 6 people found. |
+| **Cortea** | PBC File requests and the findings API on both cases. Final: 100 PBC units, 14 findings, each sent only after a named human approval. Practice: 6 of 6 people found. |
 | **Google Gemini** | In the product: the optional reader for scans (receipt totals read on 25 of 25 Practice receipts; local OCR without AI 16 of 25), the AI roles of `protocol` in `api` mode (judge, reader, defender, writer) and the assistant in the working papers. In our work: a second, independent reviewer (a Google Antigravity agent on Gemini) cross-checked every finding before it was sent, and blind judges on Gemini checked PBC batches before purchase. The comparison "alone 4 of 13 cleared people named, behind Evidence Gate 0 of 13" ran on `gemini-4-hydrogen` with `store: false`. |
 | **ClickHouse** | Engagement store for million-line ledgers (`run --store clickhouse`; `docker-compose.yml` runs `clickhouse/clickhouse-server:26.3.74.3` on an internal network). Checked against a local fake ClickHouse HTTP server in `tests/test_store_clickhouse.py`. |
 | **Aikido** | Zen protects the working-papers server at run time (`serve --aikido`; a path-traversal attempt is blocked in `tests/test_aikido.py`). The cloud scan of this repository and what we fixed: [Security](#security). |
