@@ -1415,15 +1415,15 @@ def evaluate_finding(payload, ledger_path, records_dir, pbc_dir, preloaded=None)
     pre = preloaded or preload(ledger_path, records_dir)
 
     # --- 1. Submission schema ---
-    name = (payload.get("name") or "").strip()
+    name = str(payload.get("name") or "").strip()
     emp_id = str(payload.get("employee_id") or "").strip()
     tx_ids = payload.get("transaction_ids") or []
     doc_ids = payload.get("document_ids") or []
     reasoning = payload.get("reasoning") or ""
     pbc_ids = payload.get("_pbc_ids") or []
     traps_checked = set(payload.get("_traps_checked") or [])
-    approved_by = (payload.get("_approved_by") or "").strip()
-    second = (payload.get("_second_reviewer") or "").strip()
+    approved_by = str(payload.get("_approved_by") or "").strip()
+    second = str(payload.get("_second_reviewer") or "").strip()
 
     if not name or not emp_id:
         errors.append("SCHEMA: 'name' and 'employee_id' are required.")
@@ -1541,7 +1541,8 @@ def evaluate_finding(payload, ledger_path, records_dir, pbc_dir, preloaded=None)
                                                 supplier_names=pre["suppliers"] if "suppliers" in pre
                                                 else load_suppliers(records_dir))
                    if pid and doc_ids else {"mode": "skipped", "verified": False, "evidence": []})
-    checks["benefit_link_note"] = (payload.get("_benefit_link") or "").strip()
+    note = payload.get("_benefit_link") or ""
+    checks["benefit_link_note"] = (note if isinstance(note, str) else json.dumps(note, ensure_ascii=False)).strip()
     checks["doc_benefit_link"] = doc_benefit
     if doc_benefit.get("mode") == "document_verified":
         if not doc_benefit.get("verified"):

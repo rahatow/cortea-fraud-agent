@@ -98,6 +98,10 @@ class ReviewGate(unittest.TestCase):
         r = self.check(dict(self.submission(), _approval_digest=None), self.make_pbc(HOUSEHOLD))
         self.assertIn("APPROVAL", [e.split(":")[0] for e in r["errors"]])
 
+    def test_benefit_note_may_be_structured(self):
+        r = self.check(self.submission(_benefit_link={"kind": "bonus", "doc": "doc-test-holder"}), self.make_pbc(HOUSEHOLD))
+        self.assertIn("bonus", r["checks"]["benefit_link_note"])  # a dict note is kept as text, not a crash
+
     def test_rejects_unsafe_pbc_ids(self):
         r = self.check(self.submission(_pbc_ids=["../../etc/passwd", self.tx]), self.make_pbc(HOUSEHOLD))
         self.assertIn("SCHEMA", [e.split(":")[0] for e in r["errors"]])
