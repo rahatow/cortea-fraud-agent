@@ -250,6 +250,7 @@ def _strip_html(raw):
     txt = re.sub(r"<style[^>]*>.*?</style>", " ", raw, flags=re.S | re.I)
     txt = re.sub(r"<script[^>]*>.*?</script>", " ", txt, flags=re.S | re.I)
     txt = re.sub(r"<[^>]+>", " ", txt)
+    txt = re.sub(r"\s*\.{2,}\s*:\s*", " ", txt)  # dot-leader labels: "Account holder .... : name" -> "Account holder name"
     return re.sub(r"\s+", " ", txt).strip()
 
 

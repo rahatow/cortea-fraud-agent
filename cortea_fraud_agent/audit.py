@@ -74,7 +74,9 @@ def _after(text, label):
         if ln == label and i + 1 < len(lines):
             return lines[i + 1]
         if ln.startswith(label + " "):
-            return ln[len(label) + 1:].strip()
+            # dot-leader layout ("Account holder .... : Leslie P. Langley"): without this the holder was read as
+            # ".... : name" and the household link was lost
+            return re.sub(r"^\.{2,}\s*:\s*", "", ln[len(label) + 1:].strip())
     return None
 
 

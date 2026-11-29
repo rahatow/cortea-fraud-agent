@@ -328,7 +328,7 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
 python3 -m unittest discover -s tests -t .
 ```
 
-59 tests (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
+62 tests (also `python3 -m unittest discover -s tests` or `python3 -m unittest`; one Aikido test runs only where `aikido_zen` is installed, as in the Docker image): the core on the sample gives findings in at least 6 schemes, every finding cites ledger entries that exist,
 no beneficiary is named without PBC documents; damaged PBC files are skipped; the review gate rejects a finding without a money-to-person document
 link and accepts one with a household account holder; the local server serves only the UI and the engagement file; the ClickHouse store and the Gemini reader are checked against local fake servers; Evidence Gate over the real MCP protocol passes 6 of 6 API-confirmed findings and stops 13 of 13 rejected ones; the review gate stops 29 Practice look-alikes, passes a new account held or signed for by the person under another payee name and stops the same account on an allowance paid openly to them; two people behind one supplier stay two cases with two drafts, each citing only its own payments and a wide run drafts only the 6 confirmed people; `reproduce_practice.sh` gives the 6 drafts; the leads layer keeps the six confirmed people on renamed document layouts where the core drafts 1 and 0.
 

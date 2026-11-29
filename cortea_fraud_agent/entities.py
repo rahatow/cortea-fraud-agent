@@ -760,7 +760,7 @@ def extract_from_lines(
     n_lines = len(lines)
     i = 0
     while i < n_lines:
-        line = lines[i]
+        line = re.sub(r"\s*\.{2,}\s*:\s*", " ", lines[i]).strip()  # dot-leader label "Account holder .... : name"
         l_norm = norm_str(line)
         loc = f"{'pdf' if is_pdf else 'html'}:L{i + 1}"
 
