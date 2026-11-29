@@ -214,6 +214,13 @@ class Sources(object):
     def drafts(self, name):
         out, cited = [], set()
         files = sorted(glob.glob(os.path.join(self.submissions, "*.json"))) if self.submissions else []
+        # one card per person: <pid>.json (the version sent or approved) wins over <pid>.draft.json
+        by_pid = {}
+        for p in files:
+            pid = os.path.basename(p).split(".")[0]
+            if pid not in by_pid or by_pid[pid].endswith(".draft.json"):
+                by_pid[pid] = p
+        files = [by_pid[k] for k in sorted(by_pid)]
         for p in files:
             try:
                 with open(p, encoding="utf-8") as f:

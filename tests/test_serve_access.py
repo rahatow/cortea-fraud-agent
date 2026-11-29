@@ -59,5 +59,15 @@ class ServeAccess(unittest.TestCase):
         self.assertEqual(self.code("/documents/practice/doc-00000000000b", cookie=ck)[0], 404)
 
 
+    def test_one_card_per_person(self):
+        subs = os.path.join(self.tmp, "subs")
+        os.makedirs(subs)
+        write(os.path.join(subs, "p-00001.draft.json"), json.dumps({"name": "Draft", "document_ids": []}))
+        write(os.path.join(subs, "p-00001.json"), json.dumps({"name": "Sent", "document_ids": []}))
+        write(os.path.join(subs, "p-00002.draft.json"), json.dumps({"name": "Only draft", "document_ids": []}))
+        d = serve.Sources(submissions=subs).drafts("final")["drafts"]
+        self.assertEqual([(x["_pid"], x["name"]) for x in d], [("p-00001", "Sent"), ("p-00002", "Only draft")])
+
+
 if __name__ == "__main__":
     unittest.main()
