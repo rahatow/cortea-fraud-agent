@@ -293,7 +293,8 @@ def analyze_document(
 
     api_key = resolve_api_key(env=env)
     resolved_model = resolve_model(model=model, env=env)
-    target_url = (
+    from .netguard import http_url
+    target_url = http_url(
         api_url
         or (os.environ if env is None else env).get("GEMINI_API_URL")
         or DEFAULT_API_URL

@@ -940,7 +940,8 @@ def call_gemini_assistant(
     api_key = gemini_adapter.resolve_api_key(env=env)
     resolved_model = gemini_adapter.resolve_model(model=model, env=env)
     source_env = os.environ if env is None else env
-    target_url = api_url or source_env.get("GEMINI_API_URL") or DEFAULT_API_URL
+    from .netguard import http_url
+    target_url = http_url(api_url or source_env.get("GEMINI_API_URL") or DEFAULT_API_URL)
 
     payload: Dict[str, Any] = {
         "model": resolved_model,

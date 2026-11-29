@@ -8,8 +8,8 @@
 # The image adds one optional package for the UI server: aikido_zen (runtime protection, off by default).
 # Build stage: wheels for the optional runtime protection (pytricia needs a C compiler).
 FROM python:3.9 AS wheels
-COPY requirements-aikido.txt /tmp/
-RUN pip wheel --no-cache-dir --no-deps -r /tmp/requirements-aikido.txt -w /wheels
+COPY requirements.txt /tmp/
+RUN pip wheel --no-cache-dir --no-deps -r /tmp/requirements.txt -w /wheels
 
 FROM python:3.9-slim
 

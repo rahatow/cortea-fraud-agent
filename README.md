@@ -301,9 +301,18 @@ On the sample without PBC documents: 107,930 ledger lines, 45 findings, 63 peopl
   into file, process, database or outgoing HTTP calls. Tested: a path-traversal attempt from a query parameter is
   blocked (`AikidoPathTraversal`) while pages load normally (`tests/test_aikido.py`, runs in the Docker image).
   Without an Aikido account key Zen runs only locally and reports nothing; IP and bot block lists need the account.
-- **Repository scan (Aikido cloud).** Not run for this package yet: it needs an Aikido account of the firm that
-  adopts it. Connect the repository in Aikido (code, dependencies, Dockerfile, leaked credentials) and record the date
-  and result here.
+- **Repository scan (Aikido cloud), 2026-11-29.** Code, dependencies, Dockerfile and leaked credentials: 0 critical,
+  0 high, 4 medium.
+
+  | Finding | Where | What we did |
+  |---|---|---|
+  | User input in an HTTP request may allow SSRF | `cortea_api.py`, `store_clickhouse.py` and 2 others | URLs come only from the auditor's own configuration, not from client documents. Added `netguard.py`: only http(s) URLs with a host, and only paths on the configured API server (a `download_path` that names another host is refused); `tests/test_netguard.py` |
+  | File inclusion via reading a file | `assistant.py`, `cortea_api.py` and 10 others | Command-line tools read the files the auditor names. The local server serves only the UI, the engagement file, drafts and the PBC folder it was given; path traversal is blocked (`tests/test_cli.py`, `tests/test_aikido.py`). Accepted |
+  | `wrapt` 1.17.3: race condition | optional Aikido Zen dependency | Pinned by `aikido_zen` 1.2.38 to `wrapt<2.0` on Python 3.9. No advisory in OSV for this version. Used only with `serve --aikido`; the core imports no package. Accepted until Zen allows a newer version |
+  | `regex` 2024.11.6: memory corruption | optional Aikido Zen dependency | Pinned by `aikido_zen` 1.2.38 to `regex<2025` on Python 3.9. No advisory in OSV for this version. Zen runs only inside the local working-papers server (bound to 127.0.0.1 by default). Accepted until Zen allows a newer version |
+
+  The scan also asked for a lockfile: `requirements.txt` now pins every package of the optional Zen module, including
+  its dependencies.
 
 ## Tests
 

@@ -59,7 +59,8 @@ def api_key():
 
 
 def base_url():
-    return (os.environ.get("CORTEA_API_URL") or DEFAULT_URL).rstrip("/")
+    from .netguard import http_url
+    return http_url((os.environ.get("CORTEA_API_URL") or DEFAULT_URL).rstrip("/"))
 
 
 def call(method, path, body=None, headers=None, raw=False):
@@ -75,7 +76,8 @@ def call(method, path, body=None, headers=None, raw=False):
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
-        req = urllib.request.Request(base_url() + path, data=data, headers=hdr, method=method)
+        from .netguard import api_path
+        req = urllib.request.Request(base_url() + api_path(path), data=data, headers=hdr, method=method)
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 content, status, rh = r.read(), r.status, dict(r.headers)

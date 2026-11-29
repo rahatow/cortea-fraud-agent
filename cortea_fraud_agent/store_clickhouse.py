@@ -50,7 +50,8 @@ ORDER = {"engagements": "engagement_id", "ledger_lines": "(engagement_id, entry,
 
 class ClickHouse(object):
     def __init__(self, url=None, database=None, user=None, password=None, timeout=60):
-        self.url = (url or os.environ.get("CORTEA_CLICKHOUSE_URL") or DEFAULT_URL).rstrip("/")
+        from .netguard import http_url
+        self.url = http_url((url or os.environ.get("CORTEA_CLICKHOUSE_URL") or DEFAULT_URL).rstrip("/"))
         self.database = database or os.environ.get("CLICKHOUSE_DATABASE") or "cortea"
         self.user = user if user is not None else os.environ.get("CLICKHOUSE_USER", "")
         self.password = password if password is not None else os.environ.get("CLICKHOUSE_PASSWORD", "")
