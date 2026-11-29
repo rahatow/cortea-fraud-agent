@@ -64,8 +64,10 @@ beneficiary, and 6 submission drafts. `sample/engagement.json` and `sample/submi
 - It does not decide that someone committed fraud. It drafts findings; a named auditor reviews and approves them.
 - It does not name a beneficiary from ledger patterns or control breaches alone.
 - It does not send requests or findings anywhere. Requesting documents from the client is your step.
-- It does not read scanned images. HTML, CSV, text PDF and Markdown only, unless your firm enables an AI module.
-- It does not replace professional scepticism (ISA 200, ISA 240) or the engagement quality review.
+- It does not read scans or photos. The core reads HTML, CSV, PDF with a text layer and Markdown; scans and photos
+  (image-only PDFs, receipt images) are read only by the optional AI module (`entities --ai gemini`), off by default.
+- It does not replace professional scepticism (ISA 200, ISA 240) or the engagement quality review. ISA 240 (Revised) applies to audits of financial statements for periods beginning on or after 15 December 2026 (IAASB, July 2025; ISA (UK) 240 (Revised) has the same effective date, FRC, March 2026). The
+  methodology cites paragraph numbers of the edition in force today ([METHODOLOGY.md](METHODOLOGY.md)).
 
 ## Commands
 
@@ -335,6 +337,18 @@ can be trusted ([EVALUATION.md](research/EVALUATION.md), failures included), an 
 status after the fixes, the statistical methods tried, audit protocols per scheme, and open datasets for further
 tests. Only the 19 answers of the Cortea Practice evaluation service are an external ground truth; the rest are
 internal tests.
+
+## Roadmap
+
+Plans, not implemented in this package:
+
+- Sampling and the error bound under ISA 530 for the populations the detectors do not cover in full (the `jfa` method).
+- Fuzzy record linkage of names, addresses and accounts across records and documents (Splink; check the GPL licence of
+  `python-igraph` before adding it as a dependency).
+- Local OCR and a perceptual hash of receipt images, so that scans and reused receipts are read without a cloud model.
+- Open beneficial-ownership registers (GLEIF, OpenSanctions; OpenSanctions data is paid for business use).
+- DuckDB as an optional engine for ledgers of 1 million lines and more.
+- Change-point detection for price drift (CUSUM, PELT).
 
 ## Licence
 

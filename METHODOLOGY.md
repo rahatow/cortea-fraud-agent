@@ -17,7 +17,8 @@ limits are. Every step is deterministic and reproducible: the same ledger, recor
 ## 1. ISA 240: fraud risk and scheme coverage
 
 ISA 240 asks the engagement team to test journal entries and to respond to the risks of management override and
-misappropriation of assets. The detectors read every entry of the ledger (no sampling) together with the company
+misappropriation of assets. ISA 240 (Revised) applies to audits of financial statements for periods beginning on or after 15 December 2026 (IAASB, July 2025; ISA (UK) 240 (Revised) has the same effective date, FRC, March 2026). Paragraph numbers cited in this package (for example ISA 240 §27 and §32–33 in
+`research/audit_protocols.md`) refer to the edition in force today, not to the revised standard. The detectors read every entry of the ledger (no sampling) together with the company
 records. Each detector is one or two linear passes over the ledger.
 
 | # | Scheme | Main signals |
@@ -208,6 +209,7 @@ It shows related-party chains for the reviewer; it does not name a beneficiary b
   same team as the detectors, so this measures regressions, not accuracy on real ledgers.
 - The rules were built and checked on synthetic companies. Real ledgers have other memo conventions and document
   formats; expect to adapt column names and document parsers.
-- Scanned images are not read without an AI module enabled by the firm.
+- Scans and photos (image-only PDFs, receipt images) are read only by the optional AI module; the core without AI does
+  not read them and skips them (the `leads` command reports how many documents it could not read).
 - No automated check replaces professional scepticism (ISA 200, ISA 240). All findings, PBC requests and attributions
   remain subject to review and approval by qualified auditors.
